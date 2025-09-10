@@ -1,0 +1,2115 @@
+Argus AgriMarkets
+Issue 25-148  |  Tuesday 29 July 2025
+Daily grains, seeds and oils prices, news and analysis
+Copyright © 2025 Argus Media group
+SUMMARY
+Wheat: Fob buyers still shy as Black Sea offers fall
+Sellers who lowered their offers of Romanian-Bulgarian 
+wheat gained some traction early on the day on Tuesday, but 
+fob liquidity since dried up, and both European and Russian 
+sellers struggled to trade.
+Feed grains: Corn sellers cut offers cif Spain
+Sellers of both US and Brazilian corn lowered their offers for 
+cargoes shipping to Spain's Mediterranean ports in Septem-
+ber, in large part because of weaker Chicago-listed corn 
+futures and freight, according to market participants.
+Brazil corn: Premiums keep rising 
+Port differentials continue to trend upwards in the Bar-
+carena/Itaqui and Santos/Tubarao corn cargo markets, but 
+demand is yet to strengthen.
+China soybeans: Demand returns for Brazil crop
+Chinese buyers returned to the Brazilian soybean market, 
+booking both old- and new-crop products.
+Global vegoils: European SFO prices mixed
+European fob sunflower oil (SFO) prices moved in different di-
+rections in the week to 29 June, with spot contracts support-
+ed by fresh demand and limited availability of old crop SFO.
+Europe RSO: Demand, weak euro support prompt
+Fob Dutch mill rapeseed oil (RSO) prices edged higher along 
+most of the curve, at least partly on stronger demand for 
+spot positions and a weaker euro against the US dollar.
+Brazil's Parana winter corn crop conditions worsen
+Crop conditions of the 2024-25 second corn crop in Brazil's south-
+ern Parana state have deteriorated for five consecutive weeks 
+because of a frost that hit main producing regions in late June.
+Indonesian palm oil stocks fall in May: Gapki
+Indonesia's palm oil inventories dropped in May as exports 
+rose, data from Indonesian palm oil association Gapki show.
+Key prices
+Low
+High
+Mid
+±
+Wheat $/t
+12.5% Romania-Bulgaria fob CVB
+245.00
+247.00
+246.00
++2.00
+12.5% Russia fob Novorossiysk
+237.00
+240.00
+238.50
+-0.50
+11.5% Ukraine fob POC
+231.00
+236.00
+233.50
++1.50
+11% France fob Rouen 
+231.47
+236.08
+233.78
+-1.24
+12.5% Baltic fob
+232.33
+238.10
+235.22
+-5.31
+HRW fob US Gulf coast
+221.75
+-2.75
+SRW fob US Gulf coast
+216.70
+-3.21
+13.5% CWRS Canada fob Vancouver
+257.30
+260.97
+259.14
+-0.74
+11.5% Argentina fob upriver
+230.00
+235.00
+232.50
+-1.50
+ASW fob Western Australia
+251.00
+259.00
+255.00
+nc
+Milling Morocco cfr
+241.00
+249.00
+245.00
+nc
+Feed grade Spanish Med cif
+224.00
+238.50
+231.25
+-4.00
+Milling southeast Asia cfr*
+266.50
+271.50
+269.00
+nc
+Corn $/t
+Corn Spanish Med cif 
+225.00
+232.00
+228.50
+-6.00
+Ukraine fob POC
+240.00
+256.00
+248.00
+nc
+Romania-Bulgaria fob CVB
+230.02
+239.25
+234.64
++0.21
+fob US Gulf coast
+199.30
+-1.77
+fob Santos diff to CBOT ¢/bushel
++120.0
++145.0
++132.5
++2.5
+Argentina fob upriver
+194.00
+202.00
+198.00
+nc
+China cfr southern ports
+240
+nc
+Feed barley $/t
+Ukraine fob Reni/Izmail
+209.00
+219.00
+214.00
+nc
+Argentina fob Necochea/BB
+220.00
+230.00
+225.00
+nc
+Soybeans ¢/bushel
+China cfr diff to CBOT
++260.0
++265.0
++262.5
++2.5
+Brazil fob Paranagua diff to CBOT
++45.0
++60.0
++52.5
++4.0
+fob US Gulf coast $/t
+401.15
+-3.31
+Vegetable oils, $/t
+SFO fob northwest Europe 6 ports
+1,250.00
+1,275.00
+1,262.50
+-2.50
+SFO Ukraine fob POC, 29 Jul
+1,155.00
+1,185.00
+1,170.00
++25.00
+RSO fob Dutch mill
+1,197.97
+1,202.58
+1,200.28
+-5.28
+SBO waterborne fob upriver
+1,136.26
+1,158.31
+1,147.29
++28.44
+SBO crude degummed fob Iowa ¢/lb
+59.04
+59.54
+59.29
++0.99
+Palm Olein (RBD) cfr south China, 23 Jul
+1,058
++13
+Oilseed meal, $/t
+SBM Argentina fob upriver
+283.29
+288.81
+286.05
+-3.86
+SFM granulated Ukraine fob POC
+242.00
+252.00
+247.00
+nc
+*origin for low is Black Sea and for high is Australia
+Available on the Argus Publications App 
+Black Sea wheat prices
+$/t
+hhhh
+210
+220
+230
+240
+250
+260
+30 Jan
+6 Mar
+10 Apr
+20 May
+25 Jun
+11.5% Ukraine POC
+12.5% Romania-Bulgaria CVB
+12.5% Russia Novorossiysk
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+Copyright © 2025 Argus Media group
+Issue 25-148  |  Tuesday 29 July 2025
+Argus AgriMarkets
+Page 2 of 12
+GRAINS – WHEAT MARKET
+Fob buyers still shy as Black Sea offers fall
+Sellers who lowered their offers of Romanian-Bulgarian 
+wheat gained some traction early on the day on Tuesday, but 
+fob liquidity since dried up, and both European and Russian 
+sellers struggled to trade. 
+The market discussed two or three trades of 12.5pc 
+wheat at Constanta-Varna-Burgas (CVB) ports early on 
+Tuesday, seemingly liquid for the first time in almost a week. 
+Traders spoke of a trade at $245/t fob CVB for loading in 
+the first half of September, and slightly above this for late-
+August loading. Some sellers remained at these levels late in 
+the day, but others withdrew or raised offers.  
+Traders attributed some of the interest at CVB ports to 
+Jordan’s state buyer MIT, which on Tuesday held a tender to 
+buy wheat for shipment from mid-September, after cancel-
+ling a tender the previous week. Aside from Jordan, buyers 
+were easier to find in destination markets, rather than on a 
+fob basis. Last week's wave of fob demand has now subsided, 
+according to traders. Last week, fob prices drew support from 
+demand from certain traders who struggled to cover previous 
+sales to destination markets in time, because of a delayed 
+harvest around the Black Sea and muted farmer selling.  
+In Russia, sellers spoke of slowing demand from import-
+ers in Turkey. Alongside Egypt, Turkish importers have 
+provided a key outlet for Russian sellers since activity in 
+the new-crop market picked up in June. Turkish traders are 
+watching to see how the country’s flour export activity de-
+velops in the next two months, after a slow marketing year 
+in 2024-25 (July-June), before ramping up wheat imports.
+Meanwhile, sellers of Russian wheat may have a new 
+problem to contend with. A weakening rouble could spell a 
+return of wheat export taxes, as the currency market re-
+sponds to the latest developments in US-Russia relations.
+CVB 12.5pc rationale
+The Argus 12.5pc CVB spot price closed at $246/t fob on 
+Tuesday, up by $2/t on the day. At least one seller remained 
+in the market at $245/t for loading in the first half of Sep-
+tember, and at $247/t for late-August loading, after traders 
+discussed a small number of cargoes trading at each of these 
+levels earlier in the day. Other sellers withdrew or raised 
+offer prices. Aside from the trades, there remained little 
+sign of fob buyers, but some traders bid for CVB wheat in 
+destination markets.
+INTERNATIONAL WHEAT PRICES
+Delivered wheat spot prices
+$/t
+Low
+High
+Mid
+±
+Milling wheat Southeast Asia cfr*
+266.50
+271.50
+269.00
+nc
+Milling wheat Morocco cfr
+241.00
+249.00
+245.00
+nc
+Wheat feed grade cif Spanish Med
+224.00
+238.50
+231.25
+-4.00
+*origin for low is Black Sea and for high is Australia
+Canada wheat fob spot prices
+ $/t
+Bid
+Offer
+Mid
+±
+13.5% CWRS fob Vancouver
+257.30
+260.97
+259.14
+-0.74
+diff to MGEX spring wheat Sep con-
+tract ¢/bushel
++123.00
++133.00
++128.00
++2.00
+Argentina wheat fob spot prices
+ $/t
+Bid
+Offer
+Mid
+±
+Wheat 11.5% fob upriver
+230.00
+235.00
+232.50
+-1.50
+Wheat 12% fob upriver
+230.00
+235.00
+232.50
+-1.50
+Baltic wheat fob spot prices
+€/t
+Bid
+Offer
+Mid
+±
+Wheat feed grade
+185.50
+189.50
+187.50
+-3.00
+Wheat 12.5pc
+201.50
+206.50
+204.00
+-3.00
+Wheat 14pc
+221.50
+226.50
+224.00
+-3.00
+Black Sea wheat fob spot prices
+$/t
+Bid
+Offer
+Mid
+±
+Romania-Bulgaria
+Wheat 12.5% fob CVB
+245.00
+247.00
+246.00
++2.00
+Wheat 11.5% fob CVB
+231.00
+242.00
+236.50
+-2.00
+Wheat feed grade fob CVB
+230.00
+233.50
+231.75
+nc
+Russia
+Wheat 12.5% fob Novorossiysk
+237.00
+240.00
+238.50
+-0.50
+Ukraine
+Wheat 12.5% fob POC
+231.00
+243.00
+237.00
++1.50
+Wheat 11.5% fob POC
+231.00
+236.00
+233.50
++1.50
+Wheat feed grade fob POC 
+221.00
+226.00
+223.50
+-4.00
+US wheat fob prices
+ $/t
+Loading 
+Mid
+±
+HRW US Gulf coast month 1
+Aug
+221.75
+-2.75
+SRW US Gulf coast month 1
+Aug
+216.70
+-3.21
+Australia milling wheat spot prices
+$/t
+Low
+High
+Mid
+±
+ASW fob Western Australia
+251.00
+259.00
+255.00
+nc
+APW fob Western Australia
+254.00
+262.00
+258.00
+nc
+France wheat outright fob spot prices
+Bid
+Offer
+Mid
+±
+Wheat 11% fob Rouen €/t
+200.75
+204.75
+202.75
++0.50
+Wheat 11% fob Rouen $/t
+231.47
+236.08
+233.78
+-1.24
+.
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+Issue Ref: 648388
+
+Copyright © 2025 Argus Media group
+Issue 25-148  |  Tuesday 29 July 2025
+Argus AgriMarkets
+Page 3 of 12
+France wheat cpt prices
+€/t
+Delivery
+Bid
+Offer
+Mid
+±
+Rouen
+Wheat 11% cpt diff to Euronext 
+milling wheat Sep contract
+Spot
+1.50
+2.50
+2.00
+nc
+Wheat 11% cpt July basis
+Spot
+196.50
+197.50
+197.00
+-2.50
+Wheat 11% cpt flat
+Spot
+197.00
+198.00
+197.50
+-2.50
+Wheat 11% cpt diff to Euronext 
+milling wheat Dec contract
+Oct-Dec
++0.00
++1.00
++0.50
+nc
+Wheat 11% cpt July basis
+Oct-Dec
+200.00
+201.00
+200.50
+-3.00
+Wheat 11% cpt diff to Euronext 
+milling wheat Mar contract
+Jan-Mar
++0.00
++1.00
++0.50
+nc
+Wheat 11% cpt July basis
+Jan-Mar
+205.00
+206.00
+205.50
+-2.50
+La Pallice
+Wheat 11% cpt diff to Euronext 
+milling wheat Sep contract
+Spot
+1.50
+2.50
+2.00
+nc
+Wheat 11% cpt July basis
+Spot
+196.50
+197.50
+197.00
+-2.50
+Dunkirk
+Wheat 11% cpt diff to Euronext 
+milling wheat Sep contract
+Spot
+1.50
+2.50
+2.00
+nc
+Wheat 11% cpt July basis
+Spot
+196.50
+197.50
+197.00
+-2.50
+Ukraine wheat cpt spot prices
+ $/t
+Bid
+Offer
+Mid
+±
+POC ports
+Wheat 12.5% cpt POC
+226.00
+230.00
+228.00
+-0.50
+Wheat 11.5% cpt POC
+224.00
+228.00
+226.00
+-0.50
+Wheat feed grade cpt POC
+218.00
+222.00
+220.00
+-2.00
+Danube river ports
+Wheat 12.5% cpt Reni/Izmail
+224.00
+230.00
+227.00
+-1.00
+Wheat 11.5% cpt Reni/Izmail
+222.00
+228.00
+225.00
+-1.00
+Wheat feed grade cpt Reni/Izmail
+216.00
+222.00
+219.00
+-2.00
+Ukraine wheat dap spot prices
+Bid
+Offer
+±
+Milling wheat dap Constanta €/t
+192.00
+204.00
++3.00
+Milling wheat dap Constanta $/t
+222.00
+236.00
++1.00
+Milling wheat dap Izov $/t
+200.00
+220.00
+nc
+Wheat feed grade dap Constanta €/t
+188.00
+196.00
++3.00
+Wheat feed grade dap Constanta $/t
+218.00
+227.00
++2.00
+Wheat feed grade dap Izov $/t
+195.00
+215.00
+nc
+LOCAL WHEAT CPT/DAP PRICES
+BARLEY PRICES
+Argentina barley spot prices
+ $/t
+Bid
+Offer
+Mid
+±
+Feed barley fob Necochea/Bahia 
+Blanca
+220.00
+230.00
+225.00
+nc
+Malting barley fob Necochea/Bahia 
+Blanca (25 Jul)
+270.00
+275.00
+272.50
+nc
+Ukraine feed barley spot prices
+Bid
+Offer
+Mid
+±
+Feed barley cpt POC $/t
+211.00
+215.00
+213.00
+-1.00
+Feed barley premium to China cpt 
+POC $/t
+na
+na
+0.000
+nc
+Feed barley cpt POC inc. premium 
+to China $/t
+211.00
+215.00
+213.00
+-1.00
+Feed barley fob Reni/Izmail $/t
+209.00
+219.00
+214.00
+nc
+Feed barley cpt Reni/Izmail $/t
+208.00
+212.00
+210.00
+nc
+Feed barley dap Constanta €/t
+173.00
+183.00
++2.00
+Feed barley dap Constanta $/t
+200.00
+212.00
++0.50
+Feed barley dap Izov $/t
+190.00
+210.00
+nc
+Recently updated grains datasets
+ 
+ US crop progress and crop conditions 
+ 
+ Russia wheat harvest progress 
+ 
+ Russia Grain Export Taxes 
+ 
+ French wheat crop conditions and development 
+ 
+ Canada wheat exports 
+ 
+ French corn crop conditions and development 
+ 
+ Ukraine winter crop harvest progress 
+Ukraine fob Danube river spot prices
+$/t
+Bid
+Offer
+Mid
+±
+Wheat 12.5% fob Reni/Izmail
+224.00
+234.00
+229.00
+-1.00
+Wheat 11.5% fob Reni/Izmail
+222.00
+232.00
+227.00
+-1.00
+Wheat feed grade fob Reni/Izmail
+216.00
+226.00
+221.00
+-2.00
+UKRAINE FOB DANUBE RIVER PRICES
+Standard milling wheat to SE Asia, cfr Java
+$/t
+hhhh
+250
+255
+260
+265
+270
+275
+280
+ 30 Jan
+ 6 Mar
+ 10 Apr
+ 20 May
+ 25 Jun
+ 
+value low
+midpoint
+value high
+France wheat outright fob forward prices
+Loading
+Bid
+Offer
+Mid
+±
+Wheat 11% fob Rouen €/t month 1
+Sep
+202.25
+206.25
+204.25
++1.50
+Wheat 11% fob Rouen $/t month 1
+Sep
+233.19
+237.81
+235.50
+-0.10
+Wheat 11% fob Rouen €/t month 2
+Oct
+207.00
+211.00
+209.00
++1.00
+Wheat 11% fob Rouen $/t month 2
+Oct
+238.67
+243.28
+240.98
+-0.72
+Wheat 11% fob Rouen €/t month 3
+Nov
+207.50
+211.50
+209.50
++0.50
+Wheat 11% fob Rouen $/t month 3
+Nov
+239.25
+243.86
+241.56
+-1.30
+US wheat fob prices
+ $/t
+Loading 
+Mid
+±
+HRW US Gulf coast month 2
+Sep
+224.32
+-2.76
+HRW US Gulf coast month 3
+Oct
+232.04
+-2.66
+SRW US Gulf coast month 2
+Sep
+220.37
+-3.22
+SRW US Gulf coast month 3
+Oct
+233.32
+-3.22
+INTERNATIONAL WHEAT PRICES
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+Copyright © 2025 Argus Media group
+Issue 25-148  |  Tuesday 29 July 2025
+Argus AgriMarkets
+Page 4 of 12
+GRAINS – FEED MARKETS
+CORN PRICES
+Corn sellers cut offers cif Spain
+Sellers of both US and Brazilian corn lowered their offers for 
+cargoes shipping to Spain's Mediterranean ports in Septem-
+ber, in large part because of weaker Chicago-listed corn 
+futures and freight, according to market participants.
+Brazilian exporters cut their offers by $6/t on a cif Span-
+ish Mediterranean basis from last week’s levels. Pressure 
+came at least partly from losses in corn futures on the Chi-
+cago Board of Trade (CBOT), alongside lower freight rates. 
+Sellers also offered US corn for shipment to Spain on 
+Tuesday, signalling the origin's return to the EU market. Sell-
+ers’ offers for both origins were within $2/t of each other on 
+Tuesday on a cif Spanish Mediterranean ports basis. 
+On the buy-side, Spanish demand for spot corn shipments 
+is beginning to pick up now that buyers have more clar-
+ity about trade relations between the EU and US, market 
+participants said. That said, firm bids from corn importers in 
+Spain were far and few between on Tuesday.
+And feed wheat offers were still too expensive to attract 
+demand in Spain's import market, which could push demand 
+away from feed wheat towards corn and barley instead. 
+Higher corn use weighing on stocks could, in turn, translate 
+into sustained support to corn prices on a cif Spain basis in 
+the coming months. 
+In Ukraine, sellers continued to offer prompt corn 
+shipments to Spain’s Mediterranean ports on Tuesday at a 
+premium of around $40/t above US and Brazilian origin, at-
+tracting little demand as a result.
+Further out, sellers trimmed their new-crop corn offers 
+by some $2/t on the day for cargoes loading at Ukraine’s 
+Pivdennyi-Odesa-Chornomorsk (POC) ports in November.
+New-crop corn drew more trading interest in Ukraine’s 
+market than old crop, largely because limited availability of 
+the latter.
+Romania-Bulgaria corn spot price
+Bid
+Offer
+Mid
+±
+Corn fob CVB $/t
+230.02
+239.25
+234.64
++0.21
+Premiums keep rising   
+Port differentials continue to trend upwards in the Bar-
+carena/Itaqui and Santos/Tubarao corn cargo markets, but 
+demand is yet to strengthen.
+CBOT futures posted another day of losses thanks to 
+improving crop conditions for the US 2025-26 corn, which 
+supports outlooks of higher supply in the upcoming season. 
+Forecasts of a record Brazilian 2024-25 winter corn crop add 
+further downward pressure to international prices. 
+The ample Brazilian supply is yet to weigh over the 
+country's prices in the export market as sellers continue 
+BRAZIL CORN MARKET
+Ukraine corn spot prices
+Bid
+Offer
+Mid
+±
+Corn fob POC $/t
+240.00
+256.00
+248.00
+nc
+Corn cpt POC $/t
+234.00
+242.00
+238.00
++1.50
+Corn fob Reni/Izmail $/t
+236.00
+245.00
+240.50
+nc
+Corn cpt Reni/Izmail $/t
+210.00
+230.00
+220.00
+nc
+Corn dap Constanta €/t
+180.00
+202.00
++2.00
+Corn dap Constanta $/t
+208.00
+234.00
++0.50
+Corn dap Izov $/t
+200.00
+220.00
+nc
+US corn fob prices
+ $/t
+Loading 
+Mid
+±
+Corn US Gulf coast month 1
+Aug
+199.30
+-1.77
+Corn US Gulf coast month 2
+Sep
+196.55
+-1.77
+Corn US Gulf coast month 3
+Oct
+201.17
+-1.18
+to expect demand to rise. Market participants expect the 
+domestic corn ethanol and animal feed sectors to consume 
+record corn volumes this year, with purchases forecast to 
+accelerate after harvesting concludes in August. 
+The high offers are hindering movement, with demand 
+falling short from the average for this time of year ahead 
+of the August-September export season peak, according 
+to market participants. Buyers are unwilling to raise their 
+bids much further and wait for the progressing harvest of a 
+record crop to pressure prices. 
+There were two deals reported on Tuesday without con-
+firmation from parties involved: one for a cargo scheduled 
+for shipment in the last half of September for the Barcarena 
+port at a premium of 135¢/bu to the CBOT and another for 
+a cargo set for loading in October for the Santos port at a 
+115¢/bu premium. 
+Delivered corn spot prices
+$/t
+Bid
+Offer
+Mid
+±
+Corn Spanish Med cif
+225.00
+232.00
+228.50
+-6.00
+Southern Cone corn 
+Loading 
+Bid
+Offer
+Mid
+±
+Argentina $/t
+fob upriver
+194.00
+202.00
+198.00
+nc
+Brazil ¢/bushel
+fob Barcarena/Itaqui  (Sep)
++132.0
++145.0
++138.5
++11.5
+fob Santos  (Sep)
++120.0
++145.0
++132.5
++2.5
+fob Santos  (Oct)
++104.0
++122.0
++113.0
++3.5
+fob Santos  (Nov)
++112.0
++122.0
++117.0
++7.0
+fob Santos  (Dec)
++115.0
++130.0
++122.5
++8.0
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+Copyright © 2025 Argus Media group
+Issue 25-148  |  Tuesday 29 July 2025
+Argus AgriMarkets
+Page 5 of 12
+Brazil soybeans fob Paranagua (paper market)
+¢/bushel
+Loading 
+Bid
+Offer
+Mid
+±
+Feb
++45.0
++60.0
++52.5
++4.0
+Mar
++20.0
++29.0
++24.5
++3.5
+Apr
++15.0
++24.0
++19.5
++6.0
+OILSEEDS – AMERICAS SOYBEANS MARKETS
+Brazil soybeans: Movement remains lukewarm
+The Paranagua soybean paper market continues to struggle 
+with reduced liquidity, with no final resolution of the US-
+China trade talks and demand still focused on 2024-25 ship-
+ments. 
+Officials from both countries agreed to postpone the 10 
+August deadline for higher reciprocal tariffs on this Tuesday's 
+meeting, which means uncertainty over Chinese demand for 
+the remaining of 2025 remains looming over the market. 
+The Asian country continues to purchase soybeans from 
+Brazil for the time being, but the time for the seasonal shift 
+to the US approaches and market participants have yet to 
+come to a consensus over the future of global trade flows. 
+Negotiations for the current Brazilian oilseed 2024-25 
+crop are advancing in the country's cargo market, although 
+at a slower pace than in the months before. Chinese buyers 
+also started showing more interest in April 2026 shipments, 
+which account for the 2025-26 crop. 
+The activity for the settlement reflected in the Parana-
+gua soybean paper market, which registered one confirmed 
+deal for April 2026 at a 17¢/bu premium to the CBOT. Two 
+other deals for February 2026 and March 2026 at 50¢/bu and 
+OILSEEDS – CHINA SOYBEANS MARKET
+Demand returns for Brazil crop
+Chinese buyers returned to the Brazilian soybean market, 
+booking both old- and new-crop products.
+Traders heard one deal at 261¢/bu cfr for shipment in 
+the second half of August to early September, and one — at 
+262¢/bu cfr for the whole month of September. A buyer also 
+booked October shipment at 265-270¢/bu cfr on the day. 
+All above-mentioned deals were priced over the November 
+Chicago Board of Trade (CBOT) contract.
+These old-crop Brazilian beans would arrive Chinese 
+ports in October-December, as substitutes for US beans that 
+usually supplied China's market from October. The China-
+US trade talks in Stockholm this week have yet to reach an 
+agreement. Chinese buyers remain unwilling to bid for US 
+beans to avoid tariff and other risks. 
+In addition to old-crop soybeans, Chinese crushers also 
+bought April loading from Brazil on the day at around 99¢/bu 
+cfr to the May CBOT futures, given better crush margins for 
+new-crop products.
+Argentina’s government permanently lowered export 
+taxes on some agriculture products on 26 July, including 
+China soybeans cfr diff to CBOT settlements
+¢/bushel
+Shipment
+CBOT basis
+Bid
+Offer
+Mid
+±
+Sep
+Nov
++260.0
++265.0
++262.5
++2.5
+Oct
+Nov
++200.0
++248.0
++224.0
+nc
+Nov
+Nov
++200.0
++250.0
++225.0
+nc
+Dec
+Jan
++210.0
++240.0
++225.0
+nc
+Jan
+Jan
++210.0
++240.0
++225.0
+nc
+Feb
+Mar
++130.0
++144.0
++137.0
+-1.5
+Mar
+Mar
++104.0
++110.0
++107.0
+-4.0
+Soybeans CBOT futures settlements
+¢/bushel
+Month
+Latest
+Jul
+1,068.75
+Nov
+1,009.50
+Jan
+1,028.00
+Mar
+1,044.00
+May
+1,058.00
+soybeans and soybean byproducts. The move could attract 
+more Chinese demand because of lower import costs. 
+But buyers remain cautious about Argentinian soybeans 
+because of the origin's inferior quality this year. Buyers have 
+to mix three cargoes of Brazilian origin with one cargo of Ar-
+gentinian soybeans to produce soybean meal with the target 
+protein content, market sources said.
+US soybeans fob prices
+ $/t
+Loading 
+Mid
+±
+Soybeans US Gulf coast month 1
+Aug
+401.15
+-3.31
+Soybeans US Gulf coast month 2
+Sep
+400.32
+-2.21
+Soybeans US Gulf coast month 3
+Oct
+406.57
+-2.20
+25¢/bu premiums, respectively, were also reported without 
+confirmation from parties involved. 
+Recently updated oilseeds/vegoils datasets
+ 
+ China soybeans crushing margins 
+ 
+ US crop progress and crop conditions 
+ 
+ Argentina oilseed crushing and products monthly 
+ 
+ US soybean crush and soy oil esterification margins 
+ 
+ Ukraine winter crop harvest progress 
+ 
+ US soybean export sales 
+ 
+ US soybean oil export sales 
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+Copyright © 2025 Argus Media group
+Issue 25-148  |  Tuesday 29 July 2025
+Argus AgriMarkets
+Page 6 of 12
+VEGETABLE OILS MARKETS
+Rapeseed oil (RSO)
+  €/t
+Contract
+Bid
+Ask
+Mid
+±
+fob Dutch mill
+Prompt
+1,039.00
+1,043.00
+1,041.00
++3.50
+fob Dutch mill
+ASO
+1,039.00
+1,043.00
+1,041.00
++3.50
+fob Dutch mill
+NDJ
+1,037.00
+1,044.00
+1,040.50
++3.00
+fob Dutch mill
+FMA
+1,037.00
+1,044.00
+1,040.50
+-1.50
+Sunflower oil (SFO)
+ $/t
+Contract
+Bid
+Ask
+Mid
+±
+fob northwest Europe 6 ports Spot
+1,250.00
+1,275.00
+1,262.50
+-2.50
+fob northwest Europe 6 ports OND
+1,210.00
+1,220.00
+1,215.00
+-17.50
+fob northwest Europe 6 ports JFM
+1,200.00
+1,210.00
+1,205.00
+-15.00
+fob Ukraine POC, 29 Jul
+Spot
+1,155.00
+1,185.00
+1,170.00
++25.00
+cpt Ukraine POC, 29 Jul
+Spot
+1,145.00
+1,170.00
+1,157.50
++22.50
+Sunflower oil (SFO) cif prices
+$/t
+Loading 
+Bid
+Offer
+Mid
+±
+cif Mersin (29 Jul)
+Spot
+1,185.00
+1,195.00
+1,190.00
+-12.50
+cif India (29 Jul)
+Spot
+1,220.00
+1,235.00
+1,227.50
+nc
+North America vegetable oil prices
+¢/lb
+Loading
+Bid
+Offer
+Mid
+±
+Soybean oil (SBO), crude degummed
+fob Iowa
+Spot
+59.04
+59.54
+59.29
++0.99
+del truck Carolinas
+Spot
+60.04
+61.04
+60.54
++0.99
+del rail US Gulf coast
+Spot
+60.79
+61.04
+60.92
++0.99
+del rail northern California 
+Spot
+63.54
+64.54
+64.04
++0.99
+del rail southern California 
+Spot
+63.54
+64.54
+64.04
++0.99
+Soybean oil (SBO), refined, bleached and deodorized (RBD)
+del rail Chicago 
+Spot
+63.79
+64.79
+64.29
++0.81
+del rail US east coast 
+Spot
+65.29
+66.29
+65.79
++0.81
+US del rail west coast 
+Spot
+64.29
+65.29
+64.79
++0.81
+Canola oil, refined, bleached and deodorized (RBD)
+del rail Chicago
+4Q
++7.00
++8.00
++7.50
+nc
+del rail Chicago
+1Q
++7.00
++8.00
++7.50
+nc
+Canola oil, crude super degummed (CSD)
+fob tank Vancouver
+4Q
+59.29
+60.29
+59.79
++0.81
+South America soybean oil (SBO) 
+$/t
+Loading
+Bid
+Offer
+Mid
+±
+Argentina
+waterborne fob upriver
+Spot
+1,136.26
+1,158.31
+1,147.29
++28.44
+waterborne fob upriver
+Sep
+1,106.72
+1,128.77
+1,117.75
++29.33
+waterborne fob upriver
+Oct
+1,086.88
+1,113.33
+1,100.11
++20.72
+waterborne fob upriver
+Nov
+1,086.44
+1,112.89
+1,099.67
++19.62
+Brazil
+waterborne fob Paranagua 
+(25 Jul)
+Spot
+1,126
+1,134
+1,130
+-6
+VEGOILS - GLOBAL VEGOILS MARKETS
+European SFO prices mixed
+European fob sunflower oil (SFO) prices moved in different di-
+rections in the week to 29 June, with spot contracts support-
+ed by fresh demand and limited availability of old crop SFO.
+The spot SFO contract closed $12.50/t higher on Tuesday 
+than on 22 July. In contrast, the October-November-Decem-
+ber (OND) strip closed $15/t lower than last Tuesday, and 
+January-February-March (JFM) lost $20/t on the week.
+European buyers showed interest for spot SFO last week. 
+August volumes changed hands on Thursday at $1,280/t fob six 
+ports, and a September SFO cargo traded on Friday at $1,270/t. 
+In Ukraine, SFO prices firmed on the week. At least one 
+spot SFO cargo traded at $1,145/t fob Pivdennyi-Odesa-Chor-
+nomorsk (POC) last week. This Tuesday, spot volumes traded 
+on a cpt POC basis at $1,160/t. Ukraine's new-crop sunflower 
+seed (SFS) outlook is still under pressure from dry weather.
+In destination markets, sellers lowered their offers of Russian 
+SFO to Turkey, at least partly because Russia set its SFO export 
+tax to zero for August. On Tuesday, Russian SFO was offered at 
+$1,195/t cif Mersin, $30/t below competing offers of Ukrainian SFO. 
+Indian buyers could show some demand for September-ship-
+ment SFO because they have not fully covered their demand for 
+the month. Further out, demand for Ukrainian origin was limited 
+China vegetable oil prices
+$/t
+Loading 
+Mid
+±
+Palm Olein (RBD) cfr south China, 23 Jul
+Prompt
+1,058
++13
+at least partly by concerns about SFS crop conditions in Ukraine. 
+Elsewhere, Ukrainian SFO was traded last week to China 
+at $1,188/t cif. 
+Europe RSO: Demand, weak euro support prompt
+Fob Dutch mill rapeseed oil (RSO) prices edged higher along 
+most of the curve, at least partly on stronger demand for 
+spot positions and a weaker euro against the US dollar.
+The prompt 5-40 days loading assessment gained €3.50/t 
+on the day, to close at €1,041/t, where an August-loading 
+cargo changed hands. August-September-October (ASO) rose 
+in line, settling at the same value as its front month’s trade. 
+November-December-January (NDJ) rose by €3/t to €1,040.50/t, 
+with bids and offers at €1,037/t and €1,044/t, respectively.
+Meanwhile, buyers and sellers alike reconsidered the 
+forward-loading premium for February-March-April (FMA), 
+which shed €1.50/t on the day to close in line with NDJ. 
+Some near-term physical RSO demand may have offset some 
+of the pressure from recent losses in Paris-listed front-month 
+rapeseed futures, which are set to expire later this week, market 
+participants said. Some support of the euro-denominated prices 
+could also be coming from a weaker euro against the US dollar, 
+which fell to its lowest in over a month at the time of reporting. 
+The euro-dollar rate has trended lower this week, following the 
+EU-US trade agreement announced on Sunday, which consigns a 
+15pc tariff on most EU-origin goods entering the US.
+And recent gains in crude oil prices could also support 
+the vegetable oil complex.
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+Copyright © 2025 Argus Media group
+Issue 25-148  |  Tuesday 29 July 2025
+Argus AgriMarkets
+Page 7 of 12
+Dry grains freight rates
+ $/t
+Route
+Size '000t
+ $/t
+±
+Novorossiysk-Alexandria
+65
+13.50
+nc
+Novorossiysk-Qingdao
+65
+35.00
+nc
+Santos-Qingdao
+60
+37.50
+-0.50
+Kalama-Qingdao
+65
+24.45
++0.05
+Vancouver-Qindao
+65
+20.15
++0.05
+Houston-Qingdao
+65
+49.55
+-1.35
+Houston-Rotterdam
+65
+20.35
+-0.75
+Freight rates for Odessa-Qingdao and Odessa-Alexandria that are suspended be-
+cause of the Russia-Ukraine conflict have been temporarily removed from the dry 
+grains freight rates table.
+GRAINS - FREIGHT RATES
+Dry grains freight rates spot
+$/t
+```
+10
+20
+30
+40
+50
+60
+30 Jan 25
+31 Mar 25
+30 May 25
+29 Jul 25
+Novorossiysk-Alexandria
+Houston-Qingdao
+Santos-Qingdao
+KEY PRICES
+Soybeans China cfr 
+diff to CBOT May ¢/bushel
++262.5
+Corn Argentina fob upriver $/t
+198.00
+Corn fob US Gulf coast $/t
+199.30
+Wheat 12.5% Romania-Bulgaria 
+fob CVB $/t 
+246.00
+HRW fob US Gulf coast $/t
+221.75
+Wheat 11.5% Argentina fob 
+upriver $/t
+232.50
+Corn Brazil fob Santos diff to 
+CBOT ¢/bushel
++132.5
+Wheat 11.5% Ukraine fob POC 
+$/t
+233.50
+Milling wheat southeast Asia 
+cfr $/t
+269.00
+Corn China cfr southern ports 
+$/t
+240
+Feed barley Argentina fob 
+Necochea/Bahia Blanca $/t
+225.00
+Soybeans fob US Gulf coast $/t
+401.15
+Corn Romania-Bulgaria fob 
+CVB $/t
+234.64
+SRW fob US Gulf coast $/t
+216.70
+Wheat 13.5% CWRS Canada fob 
+Vancouver $/t
+259.14
+Soybeans Brazil fob Paranagua 
+diff to CBOT
++52.5
+Corn Ukraine fob POC $/t
+248.00
+Wheat 11% France fob Rouen $/t
+233.78
+Wheat 12.5% Russia fob Novo-
+rossiysk $/t
+238.50
+ASW fob Western Australia $/t
+255.00
+APW fob Western Australia $/t
+258.00
+Milling wheat Morocco cfr $/t
+245.00
+Ukraine oilseed spot prices
+ $/t
+Bid
+Offer
+Mid
+±
+Sunflower seed cpt POC
+556.00
+565.00
+560.50
+nc
+Rapeseed cpt POC
+545.00
+555.00
+550.00
+nc
+Rapeseed cpt Reni/Izmail
+527.00
+537.00
+532.00
+nc
+Rapeseed dap Constanta €/t
+469.00
+480.00
+474.50
++2.00
+Rapeseed dap Constanta $/t
+543.00
+556.00
+549.50
+-2.00
+Rapeseed dap Izov $/t
+525.00
+535.00
+530.00
+nc
+Soybeans non-GMO cpt POC
+425.00
+435.00
+430.00
+nc
+Soybeans GMO cpt POC
+390.00
+400.00
+395.00
+nc
+Soybeans non-GMO cpt Reni/Izmail
+387.00
+400.00
+393.50
+nc
+Soybeans GMO cpt Reni/Izmail
+387.00
+400.00
+393.50
+nc
+Sunflower seeds dap Constanta $/t
+540.00
+560.00
+550.00
+nc
+OILSEEDS – UKRAINE MARKET
+Oilseed meal spot prices
+ $/t
+Bid
+Offer
+Mid
+±
+Argentina
+Soybean meal fob upriver
+283.29
+288.81
+286.05
+-3.86
+Soybean meal fob upriver $/st
+257.00
+262.00
+259.50
+-3.50
+Ukraine
+Sunflower meal granulated fob POC
+242.00
+252.00
+247.00
+nc
+Sunflower meal non-granulated fob POC
+237.00
+247.00
+242.00
+nc
+Sunflower meal granulated cpt POC
+230.00
+240.00
+235.00
+nc
+Sunflower meal non-granulated cpt POC
+225.00
+235.00
+230.00
+nc
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+Copyright © 2025 Argus Media group
+Issue 25-148  |  Tuesday 29 July 2025
+Argus AgriMarkets
+Page 8 of 12
+NEWS
+Indonesian palm oil stocks fall in May: Gapki
+Indonesia's palm oil inventories dropped in May as exports 
+rose, data from Indonesian palm oil association Gapki show.
+Inventories fell by 4.3pc to 2.9mn t in May, having 
+climbed to 3mn t in April, according to Gapki.
+Palm oil stock levels typically indicate supply and de-
+mand trends, with market participants paying particular at-
+tention to Indonesia's monthly data, as the country produces 
+over half of the world's palm oil.
+Indonesia exported about 2.67mn t of palm oil products 
+in May, which is up by 50pc from the 1.78mn t exported dur-
+ing the previous month. The largest export increase was in 
+processed palm oil product exports, which rose by 59pc on 
+the month to 1.97mn t, according to Gapki.
+Exports to India, the EU, China, Pakistan, Bangladesh, 
+and the US rose in May from April, with shipments to India 
+alone accounting for an additional 230,000t. Shipments to 
+Russia declined by 27,000t over the same period, according 
+to Gapki.
+Processed palm kernel oil (PKO) exports in May fell to 
+94,000t from 116,000t in April. Total exports of oleochemi-
+cals rose to 437,000t in May from 368,000t in April.
+Indonesian CPO production dropped by 7pc, to 4.16mn 
+t in May from 4.48mn t in April. PKO output declined to 
+396,000t from 425,000t in April.
+Indonesia's palm oil consumption fell by 3.4pc on the 
+month but rose by 4.4pc on the year, to 2.03mn t. The year-
+on-year increase is partly helped by higher demand from the 
+biodiesel sector.
+By Sahil Shaw
+Argentina soy crush accelerates as harvest ends
+Argentina’s soybean crush accelerated in June, pushing 
+above year prior levels for the first time this marketing year, 
+as the country’s soybean harvest came to an end, according 
+to information from the nation’s Economy Ministry.
+Mills crushed 4.06mn metric tons (t) of soybeans in the 
+month, an increase of 2.2pc from June 2024, and up 4.4pc 
+from May of this year. Argentina soybean crush historically 
+peaks in May, before declining through February of the next 
+year ahead of the start of the soybean harvest. The month of 
+June saw Argentina's soybean harvest advance rapidly, follow-
+ing delays from excessive rain earlier in the year, likely con-
+tributing to the boost to soybean crushing during the month. 
+Following the increase in crushing, the country’s mills 
+produced 788,200t of soybean oil and 3.02mn t of soybean 
+meal, up 0.7pc and 1.9pc from June of the previous year, 
+respectively. 
+Argentina’s soybean harvest for 2024-25 reached 98.3pc 
+complete by 25 June and was finished the following week, 
+according to the Buenos Aires Grain Exchange (Bage). The 
+Exchange estimates the country produced 50.3mn t of 
+soybeans in 2024-25, compared with 50.2mn t in 2023-24. 
+Through June of the April-March marketing year, Argentina's 
+soybean crush had reached only 11.3mn t, down 3.7pc from 
+the volume crushed over the same period in the previous 
+year. With the outlook for increased Argentina soybean pro-
+duction, and the so far reduced pace of soybean crush, it is 
+likely crushing activity will remain elevated into the month 
+ahead.
+Sunflower seeds
+Argentina’s sunflower crush was boosted in June, as it was in 
+May, by the country’s record 2024-25 sunflower crop. 
+Argentina's sunflower seed production is estimated at 
+5mn t for the 2024-25 marketing year, up 1.4mn t from the 
+volume produced in 2023-24, according to Bage.
+Argentinian mills crushed 488,700t of sunflower seeds 
+in June, a jump of 37pc from the same month in 2024 and 
+up by 4.4pc from May. Sunflower oil production grew 40.6pc 
+from a year earlier to 224,500t and sunflower meal output 
+increased 42.1pc to 216,000t.
+By Jeffrey T. Lewis
+Argentina corn sales stall on tax cut uncertainty
+Argentina's corn market, which stalled on 28-29 July because 
+buyers were waiting for the government to release a mea-
+sure cutting export taxes, is expected to rebound once the 
+information is officially published.
+President Javier Milei last weekend announced perma-
+nent cuts to the levies, saying they took effect immediately. 
+But for the measure to become official, it must first be pub-
+lished in the government's official gazette, which is expected 
+to happen on Wednesday.
+There were few offers to sell corn on Tuesday and no 
+bids to buy the grain, according to market participants. Due 
+to the lack of trading, the Argus assessed price for Argentina 
+fob upriver corn fell by 1pc from the close of last week to 
+$198/metric tonne (t), despite the September Chicago Board 
+of Trade (CBOT) futures being down at the close of Tuesday 
+by 2.6pc from the close of the previous week.
+The official posting of the announcement could spur ad-
+ditional offers as well, as cutting the export tax will result in 
+increased revenue for farmers.
+The Milei administration in January reduced the export 
+tax temporarily, with the levies scheduled to rise again at 
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+Copyright © 2025 Argus Media group
+Issue 25-148  |  Tuesday 29 July 2025
+Argus AgriMarkets
+Page 9 of 12
+the start of July. The government extended the tax cuts for 
+wheat and barley in May through the end of March 2026, but 
+allowed the other taxes to return to their previous levels on 
+1 July.
+Corn sales rose in June, ahead of the higher taxes, com-
+pared with a year earlier, when the export tax was still at 
+the higher level. Argentina exported 3.2mn t of corn in June, 
+up from 2.3mn t in the same month a year earlier, according 
+to information provided by the Buenos Aires Grain Exchange 
+and Argentina's statistics agency.
+In Argentina no laws or decrees become official un-
+til published in the official government gazette. Market 
+sources said they expect the tax measure to be published on 
+Wednesday, but economy ministry officials were not immedi-
+ately available to confirm that date.
+By Jeffrey T. Lewis
+BR's Parana winter corn crop conditions worsen
+Crop conditions of the 2024-25 second corn crop in Brazil's 
+southern Parana state have deteriorated for five consecutive 
+weeks because of a frost that hit main producing regions in 
+late June. 
+Areas considered to be of good quality fell to 60pc from 
+62pc of the total still in fields in the week ended 28 July, ac-
+cording to the department of rural economics Deral. Those 
+evaluated in medium and bad conditions rose by 1 percent-
+age point each to 17pc and 23pc, respectively.  
+Winter corn harvesting continues to progress fast, advanc-
+ing by 11 percentage points to 64pc of the state's sowed area. 
+But rainfall in some areas last week hindered work and the 
+2024-25 progress remains behind on the yearly comparison. 
+The 2023-24 crop was 85pc harvested at this time in 2024. 
+Most areas continue to report above-expected yields, 
+despite the worsening conditions, Deral said. 
+Wheat 
+Parana finished planting its 2025 wheat crop by 21 July, but 
+harvesting is yet to start.
+Crops conditions improved this week following precipita-
+tions that helped recover areas hit by a prolonged drought 
+earlier in the cycle. Areas rated in good quality rose by 1 
+percentage points to 83pc from 21-28 July, while those in 
+medium conditions fell to 10pc from 11pc a week prior. Ar-
+eas considered to be of bad quality continue to account for 
+7pc, according to Deral. 
+By Nathalia Giannetti 
+Brazil's winter corn harvest reaches 66pc
+Brazil's 2024-25 winter corn harvest reached 66.1pc of the 
+national planted area on the week ended 26 July, up from 
+55.5pc a week earlier but still lagging on the year, according 
+to national supply company Conab.
+ 
+ That is behind the 86pc progress in the 2023-24 cycle and 
+the 70.1pc five-year average for this period.
+ 
+ Activities in northeastern Piaui state advanced the most, 
+rising to 86pc from 63pc a week prior.
+Summer corn
+ 
+ Harvesting activities for the 2024-25 summer corn are 
+nearly finished at 99.3pc on the week ended 26 July, accord-
+ing to Conab.
+ 
+ Works rose from 98.4pc a week prior.
+ 
+ The progress is in line with the previous year's 99.4pc and 
+the 99.2pc five-year average for the period.
+ 
+ Works are yet to finish in Maranhao, Piaui and Santa Cata-
+rina states.
+Cotton
+ 
+ The 2024-25 cotton harvest reached 21.7pc of the total 
+expected area nationwide, up from 16.7pc a week earlier.
+ 
+ That is behind the 24.8pc progress in the same period last 
+year and the 33.9pc five-year average.
+ 
+ Activities in central-western Mato Grosso do Sul state 
+advanced the most, rising to 60pc from 32pc a week prior.
+Wheat
+ 
+ Planting of the 2025 wheat crop reached 98.3pc, rising by 
+1.4 percentage point from the previous week.
+ 
+ The pace is slightly behind the 98.8pc progress in the 
+previous season and the 98.6pc five-year average for the 
+period.
+ 
+ Southern Rio Grande do Sul and Santa Catarina states are 
+yet to finish activities.
+ 
+ The 2025 wheat harvest is in its early stages, reaching 
+2.6pc of the total expected area nationwide, an increase of 
+0.2 of a percentage point from a week earlier.
+ 
+ That is behind the 4.1pc progress in the same period last 
+year and the 3.3pc five-year average.
+ 
+ Central-western Goias and southeastern Minas Gerais are 
+the only states where harvesting activities have started.
+By Bruno Castro
+Brazil's Anec lowers July soy exports forecast
+Brazil's national association of cereal exporters Anec de-
+creased its outlook for soybean exports in July by 958,000 
+metric tonnes (t), based on line-up schedule data. 
+The country is now forecast to ship approximately 12.1mn 
+t this month, which remains above the 9.6mn t exported in 
+July 2024 thanks to a record 2024-25 production. 
+But volumes are below the 13.5mn t shipped in June be-
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+Copyright © 2025 Argus Media group
+Issue 25-148  |  Tuesday 29 July 2025
+Argus AgriMarkets
+Page 10 of 12
+cause the Brazilian soybean export season is now approach-
+ing its end.
+Anec estimates soybean exports at almost 2.6mn t on 27 
+July-2 August, up from around 2.3mn t a week prior.
+Corn
+Brazil is now set to export approximately 4.2mn t of corn 
+this month, following a weekly upwards revision of 38,100t. 
+That is still below the 4.7mn t exported in July 2024 be-
+cause the start of this season's winter corn has been slow. 
+But shipments should rise significantly from the 568,670t 
+exported in June thanks to the beginning of Brazil's corn 
+export season and acceleration of field works this month. 
+Brazil's corn exports are expected to reach nearly 1.8mn 
+t this week, above the 1.2mn exported on 20-26 July, ac-
+cording to shipment schedule data.
+By Nathalia Giannetti
+Brazilian state exempts carinata from taxes
+The government of Brazil's central-western Mato Grosso do 
+Sul state exempted carinata and other agricultural products 
+from taxes, aiming to diversify oilseed production in the 
+region. 
+The decree determines that the tax should only be col-
+lected after the harvested grains have been industrialized. It 
+also exempts chia, sesame, chickpea, lentil and linseed.
+Carinata is a potential feedstock in biodiesel and sustain-
+able aviation fuel (SAF) production. It can be grown on idle 
+agricultural acreage during the fall and winter. 
+Carinata has 34pc oil content, while soybean has around 
+21pc, according to Brazil's agriculture research center Em-
+brapa.
+Brazilian authorities are looking for alternative inputs to 
+produce biofuels because of the government's plans to in-
+crease biodiesel blending requirements to 20pc by 2030 from 
+14pc today, as well as increasing SAF production to reach 
+the target of a 10pc reduction in greenhouse gas emissions 
+on domestic flights by 2037.
+Brazil produced around 75pc of its biodiesel using soy-
+bean oil in the first half of 2025, according to oil regulator 
+ANP. Carinata did not represent a significant share of the 
+production in the period.
+By João Marinho
+US, China aim to delay higher tariffs: Beijing
+The US-China trade talks in Stockholm concluded with an 
+agreement to push for an extension of the 10 August dead-
+line for the snapback of even higher tariffs on each other's 
+imports, a senior Chinese official said Tuesday.
+Senior government officials from the US and China, 
+who have been meeting in Stockholm since Monday morn-
+ing, agreed to push for an extension of the tariff deadline, 
+Chinese state news agency Xinhua reported, quoting vice-
+minister of commerce Li Chenggang. Extending the 10 August 
+deadline would require an executive order by President Don-
+ald Trump, and a similar authorization by Chinese president 
+Xi Jinping.
+Trump told reporters Tuesday that US treasury secretary 
+Scott Bessent, who led the US delegation, "felt very good 
+about the meeting". Trump, who was returning to Washing-
+ton after a brief stay at his golf resort in Scotland, said that 
+he will receive a full briefing on Wednesday and will then 
+make a decision on whether to extend the 10 August dead-
+line. "We'll either approve it or not," Trump said.
+The US is assessing a 30pc broad tariff on imports from 
+China, in addition to baseline tariffs in existence before 
+January. China is charging a broad 10pc tariff on imports 
+from the US, and an extra 10-15pc on energy and agricultural 
+commodities, in addition to tariffs assessed as of January.
+Broad tariff rates imposed by the US and China were 
+slated to increase by 24 percentage points unless a deal is 
+agreed to by 10 August. Li did not provide a new timeline for 
+the scheduled increase.
+The two governments worked since May to prevent a fur-
+ther escalation in trade disputes after Trump began to impose 
+tariffs on all imports from China and Beijing responded in kind.
+The previous rounds of talks in Geneva and London 
+paused the escalation in tariffs but the two countries contin-
+ued to take other measures to curb bilateral trade.
+Most recently, Beijing stopped granting exemptions for 
+Chinese importers from tariffs applied on petroleum coke 
+and most US agricultural products, including soybeans, 
+grains and meat.
+The US administration separately announced earlier this 
+month it would impose a hefty anti-dumping duty on imports 
+of anode-grade graphite products from China.
+Trump via a social media post today confirmed that he is 
+considering a visit to China, at Xi's invitation. Trump previ-
+ously suggested he would be able to resolve all outstanding 
+trade disputes between the two countries by negotiating 
+directly with Xi.
+By Haik Gugarats
+UP to buy Norfolk Southern in $85bn deal
+Western US railroad Union Pacific (UP) has agreed to pur-
+chase fellow Class I carrier Norfolk Southern in an $85bn 
+deal to create the first transcontinental US railroad.
+If approved by federal regulators, the new $250bn entity 
+will connect 50,000 miles of track across 43 states and link 
+up about 100 ports.
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+Copyright © 2025 Argus Media group
+Issue 25-148  |  Tuesday 29 July 2025
+Argus AgriMarkets
+Page 11 of 12
+The new Union Pacific Transcontinental Railroad “will 
+transform the US supply chain” and “unleash the industrial 
+strength of American manufacturing”, the carriers said on 
+Tuesday.
+The merger partners hope to complete the transaction 
+by early 2027. They expect to file within six months their 
+application with US rail regulator the Surface Transportation 
+Board, which will have to approve the deal.
+UP chief executive Jim Vena will lead the combined en-
+tity and has promised to stay on for at least five years.
+UP now operates in 23 western states, Norfolk Southern 
+in 22 states in the eastern US. A new, combined carrier 
+“builds on President Abraham Lincoln’s vision of a transcon-
+tinental railroad”, Vena said.
+The partners expect the merger will result in $2.75bn/
+yr in savings, but they expect that every union worker will 
+have a job opportunity in the new company.
+Using 2024 results, the combined carrier would have an-
+nual revenues of about $36bn.
+The proposed merger would dwarf Canadian Pacific's 
+$31bn merger with Kansas City Southern in 2023, which cre-
+ated the largest single US rail operator and the only railroad 
+that links the US, Canada and Mexico. UP and Norfolk South-
+ern said the combined company will be able to compete 
+more effectively against the Canadian carriers “to win back 
+US freight volume and American jobs”.
+More options, efficiency promised
+Shippers will enjoy new options in areas where rail connec-
+tions are less efficient, particularly in the Ohio and Missis-
+sippi river valleys, the railroads said. And the carriers are 
+promising rail customers seamless service that will improve 
+transit times, often by several days by eliminating transfers 
+where rail cars are handed off.
+This would create an “enormous opportunity to grow in 
+lanes” where rail would not have been considered a viable 
+option, Norfolk Southern chief executive Mark George said, 
+pointing to rail traffic on either side of the Mississippi River 
+plagued by “too much hassle, too much extended time and, 
+frankly, too much cost”.
+The carriers are eyeing an opportunity to wrest market 
+share away from long-haul trucking, barges and pipelines.
+Rail analysts have been touting the potential for a big 
+US rail merger since June, when Vena floated the benefits 
+of a mega-merger. But a UP-Norfolk Southern combination 
+will face a higher level of scrutiny from STB than previous 
+transactions. 
+While past applicants had to demonstrate merely that 
+proposed transactions would not harm competition, the STB 
+revised its rules in 2001 to require would-be merger partners 
+to demonstrate that they will enhance competition.
+Before their merger to create the CPKC combination 
+Canadian Pacific and Kansas City Southern were the smallest 
+of the seven Class I railroads, which made for an easier case 
+before regulators. That merger was not without drama, as 
+Canadian Pacific  endured a bidding war against Canadian 
+National to win the designation of being the only railroad 
+that links the US, Canada and Mexico.
+Confident of regulatory approval
+The merger partners argue creation of a new transconti-
+nental railroad will enhance competition and should pass 
+regulatory muster.
+STB “will approve this deal,” Vena said. “We’re very con-
+fident about that or we wouldn’t have taken this step.”
+But UP and Norfolk Southern’s timeline may be opti-
+mistic, said Mike Steenhoek, executive director of the Soy 
+Transportation Coalition. He thinks a deal this complex 
+may require three years to win regulatory approval, and he 
+expects the Justice Department and members of Congress 
+will weigh in.
+Argus Fertilizer 
+Europe Conference
+21-23 October 2025 | Lisbon, Portugal 
+www.argusmedia.com/fertilizer-europe
+GROUP 
+DISCOUNTS 
+AVAILABLE
+Europe’s largest commercial networking 
+event for fertilizer trade
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+Issue 25-148  |  Tuesday 29 July 2025
+Argus AgriMarkets
+illuminating the markets®
+Agriculture
+Publisher
+Adrian Binks
+Global compliance officer
+Vladas Stankevicius
+Chief commercial officer
+Martin Gijssel
+President, Expansion Sectors
+Christopher Flook
+Global head of editorial
+Neil Fleming
+Editor in chief
+Jim Washer
+Editorial manager
+Jade Delafraye
+Tel:  +44 20 7780 4200
+agriculture@argusmedia.com
+Customer support and sales:
+support@argusmedia.com
+sales@argusmedia.com
+London, Tel: +44 20 7780 4200
+Houston, Tel: +1 713 968 0000 
+Singapore, Tel: +65 6496 9966
+Argus AgriMarkets is published by Argus Media group
+Registered office
+Lacon House, 84 Theobald’s Road, London, WC1X 8NL  
+Tel:  +44 20 7780 4200   
+ISSN: 2635-1463
+Copyright notice
+Copyright © 2025 Argus Media group
+All rights reserved
+All intellectual property rights in this publication and 
+the information published herein are the exclusive 
+property of Argus and/or its licensors (including 
+exchanges) and may only be used under licence 
+from Argus. Without limiting the foregoing, by 
+accessing this publication you agree that you will 
+not copy or reproduce or use any part of its contents 
+(including, but not limited to, single prices or any 
+other individual items of data) in any form or for any 
+purpose whatsoever except under valid licence from 
+Argus. Further, your access to and use of data from 
+exchanges may be subject to additional fees and/or 
+execution of a separate agreement, whether directly 
+with the exchanges or through Argus.
+Trademark notice
+ARGUS, the ARGUS logo, ARGUS MEDIA, INTEGER,  
+ARGUS AGRIMARKETS , other ARGUS publication titles 
+and ARGUS index names are trademarks of Argus 
+Media Limited. Visit www.argusmedia.com/Ft/
+trademarks for more information.
+Disclaimer
+The data and other information published herein (the 
+“Data”) are provided on an “as is” basis. Argus and its 
+licensors (including exchanges) make no warranties, 
+express or implied, as to the accuracy, adequacy, 
+timeliness, or completeness of the Data or fitness 
+for any particular purpose. Argus and its licensors 
+(including exchanges) shall not be liable for any loss, 
+claims or damage arising from any party’s reliance 
+on the Data and disclaim any and all liability related 
+to or arising out of use of the Data to the full extent 
+permissible by law.
+All personal contact information is held and used in 
+accordance with Argus Media’s Privacy Policy https://
+www.argusmedia.com/en/privacy-policy
+ANNOUNCEMENTS
+Ukraine agricultural markets coverage
+Argus has resumed its spot prices for the Pivdennyi, 
+Odesa and Chornomorsk (POC) ports location. Forward 
+POC grain assessments, as well as several freight 
+rates originating in Ukraine, remain suspended.Argus 
+will continue to monitor the situation and will provide 
+further announcements in due course. Please contact 
+agriculture@argusmedia.com with any questions.
+The UP-Norfolk Southern announcement will put pressure 
+on the remaining two Class I carriers, western carrier BNSF 
+and eastern US railroad CSX, to pursue a merger deal, Steen-
+hoek said. And just like when Canadian Pacific was buying 
+Kansas City Southern, UP could face competition to acquire 
+Norfolk Southern.
+“Many agricultural and other railroad shippers will be 
+concerned that further consolidation in the industry will 
+result in diminished competition,” Steenhoek noted.
+Under the deal, Norfolk Southern shareholders would 
+receive 1 UP common share and $88.82 in cash for each 
+Norfolk Southern share.
+By David Ivanovich and Anna Harmon
+.
+Licensed to: Mohamed BOUNOUAR, OCP S.A.

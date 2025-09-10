@@ -1,0 +1,2109 @@
+Argus AgriMarkets
+Issue 25-149  |  Wednesday 30 July 2025
+Daily grains, seeds and oils prices, news and analysis
+Copyright © 2025 Argus Media group
+SUMMARY
+Wheat: Russian wheat offers to Egypt diverge
+Some sellers of Russian 12.5pc protein content milling wheat 
+cut their offers on a cif Egypt basis on Wednesday, but 
+buyers remained in a wait-and-see mode and were largely 
+absent from the market.
+Feed grains: Rains boost Europe feed wheat outlook
+Rains across much of Europe — including Ukraine, Germany 
+and the Baltics — could result in a larger share of feed wheat 
+than anticipated earlier, lifting the outlook for this grade and 
+pressuring its prices further below those of milling wheat.
+Brazil corn: Market empties on high prices
+Negotiations in the Barcarena/Itaqui and Santos/Tubarao 
+corn cargo markets emptied on Wednesday following a surge 
+in port differentials' levels a day prior, with buyers still un-
+willing to match offers. 
+China soybeans: Market activity picks up
+Chinese buyers eyed Brazilian soybeans to increase sup-
+plies for the fourth quarter of 2025, keeping away from US 
+soybeans on a continued lack of clarity about rules for US 
+soybean exports to China.
+Global vegoils: Palm olein prices rise further
+China-bound palm olein prices rose in the week to 30 July, 
+supported by a report of lower palm oil stocks in Indonesia 
+and rising prices in the wider vegetable oil complex.
+Europe RSO: Front curve edges lower
+Fob Dutch mill rapeseed oil (RSO) prices edged lower across 
+most of the curve, with a weakening euro largely offsetting 
+mostly lower rapeseed futures.
+US corn likely to attract Spanish buyers
+Buyers in Spain’s Mediterranean ports are likely to focus on 
+booking spot volumes of US corn instead of Brazilian on the 
+back of a new EU-US trade deal.
+Key prices
+Low
+High
+Mid
+±
+Wheat $/t
+12.5% Romania-Bulgaria fob CVB
+242.00
+245.00
+243.50
+-2.50
+12.5% Russia fob Novorossiysk
+238.00
+240.00
+239.00
++0.50
+11.5% Ukraine fob POC
+231.00
+235.00
+233.00
+-0.50
+11% France fob Rouen 
+232.23
+236.82
+234.53
++0.75
+12.5% Baltic fob
+232.23
+237.97
+235.10
+-0.12
+HRW fob US Gulf coast
+223.03
++1.28
+SRW fob US Gulf coast
+214.49
+-2.21
+13.5% CWRS Canada fob Vancouver
+253.62
+260.97
+257.30
+-1.84
+11.5% Argentina fob upriver
+230.00
+235.00
+232.50
+nc
+ASW fob Western Australia
+251.00
+261.00
+256.00
++1.00
+Milling Morocco cfr
+241.00
+249.00
+245.00
+nc
+Feed grade Spanish Med cif
+224.00
+238.00
+231.00
+-0.25
+Milling southeast Asia cfr*
+266.50
+269.00
+267.75
+-1.25
+Corn $/t
+Corn Spanish Med cif 
+225.00
+232.00
+228.50
+nc
+Ukraine fob POC
+240.00
+256.00
+248.00
+nc
+Romania-Bulgaria fob CVB
+230.22
+238.83
+234.53
+-0.11
+fob US Gulf coast
+195.56
+-3.74
+fob Santos diff to CBOT ¢/bushel
++120.0
++145.0
++132.5
+nc
+Argentina fob upriver
+199.00
+205.00
+202.00
++4.00
+China cfr southern ports
+240
+nc
+Feed barley $/t
+Ukraine fob Reni/Izmail
+212.00
+219.00
+215.50
++1.50
+Argentina fob Necochea/BB
+218.00
+228.00
+223.00
+-2.00
+Soybeans ¢/bushel
+China cfr diff to CBOT
++260.0
++265.0
++262.5
+nc
+Brazil fob Paranagua diff to CBOT
++50.0
++60.0
++55.0
++2.5
+fob US Gulf coast $/t
+393.25
+-7.90
+Vegetable oils, $/t
+SFO fob northwest Europe 6 ports
+1,250.00
+1,275.00
+1,262.50
+nc
+SFO Ukraine fob POC, 29 Jul
+1,155.00
+1,185.00
+1,170.00
++25.00
+RSO fob Dutch mill
+1,190.15
+1,194.74
+1,192.45
+-7.83
+SBO waterborne fob upriver
+1,106.28
+1,128.33
+1,117.31
+-29.98
+SBO crude degummed fob Iowa ¢/lb
+58.03
+58.53
+58.28
+-1.01
+Palm Olein (RBD) cfr south China, 30 Jul
+1,060
++2
+Oilseed meal, $/t
+SBM Argentina fob upriver
+280.54
+287.15
+283.85
+-2.21
+SFM granulated Ukraine fob POC
+242.00
+252.00
+247.00
+nc
+*origin for low is Black Sea and for high is Black Sea
+Available on the Argus Publications App 
+Black Sea wheat prices
+$/t
+hhhh
+210
+220
+230
+240
+250
+260
+31 Jan
+7 Mar
+11 Apr
+21 May
+26 Jun
+11.5% Ukraine POC
+12.5% Romania-Bulgaria CVB
+12.5% Russia Novorossiysk
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+Copyright © 2025 Argus Media group
+Issue 25-149  |  Wednesday 30 July 2025
+Argus AgriMarkets
+Page 2 of 11
+GRAINS – WHEAT MARKET
+Russian wheat offers to Egypt diverge
+Some sellers of Russian 12.5pc protein content milling wheat 
+cut their offers on a cif Egypt basis on Wednesday, but 
+buyers remained in a wait-and-see mode and were largely 
+absent from the market.
+Some sellers offered at $252/t cif Egypt for August-
+September Handysize cargoes, after market participants 
+discussed deals struck in recent days. But others kept their 
+offers flat on the day at $258/t cif. One reason for this 
+emerging spread could be that sellers seeking higher prices 
+offered more prompt delivery in August.
+But at least some buyers in Egypt count on cif prices fall-
+ing further as harvest pressure mounts closer to September, 
+market participants said.
+Meanwhile, in Russia’s fob market, some market partici-
+pants said that the number of offers could ramp up in antici-
+pation of export taxes making a return for wheat in coming 
+weeks if the Russian rouble continues to weaken against the 
+US dollar.
+In Ukraine, wet weather in western and central areas 
+has caused harvest delays and poses a risk to crop quality. 
+In the country's domestic market, the premium of milling 
+wheat over feed widened on Wednesday, closer to $10/t for 
+volumes delivered to ports in the second half of August. And 
+some market participants increased their offers for milling 
+wheat in anticipation of a tighter outlook, marking a shift in 
+sentiment from recent weeks.
+CVB 12.5pc rationale
+The Argus 12.5pc CVB spot price gave back Tuesday's 
+gains, closing at $243.50/t fob on Wednesday. 
+Buyers took a step back after booking a small number of 
+cargoes on Tuesday, and sellers revised their offers in the 
+second half of the trading session to $245/t.
+INTERNATIONAL WHEAT PRICES
+Delivered wheat spot prices
+$/t
+Low
+High
+Mid
+±
+Milling wheat Southeast Asia cfr*
+266.50
+269.00
+267.75
+-1.25
+Milling wheat Morocco cfr
+241.00
+249.00
+245.00
+nc
+Wheat feed grade cif Spanish Med
+224.00
+238.00
+231.00
+-0.25
+*origin for low is Black Sea and for high is Black Sea
+Canada wheat fob spot prices
+ $/t
+Bid
+Offer
+Mid
+±
+13.5% CWRS fob Vancouver
+253.62
+260.97
+257.30
+-1.84
+diff to MGEX spring wheat Sep con-
+tract ¢/bushel
++113.00
++133.00
++123.00
+-5.00
+Argentina wheat fob spot prices
+ $/t
+Bid
+Offer
+Mid
+±
+Wheat 11.5% fob upriver
+230.00
+235.00
+232.50
+nc
+Wheat 12% fob upriver
+230.00
+235.00
+232.50
+nc
+Baltic wheat fob spot prices
+€/t
+Bid
+Offer
+Mid
+±
+Wheat feed grade
+186.25
+190.25
+188.25
++0.75
+Wheat 12.5pc
+202.25
+207.25
+204.75
++0.75
+Wheat 14pc
+222.25
+227.25
+224.75
++0.75
+Black Sea wheat fob spot prices
+$/t
+Bid
+Offer
+Mid
+±
+Romania-Bulgaria
+Wheat 12.5% fob CVB
+242.00
+245.00
+243.50
+-2.50
+Wheat 11.5% fob CVB
+237.00
+240.00
+238.50
++2.00
+Wheat feed grade fob CVB
+230.00
+240.00
+235.00
++3.25
+Russia
+Wheat 12.5% fob Novorossiysk
+238.00
+240.00
+239.00
++0.50
+Ukraine
+Wheat 12.5% fob POC
+231.00
+242.00
+236.50
+-0.50
+Wheat 11.5% fob POC
+231.00
+235.00
+233.00
+-0.50
+Wheat feed grade fob POC 
+220.00
+226.00
+223.00
+-0.50
+US wheat fob prices
+ $/t
+Loading 
+Mid
+±
+HRW US Gulf coast month 1
+Aug
+223.03
++1.28
+SRW US Gulf coast month 1
+Aug
+214.49
+-2.21
+Australia milling wheat spot prices
+$/t
+Low
+High
+Mid
+±
+ASW fob Western Australia
+251.00
+261.00
+256.00
++1.00
+APW fob Western Australia
+254.00
+264.00
+259.00
++1.00
+France wheat outright fob spot prices
+Bid
+Offer
+Mid
+±
+Wheat 11% fob Rouen €/t
+202.25
+206.25
+204.25
++1.50
+Wheat 11% fob Rouen $/t
+232.23
+236.82
+234.53
++0.75
+.
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+Issue Ref: 648388
+
+Copyright © 2025 Argus Media group
+Issue 25-149  |  Wednesday 30 July 2025
+Argus AgriMarkets
+Page 3 of 11
+France wheat cpt prices
+€/t
+Delivery
+Bid
+Offer
+Mid
+±
+Rouen
+Wheat 11% cpt diff to Euronext 
+milling wheat Sep contract
+Spot
+3.00
+4.00
+3.50
++1.50
+Wheat 11% cpt July basis
+Spot
+199.50
+200.50
+200.00
++3.00
+Wheat 11% cpt flat
+Spot
+200.00
+201.00
+200.50
++3.00
+Wheat 11% cpt diff to Euronext 
+milling wheat Dec contract
+Oct-Dec
++1.00
++2.00
++1.50
++1.00
+Wheat 11% cpt July basis
+Oct-Dec
+201.50
+202.50
+202.00
++1.50
+Wheat 11% cpt diff to Euronext 
+milling wheat Mar contract
+Jan-Mar
++1.00
++2.00
++1.50
++1.00
+Wheat 11% cpt July basis
+Jan-Mar
+206.50
+207.50
+207.00
++1.50
+La Pallice
+Wheat 11% cpt diff to Euronext 
+milling wheat Sep contract
+Spot
+2.00
+3.00
+2.50
++0.50
+Wheat 11% cpt July basis
+Spot
+198.50
+199.50
+199.00
++2.00
+Dunkirk
+Wheat 11% cpt diff to Euronext 
+milling wheat Sep contract
+Spot
+2.00
+3.00
+2.50
++0.50
+Wheat 11% cpt July basis
+Spot
+198.50
+199.50
+199.00
++2.00
+Ukraine wheat cpt spot prices
+ $/t
+Bid
+Offer
+Mid
+±
+POC ports
+Wheat 12.5% cpt POC
+227.00
+230.00
+228.50
++0.50
+Wheat 11.5% cpt POC
+225.00
+228.00
+226.50
++0.50
+Wheat feed grade cpt POC
+215.00
+220.00
+217.50
+-2.50
+Danube river ports
+Wheat 12.5% cpt Reni/Izmail
+224.00
+230.00
+227.00
+nc
+Wheat 11.5% cpt Reni/Izmail
+222.00
+228.00
+225.00
+nc
+Wheat feed grade cpt Reni/Izmail
+214.00
+220.00
+217.00
+-2.00
+Ukraine wheat dap spot prices
+Bid
+Offer
+±
+Milling wheat dap Constanta €/t
+189.00
+203.00
+-2.00
+Milling wheat dap Constanta $/t
+218.00
+234.00
+-3.00
+Milling wheat dap Izov $/t
+200.00
+220.00
+nc
+Wheat feed grade dap Constanta €/t
+185.00
+195.00
+-2.00
+Wheat feed grade dap Constanta $/t
+214.00
+225.00
+-3.00
+Wheat feed grade dap Izov $/t
+195.00
+210.00
+-2.50
+LOCAL WHEAT CPT/DAP PRICES
+BARLEY PRICES
+Argentina barley spot prices
+ $/t
+Bid
+Offer
+Mid
+±
+Feed barley fob Necochea/Bahia 
+Blanca
+218.00
+228.00
+223.00
+-2.00
+Malting barley fob Necochea/Bahia 
+Blanca (25 Jul)
+270.00
+275.00
+272.50
+nc
+Ukraine feed barley spot prices
+Bid
+Offer
+Mid
+±
+Feed barley cpt POC $/t
+211.00
+215.00
+213.00
+nc
+Feed barley premium to China cpt 
+POC $/t
+na
+na
+0.000
+nc
+Feed barley cpt POC inc. premium 
+to China $/t
+211.00
+215.00
+213.00
+nc
+Feed barley fob Reni/Izmail $/t
+212.00
+219.00
+215.50
++1.50
+Feed barley cpt Reni/Izmail $/t
+208.00
+212.00
+210.00
+nc
+Feed barley dap Constanta €/t
+174.00
+183.00
++0.50
+Feed barley dap Constanta $/t
+201.00
+211.00
+nc
+Feed barley dap Izov $/t
+190.00
+210.00
+nc
+Recently updated grains datasets
+ 
+ Ukraine corn exports 
+ 
+ Ukraine's wheat and barley exports 
+ 
+ US crop progress and crop conditions 
+ 
+ Russia wheat harvest progress 
+ 
+ Russia Grain Export Taxes 
+ 
+ French wheat crop conditions and development 
+ 
+ Canada wheat exports 
+Ukraine fob Danube river spot prices
+$/t
+Bid
+Offer
+Mid
+±
+Wheat 12.5% fob Reni/Izmail
+224.00
+234.00
+229.00
+nc
+Wheat 11.5% fob Reni/Izmail
+222.00
+232.00
+227.00
+nc
+Wheat feed grade fob Reni/Izmail
+216.00
+224.00
+220.00
+-1.00
+UKRAINE FOB DANUBE RIVER PRICES
+Standard milling wheat to SE Asia, cfr Java
+$/t
+hhhh
+250
+255
+260
+265
+270
+275
+280
+ 31 Jan
+ 7 Mar
+ 11 Apr
+ 21 May
+ 26 Jun
+ 
+value low
+midpoint
+value high
+France wheat outright fob forward prices
+Loading
+Bid
+Offer
+Mid
+±
+Wheat 11% fob Rouen €/t month 1
+Sep
+203.75
+207.75
+205.75
++1.50
+Wheat 11% fob Rouen $/t month 1
+Sep
+233.95
+238.55
+236.25
++0.75
+Wheat 11% fob Rouen €/t month 2
+Oct
+207.75
+211.75
+209.75
++0.75
+Wheat 11% fob Rouen $/t month 2
+Oct
+238.55
+243.14
+240.85
+-0.13
+Wheat 11% fob Rouen €/t month 3
+Nov
+208.25
+212.25
+210.25
++0.75
+Wheat 11% fob Rouen $/t month 3
+Nov
+239.12
+243.71
+241.42
+-0.14
+US wheat fob prices
+ $/t
+Loading 
+Mid
+±
+HRW US Gulf coast month 2
+Sep
+225.61
++1.29
+HRW US Gulf coast month 3
+Oct
+233.05
++1.01
+SRW US Gulf coast month 2
+Sep
+218.17
+-2.20
+SRW US Gulf coast month 3
+Oct
+231.21
+-2.11
+INTERNATIONAL WHEAT PRICES
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+Copyright © 2025 Argus Media group
+Issue 25-149  |  Wednesday 30 July 2025
+Argus AgriMarkets
+Page 4 of 11
+GRAINS – FEED MARKETS
+CORN PRICES
+Rains boost Europe feed wheat outlook
+Rains across much of Europe — including Ukraine, Germany 
+and the Baltics — could result in a larger share of feed wheat 
+than anticipated earlier, lifting the outlook for this grade and 
+pressuring its prices further below those of milling wheat.
+The spot Argus-assessed Ukrainian feed wheat price inched 
+lower on Wednesday, losing $4.50/t since Friday’s close.
+On Ukraine's cpt market, feed wheat widened its discount 
+to milling wheat for delivery in the second half of August, but 
+buyers continued to bid higher for prompt deliveries. 
+Another boost to feed wheat supplies could come from 
+Germany and the Baltics. Recent rains have increased the 
+chances of more feed wheat in the harvests there above ear-
+lier expectations, market participants said. Buyers showed 
+interest in Panamax vessels of Baltic feed wheat loading in 
+September, but did not put a number to their bids. The com-
+petitiveness of Baltic and German feed wheat could also get 
+a boost from a recent weakening of the euro against the US 
+dollar, with the exchange rate declining to its lowest since 
+19 June at the time of writing.
+Given the likely change in outlook for Ukrainian and 
+northern EU feed wheat, sellers offering Romanian-Bulgarian 
+feed wheat on a fob Constanta/Varna/Burgas (CVB) basis as 
+high as $240/t fob could struggle to find demand.
+In destination markets, potentially higher supplies of 
+feed wheat than anticipated were yet to manifest. In Spain, 
+buyers kept their focus firmly on corn, particularly on US and 
+Brazilian origins.
+As for French barley, buyers in the country’s cpt market 
+bid for August deliveries at a €11/t discount to Euronext mill-
+ing wheat September futures. At least some support is likely 
+coming from several Panamax vessels lined up to load for 
+shipment to China at the port of Rouen. 
+Romania-Bulgaria corn spot price
+Bid
+Offer
+Mid
+±
+Corn fob CVB $/t
+230.22
+238.83
+234.53
+-0.11
+Market empties on high prices 
+Negotiations in the Barcarena/Itaqui and Santos/Tubarao 
+corn cargo markets emptied on Wednesday following a surge 
+in port differentials' levels a day prior, with buyers still un-
+willing to match offers. 
+Tuesday's CBOT losses supported more gains for Brazilian 
+offers and bids, alongside forecasts of a record domestic de-
+mand that continue to sustain prices in the export market. 
+But most importers continue to expect a record 2024-25 
+winter corn crop to pressure port differentials once harvest-
+ing is done by August. 
+BRAZIL CORN MARKET
+Ukraine corn spot prices
+Bid
+Offer
+Mid
+±
+Corn fob POC $/t
+240.00
+256.00
+248.00
+nc
+Corn cpt POC $/t
+234.00
+242.00
+238.00
+nc
+Corn fob Reni/Izmail $/t
+236.00
+245.00
+240.50
+nc
+Corn cpt Reni/Izmail $/t
+210.00
+230.00
+220.00
+nc
+Corn dap Constanta €/t
+180.00
+202.00
+nc
+Corn dap Constanta $/t
+208.00
+233.00
+-0.50
+Corn dap Izov $/t
+200.00
+220.00
+nc
+US corn fob prices
+ $/t
+Loading 
+Mid
+±
+Corn US Gulf coast month 1
+Aug
+195.56
+-3.74
+Corn US Gulf coast month 2
+Sep
+197.53
++0.98
+Corn US Gulf coast month 3
+Oct
+199.70
+-1.47
+That means demand is at below-expected levels for this 
+time of year, when exports are usually approaching their 
+seasonal peak, according to market participants. They re-
+port that most of the current interest in the Brazilian grain 
+comes from Egypt, for which shipments depart from the 
+northern Barcarena and Itaqui ports because of the shorter 
+maritime distance. That leaves the Santos/Tubarao corn 
+cargo market with reduced liquidity, despite the Santos port 
+being the country's largest and the one that ships most corn 
+exports.
+Wednesday's variations of port differentials from a day 
+prior can be more attributed to the withdrawal of previously 
+present sellers and buyers than to any trend taking over the 
+market, which lacks updates from the supply and demand 
+sides to guide movements. 
+Delivered corn spot prices
+$/t
+Bid
+Offer
+Mid
+±
+Corn Spanish Med cif
+225.00
+232.00
+228.50
+nc
+Southern Cone corn 
+Loading 
+Bid
+Offer
+Mid
+±
+Argentina $/t
+fob upriver
+199.00
+205.00
+202.00
++4.00
+Brazil ¢/bushel
+fob Barcarena/Itaqui  (Sep)
++132.0
++145.0
++138.5
+nc
+fob Santos  (Sep)
++120.0
++145.0
++132.5
+nc
+fob Santos  (Oct)
++110.0
++120.0
++115.0
++2.0
+fob Santos  (Nov)
++112.0
++125.0
++118.5
++1.5
+fob Santos  (Dec)
++115.0
++130.0
++122.5
+nc
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+Copyright © 2025 Argus Media group
+Issue 25-149  |  Wednesday 30 July 2025
+Argus AgriMarkets
+Page 5 of 11
+Brazil soybeans fob Paranagua (paper market)
+¢/bushel
+Loading 
+Bid
+Offer
+Mid
+±
+Feb
++50.0
++60.0
++55.0
++2.5
+Mar
++30.0
++40.0
++35.0
++10.5
+Apr
++20.0
++30.0
++25.0
++5.5
+OILSEEDS – AMERICAS SOYBEANS MARKETS
+Brazil soybeans: More activity in paper market
+Pace in the Paranagua soybean paper market rebounded, 
+with no resolution from the US-China trade talks rising port 
+differentials this Wednesday. 
+Three deals were confirmed: two for May 2026 at premi-
+ums of 35¢/bu and 40¢/bu to the CBOT and one at a spread 
+of 6¢/bu between August-September 2025. 
+Chinese buyers continue to purchase the Brazilian prod-
+uct, feeding hopes from market participants of an extended 
+exports season this year. The absence of interest in the US 
+oilseed also pressures CBOT futures, alongside favorable 
+weather conditions that point to a large 2025-26 crop in the 
+country. 
+Both factors favor higher port differentials in the Brazil-
+ian market, in which prices remain at high levels despite the 
+current record 2024-25 soybean crop and early forecast that 
+the 2025-26 season will register an even higher output. 
+The remaining Chinese demand and this Wednesday's 
+stronger US dollar to the Brazilian real before Donald Trump 
+announced a less-than-expected tariff package over Brazil's 
+products also encouraged farmers to resume a more acceler-
+ated pace of sales. 
+At least 550,000 metric tonnes (t) were traded this 
+OILSEEDS – CHINA SOYBEANS MARKET
+Market activity picks up
+Chinese buyers eyed Brazilian soybeans to increase sup-
+plies for the fourth quarter of 2025, keeping away from US 
+soybeans on a continued lack of clarity about rules for US 
+soybean exports to China. 
+China and the US have extended the pause on tariffs, 
+which meant no material changes to US-China soybean trade 
+for the time being. This left US beans out of consideration 
+until the next round of negotiations. 
+The absence of US soybeans during the usual US export 
+season in September-January prompted some buyers to con-
+tinue purchasing from Brazil to replenish their stocks for the 
+fourth quarter of 2025. Brazilian cfr premiums rose in the 
+second half of the trading session, after US and China said 
+they would delay any change to the current status quo.
+China booked a few old-crop Brazilian soybean cargoes 
+on the day. Cargoes for mid-September to mid-October ship-
+ment were traded in a range of 275-278¢/bu cfr. October-
+loading beans were bought at 268¢/bu cfr. These cargoes 
+China soybeans cfr diff to CBOT settlements
+¢/bushel
+Shipment
+CBOT basis
+Bid
+Offer
+Mid
+±
+Sep
+Nov
++260.0
++265.0
++262.5
+nc
+Oct
+Nov
++200.0
++248.0
++224.0
+nc
+Nov
+Nov
++200.0
++250.0
++225.0
+nc
+Dec
+Jan
++210.0
++240.0
++225.0
+nc
+Jan
+Jan
++210.0
++240.0
++225.0
+nc
+Feb
+Mar
++130.0
++145.0
++137.5
++0.5
+Mar
+Mar
++115.0
++120.0
++117.5
++10.5
+Soybeans CBOT futures settlements
+¢/bushel
+Month
+Latest
+Jul
+1,055.25
+Nov
+995.75
+Jan
+1,014.50
+Mar
+1,030.50
+May
+1,044.50
+were priced over the November Chicago Board of Trade 
+(CBOT) contract. Chinese buyers also booked new-crop Bra-
+zilian beans for March shipment to the March CBOT contract 
+at 120¢/bu cfr.
+US soybeans fob prices
+ $/t
+Loading 
+Mid
+±
+Soybeans US Gulf coast month 1
+Aug
+393.25
+-7.90
+Soybeans US Gulf coast month 2
+Sep
+391.60
+-8.72
+Soybeans US Gulf coast month 3
+Oct
+398.03
+-8.54
+Wednesday, with 30pc accounting for the upcoming 2025-26 
+crop, according to market participants. They estimate that 
+sales averaged less than 400,000 t/d in the prior week. 
+Recently updated oilseeds/vegoils datasets
+ 
+ China soybean crushing margins 
+ 
+ US crop progress and crop conditions 
+ 
+ Argentina oilseed crushing and products monthly 
+ 
+ US soybean crush and soy oil esterification margins 
+ 
+ Ukraine winter crop harvest progress 
+ 
+ US soybean export sales 
+ 
+ US soybean oil export sales 
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+Copyright © 2025 Argus Media group
+Issue 25-149  |  Wednesday 30 July 2025
+Argus AgriMarkets
+Page 6 of 11
+VEGETABLE OILS MARKETS
+Rapeseed oil (RSO)
+  €/t
+Contract
+Bid
+Ask
+Mid
+±
+fob Dutch mill
+Prompt
+1,036.50
+1,040.50
+1,038.50
+-2.50
+fob Dutch mill
+ASO
+1,038.00
+1,042.00
+1,040.00
+-1.00
+fob Dutch mill
+NDJ
+1,036.00
+1,040.00
+1,038.00
+-2.50
+fob Dutch mill
+FMA
+1,038.00
+1,046.00
+1,042.00
++1.50
+Sunflower oil (SFO)
+ $/t
+Contract
+Bid
+Ask
+Mid
+±
+fob northwest Europe 6 ports Spot
+1,250.00
+1,275.00
+1,262.50
+nc
+fob northwest Europe 6 ports OND
+1,210.00
+1,220.00
+1,215.00
+nc
+fob northwest Europe 6 ports JFM
+1,200.00
+1,210.00
+1,205.00
+nc
+fob Ukraine POC, 29 Jul
+Spot
+1,155.00
+1,185.00
+1,170.00
++25.00
+cpt Ukraine POC, 29 Jul
+Spot
+1,145.00
+1,170.00
+1,157.50
++22.50
+Sunflower oil (SFO) cif prices
+$/t
+Loading 
+Bid
+Offer
+Mid
+±
+cif Mersin (29 Jul)
+Spot
+1,185.00
+1,195.00
+1,190.00
+-12.50
+cif India (29 Jul)
+Spot
+1,220.00
+1,235.00
+1,227.50
+nc
+North America vegetable oil prices
+¢/lb
+Loading
+Bid
+Offer
+Mid
+±
+Soybean oil (SBO), crude degummed
+fob Iowa
+Spot
+58.03
+58.53
+58.28
+-1.01
+del truck Carolinas
+Spot
+59.03
+60.03
+59.53
+-1.01
+del rail US Gulf coast
+Spot
+59.78
+60.03
+59.91
+-1.01
+del rail northern California 
+Spot
+62.53
+63.53
+63.03
+-1.01
+del rail southern California 
+Spot
+62.53
+63.53
+63.03
+-1.01
+Soybean oil (SBO), refined, bleached and deodorized (RBD)
+del rail Chicago 
+Spot
+63.12
+64.12
+63.62
+-0.67
+del rail US east coast 
+Spot
+64.62
+65.62
+65.12
+-0.67
+US del rail west coast 
+Spot
+63.62
+64.62
+64.12
+-0.67
+Canola oil, refined, bleached and deodorized (RBD)
+del rail Chicago
+4Q
++7.00
++8.00
++7.50
+nc
+del rail Chicago
+1Q
++7.00
++8.00
++7.50
+nc
+Canola oil, crude super degummed (CSD)
+fob tank Vancouver
+4Q
+58.12
+59.12
+58.62
+-1.17
+South America soybean oil (SBO) 
+$/t
+Loading
+Bid
+Offer
+Mid
+±
+Argentina
+waterborne fob upriver
+Spot
+1,106.28
+1,128.33
+1,117.31
+-29.98
+waterborne fob upriver
+Sep
+1,083.13
+1,107.38
+1,095.26
+-22.49
+waterborne fob upriver
+Oct
+1,076.52
+1,091.95
+1,084.24
+-15.87
+waterborne fob upriver
+Nov
+1,076.08
+1,091.51
+1,083.80
+-15.87
+Brazil
+waterborne fob Paranagua 
+(25 Jul)
+Spot
+1,126
+1,134
+1,130
+-6
+VEGOILS - GLOBAL VEGOILS MARKETS
+Palm olein prices rise further
+China-bound palm olein prices rose in the week to 30 July, 
+supported by a report of lower palm oil stocks in Indonesia 
+and rising prices in the wider vegetable oil complex.
+China-bound cfr prices for August-loading palm olein products 
+rose to $1,060-1,070/t on 30 July, from $1,058/t on 23 July. Indo-
+nesia’s palm oil stocks fell in May because of lower production, 
+higher exports and consumption, supporting palm olein fob and 
+China-bound cfr prices. Higher crude palm oil prices also sup-
+ported the wider vegetable oil complex, including Chinese palm 
+olein cfr. Chinese buyers stayed absent from the market, with no 
+fresh sales reported this week, because firm palm olein prices 
+eroded the country's import margins. Bulk palm olein purchases 
+from previous weeks are gradually arriving in China, contribut-
+ing to a build-up in palm olein stocks. China’s palm olein stocks 
+climbed to 600,000t by the end of last week, from around 
+550,000t in mid-July, market sources said.
+And stocks could rise further in the coming weeks, because of 
+steady deliveries from southeast Asia and lacklustre vegetable oil 
+consumption in the summer. Downstream users also favour soybean 
+oil (SBO) over palm olein because of its more competitive prices. 
+China vegetable oil prices
+$/t
+Loading 
+Mid
+±
+Palm Olein (RBD) cfr south China, 30 Jul
+Prompt
+1,060
++2
+Chinese spot 24°C palm olein offers ranged at 9,000-9,120 yuan/t 
+($1,254-1,271/t) across the nation on 30 July, at a premium of Yn550-
+820/t over spot deliveries of refined SBO, market sources said.
+European rapeseed oil
+Fob Dutch mill rapeseed oil (RSO) prices edged lower across 
+most of the curve, with a weakening euro largely offsetting 
+mostly lower rapeseed futures.
+The prompt 5-40 days loading assessment fell by €2.50/t 
+on the day, to €1,038.50/t — the weighted loading average of 
+August bids and offers at €1,035/t and €1,042/t, respectively, 
+and September trades at €1,038/t and €1,049/t.
+August-September-October (ASO) shed €1/t, to €1,040/t, with 
+the strip bid and offered at €1,038/t and €1,042/t, respectively. 
+September and September-October trades at an average price 
+of €1,039/t fell within Wednesday’s assessed range, with market 
+participants commenting that months across the front strip were 
+valued similarly. November-December-January (NDJ) fell by 
+€2.50/t, to €1,038/t, where the strip changed hands. February-
+March-April (FMA), in contrast, ticked up by €1.50/t, to €1,042/t, 
+with buyers and sellers at €1,038/t and €1,046/t, respectively.
+Euro-denominated RSO prices shook off support from a con-
+tinued downtrend in the euro to US dollar exchange rate, as well 
+as from rising expectations for Europe’s feed wheat supply, which 
+could pressure rapeseed meal prices and crush margins as a result.
+Some pressure could also come from the EU and Indone-
+sia’s recent trade agreement, which is rumoured to include 
+a duty-free quota for Indonesian palm oil imports, market 
+participants said. Details of the agreement could not be 
+confirmed at the time of reporting.
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+Copyright © 2025 Argus Media group
+Issue 25-149  |  Wednesday 30 July 2025
+Argus AgriMarkets
+Page 7 of 11
+Dry grains freight rates
+ $/t
+Route
+Size '000t
+ $/t
+±
+Novorossiysk-Alexandria
+65
+13.50
+nc
+Novorossiysk-Qingdao
+65
+35.00
+nc
+Santos-Qingdao
+60
+37.10
+-0.40
+Kalama-Qingdao
+65
+22.80
+-1.65
+Vancouver-Qindao
+65
+18.60
+-1.55
+Houston-Qingdao
+65
+49.40
+-0.15
+Houston-Rotterdam
+65
+19.80
+-0.55
+Freight rates for Odessa-Qingdao and Odessa-Alexandria that are suspended be-
+cause of the Russia-Ukraine conflict have been temporarily removed from the dry 
+grains freight rates table.
+GRAINS - FREIGHT RATES
+Dry grains freight rates spot
+$/t
+```
+10
+20
+30
+40
+50
+60
+31 Jan 25
+1 Apr 25
+2 Jun 25
+30 Jul 25
+Novorossiysk-Alexandria
+Houston-Qingdao
+Santos-Qingdao
+KEY PRICES
+Soybeans China cfr 
+diff to CBOT May ¢/bushel
++262.5
+Corn Argentina fob upriver $/t
+202.00
+Corn fob US Gulf coast $/t
+195.56
+Wheat 12.5% Romania-Bulgaria 
+fob CVB $/t 
+243.50
+HRW fob US Gulf coast $/t
+223.03
+Wheat 11.5% Argentina fob 
+upriver $/t
+232.50
+Corn Brazil fob Santos diff to 
+CBOT ¢/bushel
++132.5
+Wheat 11.5% Ukraine fob POC 
+$/t
+233.00
+Milling wheat southeast Asia 
+cfr $/t
+267.75
+Corn China cfr southern ports 
+$/t
+240
+Feed barley Argentina fob 
+Necochea/Bahia Blanca $/t
+223.00
+Soybeans fob US Gulf coast $/t
+393.25
+Corn Romania-Bulgaria fob 
+CVB $/t
+234.53
+SRW fob US Gulf coast $/t
+214.49
+Wheat 13.5% CWRS Canada fob 
+Vancouver $/t
+257.30
+Soybeans Brazil fob Paranagua 
+diff to CBOT
++55.0
+Corn Ukraine fob POC $/t
+248.00
+Wheat 11% France fob Rouen $/t
+234.53
+Wheat 12.5% Russia fob Novo-
+rossiysk $/t
+239.00
+ASW fob Western Australia $/t
+256.00
+APW fob Western Australia $/t
+259.00
+Milling wheat Morocco cfr $/t
+245.00
+Ukraine oilseed spot prices
+ $/t
+Bid
+Offer
+Mid
+±
+Sunflower seed cpt POC
+556.00
+565.00
+560.50
+nc
+Rapeseed cpt POC
+540.00
+555.00
+547.50
+-2.50
+Rapeseed cpt Reni/Izmail
+527.00
+537.00
+532.00
+nc
+Rapeseed dap Constanta €/t
+470.00
+485.00
+477.50
++3.00
+Rapeseed dap Constanta $/t
+543.00
+560.00
+551.50
++2.00
+Rapeseed dap Izov $/t
+530.00
+540.00
+535.00
++5.00
+Soybeans non-GMO cpt POC
+425.00
+435.00
+430.00
+nc
+Soybeans GMO cpt POC
+390.00
+400.00
+395.00
+nc
+Soybeans non-GMO cpt Reni/Izmail
+387.00
+400.00
+393.50
+nc
+Soybeans GMO cpt Reni/Izmail
+387.00
+400.00
+393.50
+nc
+Sunflower seeds dap Constanta $/t
+540.00
+560.00
+550.00
+nc
+OILSEEDS – UKRAINE MARKET
+Oilseed meal spot prices
+ $/t
+Bid
+Offer
+Mid
+±
+Argentina
+Soybean meal fob upriver
+280.54
+287.15
+283.85
+-2.21
+Soybean meal fob upriver $/st
+254.50
+260.50
+257.50
+-2.00
+Ukraine
+Sunflower meal granulated fob POC
+242.00
+252.00
+247.00
+nc
+Sunflower meal non-granulated fob POC
+237.00
+247.00
+242.00
+nc
+Sunflower meal granulated cpt POC
+230.00
+240.00
+235.00
+nc
+Sunflower meal non-granulated cpt POC
+225.00
+235.00
+230.00
+nc
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+Copyright © 2025 Argus Media group
+Issue 25-149  |  Wednesday 30 July 2025
+Argus AgriMarkets
+Page 8 of 11
+NEWS
+US corn set to gain edge for Spanish buyers
+Buyers in Spain’s Mediterranean ports are likely to focus on 
+booking spot volumes of US corn instead of Brazilian on the 
+back of a new EU-US trade deal.
+The new trade deal, agreed between US president Don-
+ald Trump and European Commission president Ursula von 
+der Leyen over the weekend, could result in zero tariffs on 
+EU-bound shipments of US corn.
+Trump is expected to sign executive orders by 1 August 
+to formalise the 15pc across-the-board tariff rate, thereby 
+preventing EU countermeasures from taking effect.
+Sellers of US corn returned to the Spanish market earlier 
+this week, offering September shipments at moderately more 
+competitive prices than Brazilian counterparts, market partici-
+pants said. And the trade agreement has sparked a rise in de-
+mand for US corn from Spanish importers, although no volumes 
+were confirmed to have changed hands so far this week.
+No tariff on US corn is likely to make it cheaper than the 
+competing Brazilian origin, market participants said, dis-
+cussing a discount at $2-6/t on a cif basis. That said, lower 
+freight costs from Brazilian ports might offset at least some 
+of this discount.
+Before the new trade deal was agreed, Spanish buyers 
+had avoided booking US corn over fears they would have to 
+pay tariff fees as high as 30pc as part of approved EU coun-
+termeasures on US exports. 
+Spain is the leading EU buyer for US corn. US exports to 
+Spain have increased almost tenfold to 2.25mn t so far in 2024-
+25 (September-August), down from 275,000t over the same pe-
+riod in 2023-24, according to the US Department of Agriculture.
+But tighter supply of old-crop US corn could limit the 
+number of spot cargoes buyers in Spain could book, mar-
+ket participants said. A lack of US spot supply has already 
+pushed buyers in other Mediterranean markets back to South 
+American origins. 
+And harvesting in Brazil’s Mato Grosso state has picked 
+up the pace, which could pressure prices in the export 
+market, helping Brazilian corn to compete with cheaper 
+US product. At the same time, Brazil’s corn prices could 
+find more support through demand from Brazil’s domestic 
+corn consumers, especially in the country’s growing ethanol 
+sector, which have in the past siphoned Brazilian corn away 
+from exports and into the domestic market.
+By Jethro Robathan
+Rain could boost Europe feed wheat supply
+Recent heavy rainfall in Germany and the Baltics has down-
+graded the quality of some wheat from milling to feed, mar-
+ket participants said. This has indirectly supported rapeseed 
+oil (RSO) prices on a fob Dutch Mill basis.
+Germany, Poland and the Baltics have received up to 
+double the seasonal average level of rainfall in the last 
+two weeks, according to World Ag Weather meteorological 
+service data. And wheat-producing regions are set to receive 
+15-100mm more in the coming week. More heavy rainfall 
+could delay or pause harvest progression, further exposing 
+the crop to potential degradation.
+This is set to produce a greater share of feed-grade prod-
+uct in the countries’ wheat mix.
+While this is likely to pressure feed prices to some ex-
+tent, some countering support could come from a negligible 
+feed-grade share in the Romanian-Bulgarian wheat harvest. 
+Feed importers could turn to northern Europe in the absence 
+of Black Sea supply. Many Black Sea producers have reported 
+an above-average protein content wheat crop at the expense 
+of feed supply.
+Some sellers offered new-crop feed wheat loading from 
+Constanta/Varna/Burgas at $240/t on Wednesday, a discount 
+of just $2/t to offers of 11.5pc protein content milling wheat 
+on the same basis.
+German feed wheat could lift RSO
+An expected increase in German feed wheat supply has 
+pressured the price of rapeseed meal (RSM), a by-product 
+of rapeseed oil production typically sold as animal feed, in 
+Europe.
+As a result, crushers may eye higher prices for RSO on 
+a fob Dutch Mill basis, in a bid to maintain favourable crush 
+margins, market participants said. This comes in the wake of 
+RSM price pressure from imported Canadian volumes.
+By Megan Evans
+Argentina's farmer sales fall as exports plummet
+Argentinian farmer sales fell in week ended 23 July from 
+the previous seven days after exports of corn, soybeans and 
+wheat declined, according to economy ministry data. 
+Total farmer sales retreated by 16pc in the week to 
+1.46mn metric tonnes (t). Export sales plunged by 56pc from 
+the prior week to 582,200t and domestic sales more than 
+doubled to 882,100t from 433,600t. 
+Reduced corn export sales led the drop, declining by 69pc 
+from the prior week to 294,200t, with 227,300t from the 2024-
+25 marketing year crop and 60,700t from the 2025-26 crop. 
+Export sales of soybeans fell by 45pc to 43,700t, includ-
+ing 42,000t from 2024-25. Domestic oilseed sales more than 
+doubled, reaching 803,200t. Domestic sales of soybeans from 
+2024-25 amounted to 745,700t in the week, with another 
+43,000t from 2025-26. 
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+Copyright © 2025 Argus Media group
+Issue 25-149  |  Wednesday 30 July 2025
+Argus AgriMarkets
+Page 9 of 11
+Wheat, barley
+Wheat sales for export fell by 14pc from the prior week 
+to 222,900t, with 158,100t from the 2024-25 harvest and 
+64,800t from 2025-26.
+Wheat sales to domestic industry increased by 13pc to 
+78,900t, all from the 2024-25 crop.
+Feed barley was the exception to the reduction, in-
+creasing by 35pc from the prior week to 21,400t, including 
+18,400t from 2024-25 and the rest from 2025-26. 
+By Jeffrey T. Lewis
+US may exempt coffee, other ags from tariffs
+The US may exempt agricultural products not grown in the coun-
+try — such as coffee or cocoa — from tariffs, commerce secre-
+tary Howard Lutnick said this week, which may benefit Brazil. 
+"If a country produces something we don't, it can enter 
+at zero [tariffs]," Lutnick said in a broadcast interview on 
+CNBC on Tuesday. He mentioned coffee, cocoa, mangoes and 
+pineapples as examples of products that can be exempt but 
+did not mention any specific country. 
+Among its many agricultural exports to the US, Brazil is 
+the largest exporter of coffee to the US, shipping around 
+8.1mn 60kg bags of coffee in 2024 — 34pc of the US' total 
+coffee exports, according to Brazil's coffee exporters' council 
+Cecafe. Brazil also exports 13pc of its cocoa production to 
+North America, according to investment bank Itau BBA.
+US president Donald Trump's administration since 5 April 
+has been charging a 10pc extra "Liberation Day" tariff on 
+most imports from nearly every foreign trade partner, with 
+energy commodities and critical minerals largely exempted. 
+Higher rates are supposed to go into effect on 1 August if 
+new deals are not signed, which could include a 50pc tariff 
+on Brazilian imports Trump threatened in July in retaliation 
+for the government's prosecution of former president Jair 
+Bolsonaro. 
+Brazil is looking to open negotiations with the US regard-
+ing the tariffs, according to finance minister Fernando Had-
+dad while eight Brazilian senators are in Washington to try 
+to open talks with US congressmen. Brazil's vice-president 
+Geraldo Alckmin — who also acts as the trade and industry 
+minister — has also held meetings with US businesses to 
+discuss the US tariffs. 
+"We are working to reduce tariffs for everyone", Alckmin 
+said, adding that the 50pc tariff is "unjustified" because the 
+US has a trade surplus with Brazil.
+Brazilian exports to the US in January-June grew by 
+4.8pc from a year before, while those from the US to Brazil 
+increased by almost 12pc, Alckmin said. 
+Brazilian president Luiz Inacio Lula da Silva has also said 
+he is "open to talk" with Trump regarding the tariffs. 
+By Lucas Parolin
+Trump enacts 50pc tariffs on Brazil imports
+US President Donald Trump signed an executive order to 
+implement a 50pc tariff on Brazilian imports effective 6 
+August, escalating his support for former president Jair 
+Bolsonaro into economic punishment against the current 
+administration.
+Trump previously set a 1 August deadline for the tariffs, 
+but in the executive order signed Wednesday sets the ef-
+fective date at "12:01am ET seven days after the day of this 
+order," which would be 6 August. The order includes a grace 
+period for items shipped before 6 August and arriving in the 
+US before 5 October.
+US imports from Brazil were already subject to a 10pc 
+rate since 5 April. The new executive order preserves 
+previously granted exemptions for energy commodities and 
+several other products, including silicon metal, pig iron, civil 
+aircraft parts and components, metallurgical grade alumi-
+num, tin ore, wood pulp, orange pulp and juice, precious 
+metals and fertilizers.
+The White House executive order does not list Brazil-
+origin coffee among the items exempted from tariffs, even 
+though commerce secretary Howard Lutnick indicated ear-
+lier this week that such exemption would be granted.
+The executive order also clarifies that the new 50pc 
+tariff rate will not be added on top of the sectoral tariffs on 
+steel and aluminum, which are set at 50pc, or cars and auto 
+parts, set at 25pc.
+While most of the US' tariffs this year have been de-
+scribed as efforts to rebalance trade, the US typically has 
+a trade surplus with Brazil, which was  $7.4bn in 2024. The 
+White House said today the Brazilian tariff is related to 
+"recent policies, practices, and actions by the Government 
+of Brazil that constitute an unusual and extraordinary threat 
+to the national security, foreign policy, and economy" of the 
+US.
+The order declares a national emergency given Brazil's 
+"unusual and extraordinary policies and actions harming" US 
+companies, free speech rights, foreign policy and economy. 
+It also mentions that members of Brazil's government "have 
+taken actions to tyrannically and arbitrarily coerce US com-
+panies to censor political speech" and "deplatform users". 
+The order followed US sanctions on Brazilian supreme 
+court justice Alexandre de Moraes, who is the presiding 
+judge in a trial against former Brazilian president Jair Bolso-
+naro, who is facing allegations on an attempted coup. 
+Trump's initial threats called Bolsonaro's trial a "witch 
+hunt", and said that the tariff was in part because of "Brazil's 
+insidious attacks on Free Elections and the Fundamental 
+Free Speech Rights of Americans". The latter is a reference 
+to orders by judges in Brazil to suspend social media ac-
+counts for spreading "misinformation".
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+Copyright © 2025 Argus Media group
+Issue 25-149  |  Wednesday 30 July 2025
+Argus AgriMarkets
+Page 10 of 11
+Brazilian president Luiz Inacio Lula da Silva posted on 
+social media today an excerpt of his interview with The New 
+York Times highlighting his comment that "In Brazil, the law 
+is for everyone. The three branches of government are inde-
+pendent." He also highlighted that Brazil "will not negotiate 
+as if it was a small country against a big country". 
+"Brazil will negotiate as a sovereign nation," he said. 
+Brazilian finance minister Fernando Haddad called the 
+trade tensions between the two countries "artificial". 
+"[The tensions] are produced by people from [the US]," 
+he said. "This tension will dissipate, rationality will prevail 
+and we will reach a common ground."
+By Lucas Parolin
+Australian beef exports face Chinese tariffs
+Australian beef exports to China now face 12pc tariffs, after 
+Australia’s beef exports exceeded China’s 208,000t safe-
+guard quota for 2025.
+Chinese tariffs on Australian beef started on 25 July. The 
+Australia-China free trade agreement (FTA) allows Australia 
+to export a set amount of chilled and frozen beef before 
+tariffs are initiated. The safeguard quota was 178,418t for 
+2024. It is unclear what the safeguard level for 2026 will be.
+Australia exported 132,000t of beef and veal to China in 
+January-June, according to data from the country’s Depart-
+ment of Agriculture, Fisheries and Forestry (DAFF).
+The price of beef will likely rise because of the tariffs. 
+This is likely to reduce demand from China, as it turns to 
+Brazil for imports.
+But demand for high-value Australian beef will continue, 
+market participants said.
+Australia's July beef exports to Asia, not including Japan, 
+South Korea and Taiwan, totalled about 40,550t, according 
+to the DAFF’s latest data updated on 28 July. 
+Australia broke monthly beef export records for May and 
+June, reaching 129,500t and 135,000t of exports, respec-
+tively. The primary markets for these exports were China 
+and the US. 
+Australia has a safeguard quota of 192,206t under the 
+Korea-Australia FTA, after which a 24pc tariff is applied. 
+Australia exported 200,545t of beef to South Korea in 
+2024, and 102,000t to the country in January-June. Austra-
+lia is likely to meet the safeguard quota in August, market 
+participants said. Australian beef exports to South Korea in 
+July came in at 18,655t, according to the DAFF’s latest data 
+updated on 28 July.
+By Susannah Cornford
+Bunge Louisiana crush plant to open mid-2026
+Bunge said today that it expects an expanded oilseed crush 
+plant in Louisiana to open by mid-2026, part of a partnership 
+to supply Chevron with biofuel feedstocks.
+Bunge's new oilseed crush unit at an existing Destre-
+han, Louisiana, facility should come on line by late in the 
+second quarter next year, chief financial officer John Neppl 
+said Wednesday on an earnings call. A separate project to 
+upgrade dock infrastructure at the site should conclude a 
+month later, he said.
+Under a joint venture, Chevron gets purchasing rights 
+for vegetable oils produced at Bunge-operated oilseed crush 
+plants in Destrehan and in Cairo, Illinois. The companies first 
+set plans in 2021 to double capacity at the two crush plants 
+from a combined 7,000 metric tonnes/d (233,000 bu/d). 
+The joint venture never reached a final investment 
+decision on a Cairo plant upgrade, and neither company 
+responded to requests to confirm the expanded capacity of 
+the Destrehan plant. 
+Destrehan is near Chevron’s renewable diesel plant in 
+Geismar, Louisiana. Chevron chief executive Mike Wirth said 
+in January that the company was in “final commissioning” of 
+a project to increase capacity at that site to 22,000 b/d, up 
+from 5,000 b/d. Chevron also runs smaller biodiesel facili-
+ties, largely in the midcontinent, but the company has idled 
+multiple sites in recent years because of poor margins. 
+The new Destrehan unit will be able to process soybeans 
+as well as lesser-used intermediate crops like winter canola 
+and CoverCress. Government low-carbon fuel programs often 
+impose a carbon penalty on fuels derived from conventional 
+crop feedstocks, but not on fuels derived from intermediate 
+oilseeds that are grown as secondary crops.
+More oilseed processing capacity is coming online over 
+the next year in the US and Canada, part of a wave of facili-
+ties trying to meet mounting vegetable oil demand from 
+biofuel producers. Though refiners have throttled biofuel 
+output this year on policy uncertainty, the US Energy In-
+formation Administration forecasts record US production of 
+renewable diesel and similar biofuels like sustainable avia-
+tion fuel next year. 
+Canada could soon produce more renewable diesel — and 
+use up more canola oil — too, with Imperial Oil in the final 
+stages of starting up a 20,000 b/d renewable diesel complex 
+in Alberta.
+US president Donald Trump’s administration last month 
+proposed mandating record-high biofuel blending in the next 
+two years and cutting lucrative credits under that program 
+for fuels made from foreign feedstocks. Earlier this month 
+he signed into law a major energy and tax bill that will shift 
+rules around a biofuel tax credit starting next year, upping 
+subsidies for crop-based fuels and cutting off eligibility for 
+fuels derived from feedstocks outside North America. 
+US soybean oil futures have surged 19pc over the last 
+two months, lifting crush margins, since domestic renewable 
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+Issue 25-149  |  Wednesday 30 July 2025
+Argus AgriMarkets
+illuminating the markets®
+Agriculture
+Publisher
+Adrian Binks
+Global compliance officer
+Vladas Stankevicius
+Chief commercial officer
+Martin Gijssel
+President, Expansion Sectors
+Christopher Flook
+Global head of editorial
+Neil Fleming
+Editor in chief
+Jim Washer
+Editorial manager
+Jade Delafraye
+Tel:  +44 20 7780 4200
+agriculture@argusmedia.com
+Customer support and sales:
+support@argusmedia.com
+sales@argusmedia.com
+London, Tel: +44 20 7780 4200
+Houston, Tel: +1 713 968 0000 
+Singapore, Tel: +65 6496 9966
+Argus AgriMarkets is published by Argus Media group
+Registered office
+Lacon House, 84 Theobald’s Road, London, WC1X 8NL  
+Tel:  +44 20 7780 4200   
+ISSN: 2635-1463
+Copyright notice
+Copyright © 2025 Argus Media group
+All rights reserved
+All intellectual property rights in this publication and 
+the information published herein are the exclusive 
+property of Argus and/or its licensors (including 
+exchanges) and may only be used under licence 
+from Argus. Without limiting the foregoing, by 
+accessing this publication you agree that you will 
+not copy or reproduce or use any part of its contents 
+(including, but not limited to, single prices or any 
+other individual items of data) in any form or for any 
+purpose whatsoever except under valid licence from 
+Argus. Further, your access to and use of data from 
+exchanges may be subject to additional fees and/or 
+execution of a separate agreement, whether directly 
+with the exchanges or through Argus.
+Trademark notice
+ARGUS, the ARGUS logo, ARGUS MEDIA, INTEGER,  
+ARGUS AGRIMARKETS , other ARGUS publication titles 
+and ARGUS index names are trademarks of Argus 
+Media Limited. Visit www.argusmedia.com/Ft/
+trademarks for more information.
+Disclaimer
+The data and other information published herein (the 
+“Data”) are provided on an “as is” basis. Argus and its 
+licensors (including exchanges) make no warranties, 
+express or implied, as to the accuracy, adequacy, 
+timeliness, or completeness of the Data or fitness 
+for any particular purpose. Argus and its licensors 
+(including exchanges) shall not be liable for any loss, 
+claims or damage arising from any party’s reliance 
+on the Data and disclaim any and all liability related 
+to or arising out of use of the Data to the full extent 
+permissible by law.
+All personal contact information is held and used in 
+accordance with Argus Media’s Privacy Policy https://
+www.argusmedia.com/en/privacy-policy
+ANNOUNCEMENTS
+Ukraine agricultural markets coverage
+Argus has resumed its spot prices for the Pivdennyi, 
+Odesa and Chornomorsk (POC) ports location. Forward 
+POC grain assessments, as well as several freight 
+rates originating in Ukraine, remain suspended.Argus 
+will continue to monitor the situation and will provide 
+further announcements in due course. Please contact 
+agriculture@argusmedia.com with any questions.
+feedstocks are expected to be more coveted by refiners than 
+previously fast-rising inputs like Asian used cooking oil and 
+South American tallow.
+It is not “out of the realm of possibility” that US soybean 
+oil could trade at a premium to imported lower-carbon feed-
+stocks next year, Bunge's Neppl said.
+By Cole Martin
+US ethanol stocks, output hit multi-week highs
+US ethanol inventories last week rose to a two-month high 
+as production reached the highest in six weeks, according to 
+Energy Information Administration (EIA) data released today.
+US ethanol stocks  in the week ended 25 July rose to 
+24.7mn bl, up by 1.1pc from the prior week and the highest 
+since the week ended 16 May. Compared with a year earlier, 
+inventories were 3.1pc higher.
+Ethanol output rose by 1.7pc from the prior week to 
+1.1mn b/d, the highest since the week ended 13 June. Pro-
+duction rose in all regions except for the west coast, where 
+output was steady. Compared with a year earlier, US ethanol 
+production last week was down by 1.2pc. 
+US ethanol exports rose on the week by 43pc to 154,000 b/d. 
+Exports were 58,000 b/d higher compared with a year earlier. 
+Ethanol blending rose by 3,000 b/d on the week to 
+920,000 b/d in tandem with finished motor gasoline sup-
+plied, which increased by 2.1pc to 9.15mn b/d. Year on year, 
+blending was higher by 0.1pc while gasoline supplied was 
+lower by 1.1pc.
+By Thom Dwyer
+EIA US ethanol production and stocks
+25-Jul
+18-Jul
+±
+Year earlier
+±
+Weekly US output '000 b/d
+1,096
+1,078
+18
+1,109
+-13
+East coast (PADD 1)
+12
+9
+3
+12
+0
+Midcontinent (PADD 2)
+1,040
+1,026
+14
+1,045
+-5
+Gulf coast (PADD 3)
+25
+24
+1
+29
+-4
+Rocky Mountains (PADD 4)
+11
+10
+1
+13
+-2
+West coast (PADD 5)
+9
+9
+0
+10
+-1
+Weekly US stocks '000 bl
+24,716
+24,444
+272
+23,973
+743
+East coast (PADD 1)
+7,451
+7,185
+266
+7,084
+367
+Midcontinent (PADD 2)
+9,917
+10,288
+-371
+10,058
+-141
+Gulf coast (PADD 3)
+4,862
+4,457
+405
+4,145
+717
+Rocky Mountains (PADD 4)
+337
+328
+9
+372
+-35
+West coast (PADD 5)
+2,149
+2,185
+-36
+2,313
+-164
+— EIA
+.
+Licensed to: Mohamed BOUNOUAR, OCP S.A.

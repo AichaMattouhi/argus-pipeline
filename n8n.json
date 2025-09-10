@@ -1,0 +1,103 @@
+{
+  "name": "ARGUS - IMAP → Disk → Parse → MySQL",
+  "nodes": [
+    {
+      "parameters": {
+        "mailbox": "INBOX",
+        "postProcessAction": "read",
+        "format": "resolved",
+        "options": {
+          "customEmailConfig": "[\"UNSEEN\"]",
+          "forceReconnect": 60
+        }
+      },
+      "id": "imap-trigger",
+      "name": "Email Trigger (IMAP)",
+      "type": "n8n-nodes-base.emailReadImap",
+      "typeVersion": 2,
+      "position": [-200, 200]
+    },
+    {
+      "parameters": {
+        "operation": "write",
+        "fileName": "={{ '/data/argus/inbox/' + $binary[ Object.keys($binary)[0] ].fileName }}",
+        "binaryPropertyName": "={{ Object.keys($binary)[0] }}"
+      },
+      "id": "write-file",
+      "name": "Read/Write Files from Disk",
+      "type": "n8n-nodes-base.readWriteFile",
+      "typeVersion": 1,
+      "position": [160, 200]
+    },
+    {
+      "parameters": {
+        "command": "python /data/argus/parse_argus.py \"/data/argus/inbox/{{ $binary[Object.keys($binary)[0]].fileName }}\"",
+        "options": { "output": "json" }
+      },
+      "id": "exec-parser",
+      "name": "Execute Command (Parser)",
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1,
+      "position": [500, 200]
+    },
+    {
+      "parameters": {
+        "fieldToSplitOut": "data",
+        "options": {}
+      },
+      "id": "split-batch",
+      "name": "Split In Batches",
+      "type": "n8n-nodes-base.splitInBatches",
+      "typeVersion": 1,
+      "position": [750, 200]
+    },
+    {
+      "parameters": {
+        "operation": "insert",
+        "table": "prices",
+        "columns": [
+          "commodity",
+          "date",
+          "price",
+          "source_file"
+        ],
+        "values": [
+          "={{ $json[\"commodity\"] }}",
+          "={{ $json[\"date\"] }}",
+          "={{ $json[\"price\"] }}",
+          "={{ $json[\"source_file\"] }}"
+        ]
+      },
+      "id": "mysql-insert",
+      "name": "MySQL Insert Prices",
+      "type": "n8n-nodes-base.mySql",
+      "typeVersion": 1,
+      "position": [1000, 200],
+      "credentials": { "mySql": { "id": "YOUR_MYSQL_CRED_ID", "name": "MySQL Docker" } }
+    }
+  ],
+  "connections": {
+    "imap-trigger": {
+      "main": [
+        [{ "node": "write-file", "type": "main", "index": 0 }]
+      ]
+    },
+    "write-file": {
+      "main": [
+        [{ "node": "exec-parser", "type": "main", "index": 0 }]
+      ]
+    },
+    "exec-parser": {
+      "main": [
+        [{ "node": "split-batch", "type": "main", "index": 0 }]
+      ]
+    },
+    "split-batch": {
+      "main": [
+        [{ "node": "mysql-insert", "type": "main", "index": 0 }]
+      ]
+    }
+  },
+  "settings": { "executionOrder": "v1" },
+  "active": false
+}

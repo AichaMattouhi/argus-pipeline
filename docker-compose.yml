@@ -1,0 +1,48 @@
+services:
+  db:
+    image: mysql:8
+    environment:
+      MYSQL_ROOT_PASSWORD: rootpw
+      MYSQL_DATABASE: argus
+      MYSQL_USER: argus
+      MYSQL_PASSWORD: arguspw
+    volumes:
+      - db_data:/var/lib/mysql
+      - ./sql/init:/docker-entrypoint-initdb.d:ro
+
+  n8n:
+    build:
+      context: .
+      dockerfile: Dockerfile.n8n
+    environment:
+      N8N_PROTOCOL: "http"
+      N8N_HOST: "localhost"
+      WEBHOOK_URL: "http://localhost:5679/"
+      N8N_EDITOR_BASE_URL: "http://localhost:5679/"
+    ports:
+      - "5679:5678"
+    env_file: .env
+    volumes:
+      - n8n_data:/home/node/.n8n
+      - ./data/argus:/data/argus
+
+    depends_on:
+      - db
+
+  streamlit:
+    build: ./streamlit
+    ports:
+      - "8502:8501"
+    environment:
+      N8N_WEBHOOK_URL: "http://n8n:5678/webhook/email-summary"
+      STREAMLIT_PORT: "8501"
+
+    volumes:
+      - ./data/argus/inbox:/data/argus/inbox
+      - ./streamlit/.streamlit:/app/.streamlit:ro
+    depends_on:
+      - db
+
+volumes:
+  n8n_data: {}
+  db_data: {}

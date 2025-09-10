@@ -1,0 +1,23 @@
+# Dockerfile.n8n (Alpine)
+FROM docker.n8n.io/n8nio/n8n:latest
+
+# become root for package install
+USER root
+
+# Java + Python (Alpine)
+RUN apk add --no-cache openjdk17-jre python3 py3-pip
+
+# venv + deps Python
+RUN python3 -m venv /opt/venv \
+ && /opt/venv/bin/pip install --no-cache-dir --upgrade pip \
+ && /opt/venv/bin/pip install --no-cache-dir \
+      pandas pymupdf tabula-py  requests sqlalchemy
+
+# rendre le venv par défaut
+ENV PATH="/opt/venv/bin:${PATH}"
+
+# (optionnel) vérifier Java au runtime:
+# RUN java -version
+
+# drop privileges (n8n tourne en 'node')
+USER node

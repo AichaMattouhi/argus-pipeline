@@ -1,0 +1,8756 @@
+Fertilizers
+July 2025
+Argus Sulphur Analytics
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+© 2025 Argus Media group. All rights reserved.
+Fertilizers
+Sulphur Analytics
+Disclaimer and Notices
+This presentation (the “Report”) is confidential, made available strictly under license and has been prepared solely for the internal use of the applicable Argus licensee (a “Client”).  Any use or disclosure of this Report and its 
+contents without specific written permission from Argus is strictly prohibited. No duty of care is owed by Argus to any third party and Argus disclaims all liability in relation to any third party who seeks to rely upon or use the 
+Report or any of its contents.  The Report, including the Argus trademarks and logo/legal notices, may not be altered.  Derivative works of all or part of the Report may not be created without prior written permission.
+The data, information or opinions contained in this Report are provided on an “as is” basis without  any warranty, condition or other representation as to its accuracy, completeness, or suitability for any particular purpose and 
+shall not confer rights or remedies upon the recipients of this presentation or any other person. Data and information contained in the Report come from a variety of sources, some of which are third parties outside Argus’ 
+control and some of which may not have been verified.  Argus does not warrant that this Report is in all respects accurate and complete and does not warrant any results obtained or conclusions drawn from the use of this Report.  
+Argus has no obligation to maintain or update this Report.
+All analysis and opinions, data, projections and forecasts provided may be based on assumptions that are not correct or which change, being dependent upon fundamentals and other factors and events subject to change and 
+uncertainty; future results or values could be materially different from any forecast or estimates described in the Report.
+Subject to any agreement between Argus and its Client, Argus expressly disclaims any and all liability for any direct, indirect or consequential loss or damage, claims, costs and expenses, whether arising in negligence or 
+otherwise, in connection with access to, use or application of these materials or suffered by any person as a result of relying on any information included in, or omission from, this Report and related materials or otherwise in 
+connection therewith, to the maximum extent permitted by law.
+The Client’s use of the Report is entirely at the Client’s own risk.  This Report does not offer or provide financial, tax or legal advice.
+ 
+Copyright notice 
+Copyright © 2025 Argus Media group. All rights reserved. All intellectual property rights in this presentation and the information herein are the exclusive property of Argus and and/or its licensors and may only be used under 
+license from Argus. Without limiting the foregoing, you will not copy or reproduce any part of its contents (including, but not limited to, single prices or any other individual items of data) in any form or for any purpose 
+whatsoever without the prior written consent of Argus.
+Trademark notice
+ARGUS, the ARGUS logo, Argus publication titles, and Argus index names are trademarks of Argus Media Limited. For additional information, including details of our other trademarks, visit argusmedia.com/trademarks.
+.
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+Issue Ref: 648388
+
+© 2025 Argus Media group. All rights reserved.
+Fertilizers
+0
+Executive Summary
+1
+Demand
+2
+Sulphur cost curve
+3
+Trade
+4
+Balance and Prices
+5
+Supply
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+© 2025 Argus Media group. All rights reserved.
+Fertilizers
+Sulphur dashboard: 3Q25
+Price correction ensues as market peak reached but downturn to be gradual amid support from phosphates and key markets
+4
+Price data ($/t)
+2024
+2025
+2026
+2029
+2034
+∆ 2025
+∆ 2029
+∆ 2034
+CAGR*
+Middle East fob (spot)
+103
+238
+218
+129
+163
++135
++26
++60
+4.7pc
+Vancouver fob (spot)
+93
+231
+214
+126
+159
++138
++33
++66
+5.5pc
+China cfr (spot)
+96
+187
+205
+116
+148
++91
++20
++52
+4.5pc
+Brazil cfr (spot)
+124
+258
+245
+162
+200
++134
++38
++76
+4.9pc
+Benelux cfr (contract)
+142
+242
+249
+162
+199
++100
++20
++57
+3.4pc
+Updates
+Geopolitics
+Uncertainty remains a strong theme in global markets amid tariffs, conflict flare ups and policy changes.
+Indonesia
+Low nickel prices have not impacted new HPAL projects, with sulphur imports to rise to more than 4mn t in 2025.
+DAP
+A tight outlook for supply and robust prices will provide a floor to the sulphur price correction.
+Morocco
+OCP has slowed sulphur imports so far this year, with a step down from the record 8mn t imported last year expected.
+Middle East
+Projects continue to progress in Saudi Arabia, Qatar and the UAE that will add export availability in the medium term.
+China
+New capacity has led to record highs of monthly sulphur production so far in 2025 but import demand remains strong.
+Sulphur price forecasts (nominal)
+$/t
+Operating stats (mn t/yr)
+2024
+2025
+2026
+2029
+2034
+∆ 2025
+∆ 2029
+∆ 2034
+CAGR*
+Global capacity
+118.0
+119.7
+122.8
+130.9
+130.8
+1.6
+12.9
+12.8
+1.0pc
+Global production
+73.3
+75.1
+78.1
+83.6
+84.2
+1.8
+10.4
+10.9
+1.4pc
+Global consumption
+70.9
+73.3
+76.2
+81.5
+83.4
+2.4
+10.6
+12.5
+1.6pc
+Global trade
+39.6
+40.4
+41.8
+45.5
+47.7
+0.7
+5.8
+8.1
+1.9pc
+China production
+11.1
+11.4
+11.6
+12.0
+11.4
+0.2
+0.9
+0.3
+0.2pc
+China imports
+10.0
+10.2
+10.3
+10.7
+11.8
+0.3
+0.8
+1.8
+1.7pc
+Morocco imports
+8.3
+7.6
+7.9
+7.9
+8.3
+-0.7
+-0.4
+0.0
+0.0pc
+US imports
+1.3
+1.4
+1.1
+1.5
+1.8
+0.2
+0.2
+0.5
+3.1pc
+Middle East production
+23.8
+25.0
+26.9
+30.9
+32.4
+1.2
+7.2
+8.7
+3.2pc
+Middle East exports
+20.3
+21.4
+22.5
+26.6
+28.0
+1.1
+6.3
+7.7
+3.3pc
+Capacity forecast
+mn t/yr
+Demand forecast
+mn t/yr
+40
+60
+80
+100
+120
+140
+160
+180
+200
+220
+240
+260
+280
+2013
+2014
+2015
+2016
+2017
+2018
+2019
+2020
+2021
+2022
+2023
+2024
+2025
+2026
+2027
+2028
+2029
+2030
+2031
+2032
+2033
+2034
+2035
+2036
+2037
+2038
+2039
+0
+130
+125
+115
+120
+135
+2021
+2022
+2023
+2025
+2026
+2027
+2028
+2029
+2024
+0
+70
+75
+80
+85
+2022
+2023
+2021
+2025
+2026
+2027
+2028
+2029
+2024
+Middle East fob
+Previous forecast: Middle East fob
+Vancouver fob
+Previous forecast: Vancouver fob
+Source: Argus Media - Consulting Services
+*2024-25
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+© 2025 Argus Media group. All rights reserved.
+Fertilizers
+EXECUTIVE SUMMARY: Demand overview
+China and Indonesia are short term market bright spots; phosphoric acid-based demand to add 3.6mn t in the medium term
+5
+1. Global sulphur demand changes
+2. Brazil demand to tick up
+3. China demand rise in short term
+4. India demand and production
+5. Africa demand by country
+6. Indonesia demand outlook, ‘000t
+1.
+Our global sulphur demand growth forecast for 2025 is stable 
+on our previous forecast at 2.4mn t. Next year will see close 
+to 3mn t of further demand growth potential as sulphur 
+burners ramp up in China and southeast Asia as well as 
+increasing phosphoric acid production across several 
+markets.
+2.
+Brazilian demand will see uplift in the short term, 
+supporting trade to the country. Unigel’s sulphur burner is 
+set to ramp up through 2026 and uplift is expected from the 
+phosphoric acid sector at existing plants.
+3.
+Chinese demand is a bright spot in the market. Total demand 
+is forecast at 21.4mn t in 2025. The core driver is the 
+industrial sector, adding over 300,000t of demand this year 
+and supporting import demand.
+4.
+Indian domestic production is expected to exceed 
+consumption from 2027 as refining capacity ramps up. The 
+view for demand is largely stable in the long term, with 
+demand uplift forecast from the fertilizer sector.
+5.
+African demand is forecast to rise by just under 900,000t in 
+the medium term with phosphoric acid, nickel and copper all 
+showing growth. Policy in the DRC surrounding cobalt could 
+have an impact on copper-based consumption as well as the 
+ramp up of new smelting capacity in the country. 
+6.
+Indonesian nickel HPAL operations are not showing signs of 
+slowing down, with several burners still due to start up by 
+the end of the year. The medium-term view remains robust 
+with nickel adding 4.4mn t of demand by 2030.
+SHORT TERM
+MEDIUM TERM
+Source: Argus Media - Consulting Services
+-0.5
+0.0
+0.5
+1.0
+1.5
+2.0
+2.5
+3.0
+mn t
+2024
+2025
+2026
+2.2
+2.4
+2.9
+Net
+Other
+SE Asia
+LATAM
+Mid East
+Africa
+NE Asia
+North Am
+Eur, Rus, C Asia
+0.0
+0.5
+1.0
+1.5
+2.0
+2.5
+3.0
+3.5
+4.0
+4.5
+mn t
+2015
+2018
+2021
+2024
+2027
+2030
+Consumption
+Production
+0
+2
+4
+6
+8
+10
+12
+14
+mn t
+2020
+2025
+2030
++7pc
+Others
+Madagascar
+Senegal
+Tunisia
+Egypt
+South Africa
+DRC
+Morocco
+2024
+-28
+Phos 
+acid
+7
+Ind
+1
+AS
+4,359
+Nickel
+2030
+3,865
+8,204
+0.0
+0.5
+1.0
+1.5
+2.0
+2.5
+mn t
+2015
+2020
+2025
+Production
+Other
+Industrial
+SSP
+Phos acid
+0
+2
+4
+6
+8
+10
+12
+14
+16
+18
+20
+22
+mn t
+2014
+2018
+2020
+2022
+2024
+2026
+Other
+Industrial
+Phos acid
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+© 2025 Argus Media group. All rights reserved.
+Fertilizers
+EXECUTIVE SUMMARY: Supply overview
+US refinery closures to erode supply in the short term; global capacity outlook additions remain strong in 2026
+6
+1. Global capacity changes by region
+2. Capacity loss — global maintenance
+3. US sulphur production
+4. China capacity additions — firm and probable projects by province
+5. Middle East capacity by source
+1.
+Global sulphur capacity is forecast to rise by 1.6mn t in 2025 
+from a year earlier, down on our previous forecast, based on 
+a review of project timelines. But the outlook for the year 
+ahead remains robust as projects in the Middle East ramp up, 
+representing 57pc of additions in 2026.
+2.
+We have added new analysis this quarter on refinery 
+maintenances and expected monthly losses to sulphur 
+capacity. Planned outages dominate. The estimated global 
+capacity loss in 2024 is currently 2.6mn t, bearing in mind 
+the actual production loss will be affected by the usual 
+operating rates at sites, so we expect the material volume 
+loss to be lower than this.
+3.
+US sulphur production is set to decline in the short term, 
+despite a temporary reprieve in recent months as some 
+refineries have switched to a heavier crude slate. With three 
+capacity closures in 2025-26 in Houston and California, we 
+expect a net decline in output.
+4.
+China’s capacity additions remain a surprising market trend, 
+with a spate of projects under construction in our firm and 
+probable forecast affecting the balance. But we remain 
+cautious on the potential for production to rise much further 
+than the current 11mn t/yr as China continues to take strides 
+in the electric vehicle transition and oil demand approaches  
+a peak.
+5.
+The Middle East is the key to new supply in the global 
+market, given its dominance and capacity to export tonnes. 
+Large-scale gas-based projects in Saudi Arabia and the UAE, 
+and LNG projects in Qatar, will continue to fuel the supply 
+outlook.
+SHORT TERM
+MEDIUM TERM
+Source: Argus Media - Consulting Services
+0
+100
+200
+300
+400
+‘000 t
+Jan
+Mar
+May
+Jul
+Sep
+Nov
+Jan
+Planned maintenance
+Unplanned maintenance
+2025
+2026
+Province
+1.
+Hunan
+2.
+Zhejiang
+3.
+Guangdong
+4.
+Inner Mongolia
+5.
+Shaanxi
+6.
+Shandong
+7.
+Liaoning
+8.
+Fujian
+9.
+Sichuan
+7.
+4.
+9.
+Gas-based project
+Oil-based project
+Coal-to-olefins project
+5.
+3.
+8.
+2.
+6.
+1.
+-2
+0
+2
+4
+mn t
+2025
+2024
+2026
+2.9
+1.6
+3.1
+Other
+Europe
+North America
+S and SE Asia
+Russ & C Asia
+Northeast Asia
+Middle East
+Africa
+0
+18
+20
+22
+24
+26
+28
+30
+32
+mn t
+2019
+2023
+2027
+2031
++33pc
+Gas-based
+Oil-based
+0.0
+8.0
+9.0
+7.5
+8.5
+9.5
+7.0
+mn t
+2018
+2026
+2022
+2014
+Gas-based
+Oil-based
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+© 2025 Argus Media group. All rights reserved.
+Fertilizers
+EXECUTIVE SUMMARY: Trade overview
+Global export volumes to rise by 15pc in the medium term; Chinese imports revised up for 2025 and Moroccan imports ease
+7
+1. Top global sulphur exporters and importers, 2025 forecast
+2. Indonesia imports annualized
+3. Russian export outlook
+4. India imports
+5. Sulphur exporters by region
+1.
+The China and Indonesian import forecast has been revised 
+up for the short term, with expectations around demand 
+remaining supportive for global trade. We have updated 
+OCP’s full-year imports down slightly on the previous 
+quarter. Saudi Arabia is now expected to be the second-
+largest exporter. 
+2.
+The short-term view for Indonesian imports remains robust 
+but risk remains amid a low nickel price environment. Based 
+on the timeline of new sulphur burners set to ramp up by the 
+end of the year, we have revised up expectations for imports 
+to 4.6mn t, representing an increase of 1mn t on 2024.
+3.
+The outlook for Russian exports remains subject to revision 
+because of the ongoing conflict and related sanctions, 
+logistical constraints and delays to shipments. Through the 
+forecast period we expect exports to gradually ramp up, but 
+not rising to pre-conflict levels.
+4.
+The Indian import outlook on the one hand is supported by 
+demand and the addition of new burners, but with domestic 
+refining capacity being added we continue to expect India to 
+become a net exporter of sulphur from 2027. Imports are 
+forecast to eventually fluctuate at around 700,000-800,000 
+t/yr.
+5.
+Global sulphur export growth will be led by the Middle East 
+because of new sour gas, LNG and on a smaller scale, refining 
+capacity being added. North American exports will drop by 
+1.4mn t in 2024-29, in tandem with a downturn in supply, 
+while southeast Asia will add close to 1mn t/yr of new export 
+capabilities.
+SHORT TERM
+MEDIUM TERM
+Imports
+1) China 10.2mn t
+2) Morocco 7.6mn t
+3) Indonesia 4.6mn t
+4) Brazil 2.3mn t
+5) India 1.6mn t
+Exports
+1) UAE 7.6mn t
+2) Saudi Arabia 4.7mn t
+3) Canada 4.6mn t
+4) Qatar 4.1mn t
+5) Kazakhstan 3.4mn t
+Source: Argus Media - Consulting Services
+0
+500
+1,000
+1,500
+2,000
+2,500
+3,000
+3,500
+4,000
+4,500
+5,000
+’0oot
+May-
+21
+May-
+22
+May-
+23
+May-
+24
+May-
+25
+Other
+UAE
+Qatar
+Singapore
+India
+Saudi Arabia
+Canada
+Cochin
+Paradip
+Vizag
+Haldia
+Chennai
+Tuticorin
+3,831
+1,800
+351
+2005
+1,333
+2010
+-1,571
+2015
+-308
+2020
+-1,837
+2025
+2030
+2035
+0
+10
+20
+30
+40
+50
+2024
+2026
+2028
+mn t
++15pc
+Others
+SE Asia
+S Asia
+West Eur
+NE Asia
+R & C Asia
+North Am
+Mid East
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+© 2025 Argus Media group. All rights reserved.
+Fertilizers
+SPOTLIGHT: Geopolitical drivers and implications to sulphur market
+Geopolitical tensions have persisted, but market resilience has resulted in limited impact with pricing now stabilising 
+8
+Red Sea risk and rising freights
+Houthi militant attacks in the Red Sea 
+have re-emerged, reducing the 
+number of vessels sailing on the 
+Middle East to North Africa route, and 
+continue to drive higher risk 
+premiums on shipping insurance. 
+Russian sanctions and supply disruption
+In the first quarter of the year there was 
+disruption at Russian operations due to drone 
+strikes on major producing sites. Initial 
+uncertainty surrounding potential sanctions 
+at Ust Luga port in February drove pricing up 
+further, but once sulphur was confirmed to be 
+exempt, pricing settled, with increased 
+availability from previously stockpiled 
+inventory at Russian ports.  
+Middle East conflict 
+Market sentiment has softened following the de-
+escalation of the Israel-Iran conflict in the Middle 
+East, weighing on export prices on a global level. 
+Volatility still lingers in the market because of the 
+ongoing potential for conflict to continue in the 
+region, keeping pricing from dropping significantly 
+in 2H 2025. 
+Source: Argus Media – Consulting Services
+Iran-Israel conflict 
+The US-brokered Iran-Israel 
+ceasefire that began on 24 June 
+eased fears about threats to oil 
+supplies from the Mideast Gulf, but 
+the situation remains potentially 
+volatile. Importing refineries may 
+be pushed to sweeter slates from 
+alternative sources and reduce 
+sulphur output. 
+US-China trade tariffs and wider implications to Brazil
+China’s imposition of an 84pc tariff on all US goods in April ended all commodity imports 
+from the country. Reciprocal tariffs remain an ongoing threat to US trade, not just on US 
+imports but potentially on exports to Brazil as well if retaliatory tariffs are imposed. This 
+has been a contributory factor in offers at softer prices made to Brazil from the US Gulf in 
+the high $270s/t cfr towards the end of July. The stalling of the tariffs earlier in the year 
+intensified their financing impact once enacted.  
+Policy and geopolitical 
+uncertainty
+Investment and trade 
+sentiment is dampened, 
+with fiscal challenges 
+constraining spending 
+initiatives in the US. 
+15pc levies on the EU
+The 15pc levies from the US to the 
+European Union expected on 1 August 
+will add nearly $50/t at current price 
+levels to cargoes at the port of 
+discharge for sulphuric acid. Tariffs as 
+of 24 July at 10pc already reduced 
+buyers’ appetite for spot imports, with 
+a relatively balanced market 
+discouraging added volumes to the 
+Gulf coast and southeast. This may lift 
+sulphur import demand in Europe 
+from producers with on-site burners.
+50pc tariffs on Brazil imports
+US President Trump signed the 
+executive order to implement the 
+tariff effective 6 August. Brazil has 
+already dropped US supply this 
+year, with Brazilian importers 
+diversifying supply, driving up 
+competition for Middle Eastern 
+tonnes. 
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+© 2025 Argus Media group. All rights reserved.
+Fertilizers
+Short-term TTF forecast, 2025-26
+EU gas in storage, 2020-25 ytd (pc full)
+Long-term gas forecasts, 2018-50
+European natural gas balance, 2025-26
+0
+10
+15
+20
+$/mn Btu, (nominal)
+Jan-
+23
+Jan-
+24
+Jan-
+25
+Jan-
+26
+EUROPEAN NATURAL GAS: Near-term LNG availability cut on higher demand
+Meanwhile in the Middle East, expected delays to Qatar’s North Field expansion development reduces the summer 2026 surplus
+9
+CURRENT/YTD
+Lower-than-expected LNG loadings in June reduced our projected surplus for July. 
+Additional maintenance coupled with an increase in power-sector demand on higher 
+temperatures were the primary drivers of demand. We continue to project excess supply 
+for the EU and the UK during August, but the tightening of the market in July and a 
+balance projection for September reduces the likelihood of prices falling significantly in 
+the near term. The presence of floating storage incentives alongside scope to deliver to 
+Europe for injection into storage should help to smooth the global balance in the coming 
+weeks, although continued low-capacity bookings at Rehden and some other storage 
+sites in Germany could complicate this.
+European gas storage facilities continued to inject strongly throughout June, taking 
+aggregate EU stocks to 60.6pc of capacity by 6 July, up from 49pc on 1 June. EU and UK 
+injections averaged 365mn m3/d during June. The EU parliament on 8 July approved an 
+agreement with member states to revise the bloc’s gas storage regulation. Revisions 
+extend the 90pc storage filling obligation until the end of 2027 but allows countries to 
+deviate from the target by up to 10 percentage points in the event of ‘difficult conditions 
+that limit the ability to ensure the underground gas storages’.
+SHORT-TERM
+Our expectation that the first LNG train from Qatar’s 32mn t/yr North Field Expansion 
+project will be delayed until September 2026 significantly reduces LNG availability 
+across the second half of next year, with December 2026 the hardest hit. Further delays 
+would have a limited impact on summer 20226 availability, but there is stills cope to 
+lose considerable volumes from the first quarter of 2027, if start up proves to be even 
+later than planned.
+We continue to project an oversupplied gas market for summer 2026 and expect prices 
+to decline from current levels. But the extent of the surplus to erode and associated drop 
+in prices is far shallower than we previously expected. The increased likelihood of a halt 
+in Russian gas flows to Europe from 2027 because of restrictions on entry points such as 
+Strandzha 2 has the potential to further erode excess supply across winter 2026-27.
+forecast
+0
+5
+10
+15
+20
+25
+30
+35
+$mn Btu, 
+(nominal)
+2018
+2022 2026 2030 2034 2038 2042 2046 2050
+Henry Hub
+TTF
+LNG NE Asia
+mn m3/d
+0
+30
+40
+50
+60
+70
+80
+90
+100
+pc
+Jan
+Apr
+Jul
+Oct
+2020
+2021
+2022
+2023
+2024
+2025
+-2,000
+-1,500
+-1,000
+-500
+0
+500
+1,000
+1,500
+2,000
+Jun-
+25
+Sep-
+25
+Dec-
+25
+Jan-
+26
+Jun-
+26
+Sep-
+26
+Demand
+Supply
+Net
+Source: Argus Media - Consulting Services
+Historical
+Previous forecast
+Current forecast
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+© 2025 Argus Media group. All rights reserved.
+Fertilizers
+Short-term forecast, North Sea Dated
+Global oil balance, 2025-26: Two scenarios
+Opec+ crude output vs target
+Long-term forecast, North Sea Dated
+CRUDE MARKETS: Crude prices remain relatively firm despite a bearish backdrop
+Opec+ continues with its strategy to return 2.2mn b/d of voluntary cuts as quickly as possible
+10
+CURRENT/SHORT TERM
+The crude oil market had been closely watching the potential fallout from hostilities 
+between Israel and Iran.. As it happened, the conflict lasted only 12 days and there was 
+no impact on regional and global oil markets. Iranian crude production in June averaged 
+an estimated 3.37mn b/d – just 50,000 b/d lower than in May. Crude exports from Iran 
+continued to be unaffected and market fears of disruption to flows through the strait of 
+Hormuz came to nothing.
+Despite the prospect of free-flowing Iranian exports, Opec+ continues with its strategy 
+to return 2.2mn b/d of voluntary cuts as quickly as possible. Having decided in June to 
+return another 411,000 b/d in July, it now expects to raise output in August by 548,000 
+b/d – and it could do the same in September. If it does, the alliance will have unwound 
+all the voluntary cuts a year earlier than originally outlined. The alliance’s unwinding of 
+the cuts will inevitably push the market into surplus.
+Crude prices have remained firm despite this bearish backdrop, which no doubt has also 
+encouraged the producers to accelerate the unwinding process. This partly reflets the 
+market’s complacency over Trump’s threats to increase trade tariffs. Some also 
+mention the fact that actual Opec+ production up to June has been slightly below quota. 
+Also supportive of prices has been Trump’s threat to impose punitive tariffs on Russia 
+and any country buying Russian oil. Trump on 14 July said he will impose "secondary 
+tariffs" against Russia unless President Vladimir Putin makes a peace deal with Ukraine 
+in the next 50 days. "You know what that means," Trump said, without explaining what 
+he meant — although in March he already threatened tariffs against countries buying 
+Russian oil unless the fighting in Ukraine stopped.
+Opec+ continues to insist that market fundamental are strong, pointing to low 
+inventories. But the consensus is that the accelerated unwinding process risks flooding 
+the market. We currently see global demand growing by 1.1mn b/d this year. US plans for 
+higher tariffs remain a threat, and so far only the UK, China and Vietnam have been able 
+to sign a deal with Washington.
+0
+20
+40
+60
+80
+100
+120
+140
+$/bl, nominal
+Dec-
+18
+Dec-
+20
+Dec-
+22
+Dec-
+24
+Dec-
+26
+North Sea Dated
+Forecast
+$/bl, nominal
+forecast
+30
+40
+50
+60
+70
+80
+90
+100
+110
+120
+130
+2020
+2024
+2028
+2032
+2036
+86
+forecast
+Source: Argus Media - Consulting Services, Urea Analytics
+-1.0
+0.0
+1.0
+2.0
+3.0
+4.0
+Q3
+Q4
+Q1
+Q2
+Q3
+Q4
+2026
+mn b/d
+Opec+ overproduction
+Opec+ underproduction
+Current balance (Opec+ at quota as of July)
+Net balance
+Net balance after compensation
+32
+33
+33
+34
+34
+35
+35
+36
+Jan-24
+Feb-24
+Mar-24
+Apr-24
+May-24
+Jun-24
+Jul-24
+Aug-24
+Sep-24
+Oct-24
+Nov-24
+Dec-24
+Jan-25
+Feb-25
+Mar-25
+Apr-25
+May-25
+Jun-25
+mn b/d
+Permitted
+Actual
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+© 2025 Argus Media group. All rights reserved.
+Fertilizers
+11
+GDP year-on-year growth 3Q 2024-25*
+Caixin PMI for China 
+Central bank rates forecast, 2024-25
+US dollar/Brazil real July 2023-25
+OUTPUT 
+Total non-farm payroll employment in the US rose by 147,000 in June, with notable gains in state and local 
+government education, and healthcare sectors, keeping the unemployment rate unchanged at 4.1pc, 
+according to the US Bureau of Labor Statistics. The eurozone unemployment rate rose slightly to 6.3pc in 
+May, from 6.2pc in April, according to Eurostat, because of an increase in unemployment in Italy, while 
+employment levels in most other member states remained stable. China’s manufacturing contracted for the 
+third straight month in June with the PMI at 49.7, still below the 50-mark, reflecting weak domestic 
+demand and pressure from US tariffs, reinforcing expectations for further government stimulus, according 
+to the National Bureau of Statistics. India’s unemployment rate remained unchanged from the previous 
+month at 5.6pc in June. Rural unemployment declined slightly to 4.9pc, while urban unemployment rose to 
+7.1pc, reflecting a shift in job dynamics. 
+INFLATION
+The US Consumer Price Index for All Urban Consumers (CPI-U) increased to 2.7pc in June, up from 2.4pc in 
+May because of higher shelter and food prices. Eurozone inflation rose to 2pc in June, from 1.9pc in May, 
+driven by higher services costs, aligning with the European Central Banks’s (ECB) target. China’s inflation 
+rate rose by 0.1pc in June, ending a three-month decline, boosted by e-commerce deals, subsidies and 
+easing trade tensions.. India’s year-on-year CPI inflation dropped to a multi-year low of 2.1pc in June, the 
+lowest since January 2019, driven by a sharp decline in food prices, which fell into negative territory at -
+1.06pc year on year. Brazil’s annual inflation rate edged up to 5.35pc in June, from 5.32pc in May, driven by 
+rising costs in transport, housing and communication, while food and healthcare inflation eased. 
+INTEREST 
+RATES
+The ECB’s governing council decided to keep all three key interest rates unchanged in June, with inflation at 
+its  medium-term target. The deposit facility, main refinancing operations and marginal lending facility 
+rates remain at 2pc, 2.15pc, and 2.4pc, respectively, signalling confidence in current inflation trends while 
+allowing flexibility to respond to future risks.
+CURRENCY
+The US Dollar Index rose from 120.5 in mid-June to 120.9 in mid-July, driven by safe-haven demand ahead 
+of steep US tariffs of up to 50pc scheduled to take effect on 1 August. The euro strengthened by 2.3pc in June 
+because of the ECB’s decision to pause its rate-cutting cycle, signalling confidence in the eurozone’s 
+economic outlook. The Indian rupee depreciated by 0.7 pc, while the trade deficit narrowed to $3.5bn in 
+June, from $6.6bn in May, reflecting stronger exports and a rebound in the services sector. Brazil’s real 
+strengthened by 3.5pc in June, while the country's trade surplus narrowed to $5.9bn, from $7bn in May.
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+United 
+States
+Eurozone
+Brazil
+China
+India
+4Q 2024
+1Q 2025
+2Q 2025
+3Q 2025
+4Q 2025
+2025 (annual)
+*Source: Oxford Economics GDP, real, annual growth US$
+48.0
+48.5
+49.0
+49.5
+50.0
+50.5
+51.0
+51.5
+52.0
+52.5
+Jun-
+24
+Aug-
+24
+Oct-
+24
+Dec-
+24
+Feb-
+25
+Apr-
+25
+Jun-
+25
+> 50 
+implies 
+expansion
+0
+1
+2
+3
+4
+5
+6
+pc
+China
+Eurozone
+US
+India
+4Q 2024
+1Q 2025
+2Q 2025
+3Q 2025
+4Q 2025
+1Q 2026
+MACROECONOMIC OUTLOOK: Output, inflation, interest rates and currency
+August 1 tariffs trigger dollar rise, fuelling concerns over global trade and inflation
+Source: Argus Media - Consulting Services, Urea Analytics
+5.4
+5.7
+6.0
+6.3
+6.6
+6.9
+0.0
+4.8
+7.5
+5.1
+7.2
+Jul-
+23
+Jan-
+24
+Jul-
+24
+Jan-
+25
+Jul-
+25
+$/R
++3pc
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+© 2025 Argus Media group. All rights reserved.
+Fertilizers
+0
+Executive Summary
+1
+Demand
+2
+Sulphur cost curve
+3
+Trade
+4
+Balance and Prices
+5
+Supply
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+© 2025 Argus Media group. All rights reserved.
+Fertilizers
+Our demand forecast is based on firm and probable projects that are 
+financed, have received all required permits and begun 
+construction. Projects that do not meet these criteria are excluded 
+from our base forecast, and are reviewed for progress each quarter.
+•
+Firm: Projects are fully-financed, and the EPC contractor has 
+commenced construction. Typically, most heavy engineering 
+will have been delivered to the site and all required 
+infrastructure will be in place. We regard firm projects as having 
+passed the point of a final investment decision (FID).
+•
+Probable: Projects we have graded as probable will be mostly 
+financed and the groundwork at least will have started. But there 
+will be an area/areas of concern pushing back the targeted 
+completion date.
+•
+Possible/speculative: Possible projects are either at the 
+feasibility stage or have progressed to construction but face 
+significant delays as a result of political or physical 
+impediments. Speculative projects are still at the scoping stage, 
+or in early feasibility.
+Global sulphur demand changes, 2019-29
+Major sulphur demand changes by sector and region, 2024-29
+≈500,000 t/yr
+Fertilizer-based demand
+Metals and industrial demand
+Demand loss
+13
+Global sulphur demand forecast
+Nickel and phosphoric acid sectors will lead global demand growth, combined adding 7.8mn t of consumption by 2029
+Source: Argus Media- Consulting Services
+-4
+-2
+0
+2
+4
+mn t
+2019
+2021
+2023
+2025
+2027
+2029
+Net
+Other
+SE Asia
+LATAM
+Mid East
+Africa
+NE Asia
+North Am
+Eur, Rus, C Asia
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+© 2025 Argus Media group. All rights reserved.
+Fertilizers
+Source: Argus Media- Consulting Services
+Global sulphur burner-based demand project tracker — firm (1)
+China burner project upgraded to firm; total firm burners to add over 10mn t of potential demand at capacity
+14
+Project specifications
+Forecast
+Project milestones
+Start date
+Project location
+Progress indicators
+Name
+Site
+Country
+Industry
+Sulphur 
+demand 
+ (’000 t/yr)
+Rating
+EPC
+Financing
+Construction
+Commissioning
+Argus forecast
+Anhui Jinxuan
+Chuzhou
+China
+Industrial
+200
+Firm ✓
+Signed  ⬤
+Accessible  ⬤
+Complete ⬤
+Complete ⬤
+2025
+Guizhou Hengchang – Phase 1
+Weng’an
+China
+LFP
+200
+Firm ✓
+Signed  ⬤
+Accessible  ⬤
+Under way ⬤
+Not started ⬤
+2025
+Hubei Yihua
+Yichang
+China
+P acid
+400
+Firm ✓
+Signed  ⬤
+Accessible  ⬤
+Complete ⬤
+Under way ⬤
+2Q25
+Lomon - Phase 1
+Hubei
+China
+LFP 
+133
+Firm ✓
+Signed  ⬤
+Accessible  ⬤
+Under way ⬤
+Under way ⬤
+2026
+Fujian tianfu Xiahua
+Fujian
+China
+Industrial
+200
+Firm ✓
+Signed  ⬤
+Accessible  ⬤
+Under way ⬤
+Not started ⬤
+2025
+Guangxi Zhiyuan
+Guangxi
+China
+Industrial
+133
+Firm ✓
+Signed  ⬤
+Accessible  ⬤
+Under way ⬤
+Not started ⬤
+2025
+Yihua Chuxing
+Hubei
+China
+Fertilizer
+267
+Firm ✓
+Signed  ⬤
+Accessible  ⬤
+Under way ⬤
+Not started ⬤
+2025
+Dongying Chemical
+Fujian
+China
+Salt
+133
+Firm ✓
+Signed  ⬤
+Accessible  ⬤
+Under way ⬤
+Not started ⬤
+2025
+Sichuan Lomon
+Sichuan
+China
+LFP 
+167
+Firm ✓
+Signed  ⬤
+Accessible  ⬤
+Under way ⬤
+Not started ⬤
+4Q25
+Guangxi Hengyi
+Guangxi
+China
+Caprolactam
+243
+Firm ✓
+Signed  ⬤
+Accessible  ⬤
+Under way ⬤
+Not started ⬤
+2025
+Hubei Liuguo
+Dangyang
+China
+P acid
+267
+Firm ✓
+Signed  ⬤
+Accessible  ⬤
+Under way ⬤
+Not started ⬤
+4Q25
+Ezhong
+Hubei
+China
+LFP 
+133
+Firm ✓
+Signed  ⬤
+Accessible  ⬤
+Under way ⬤
+Not started ⬤
+2025
+Wintrue Phase 3
+Hubei
+China
+LFP 
+200
+Firm ✓
+Signed  ⬤
+Accessible  ⬤
+Under way ⬤
+Not started ⬤
+2025
+Shandong Luxi
+Shandong
+China
+Industrial
+267
+Firm ✓
+Signed  ⬤
+Accessible  ⬤
+Under way ⬤
+Not started ⬤
+2026
+Hubei Sanning
+Hubei
+China
+P acid
+600
+Firm ✓
+Signed  ⬤
+Accessible  ⬤
+Under way ⬤
+Not started ⬤
+2026
+New Xiangyun Phase I
+Hubei
+China
+P acid
+267
+Firm ✓
+Signed  ⬤
+Under way ⬤
+Under way ⬤
+Not started ⬤
+2025
+Haifeng Hetai
+Sichuan
+China
+TiO2
+200
+Firm ✓
+Signed  ⬤
+Under way ⬤
+Under way ⬤
+Not started ⬤
+2026
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+© 2025 Argus Media group. All rights reserved.
+Fertilizers
+Source: Argus Media- Consulting Services
+Global sulphur burner-based demand project tracker — firm (2)
+China burner project upgraded to firm; total firm burners to add over 10mn t of potential demand at capacity
+15
+Project specifications
+Forecast
+Project milestones
+Start date
+Project location
+Progress indicators
+Name
+Site
+Country
+Industry
+Sulphur 
+demand 
+ (’000 t/yr)
+Rating
+EPC
+Financing
+Construction
+Commissioning
+Argus forecast
+Yara
+Siilinjarvi
+Finland
+Fertilizer
+300
+Firm ✓
+Signed  ⬤
+Accessible  ⬤
+Under way ⬤
+Not started ⬤
+2026
+PPL
+Paradeep
+India
+P acid
+187
+Firm ✓
+Signed  ⬤
+Accessible  ⬤
+Under way ⬤
+Not started ⬤
+1Q26
+Rama Phosphates
+Dhule
+India
+SSP
+30
+Firm ✓
+Signed  ⬤
+Accessible  ⬤
+Under way ⬤
+Under way ⬤
+2Q25
+PT QMB New Energy Phase III
+Morowali
+Indonesia
+Nickel
+220
+Firm ✓
+Signed  ⬤
+Accessible  ⬤
+Complete ⬤
+Under way ⬤
+1Q25
+Tsingshan/Excelsior Nickel 
+Cobalt (ENC)
+IMIP
+Indonesia
+Nickel
+667
+Firm ✓
+Signed  ⬤
+Accessible  ⬤
+Under way ⬤
+Not started ⬤
+4Q25
+Tsingshan/PT Blue Sparking
+Weda Bay
+Indonesia
+Nickel
+667
+Firm ✓
+Signed  ⬤
+Accessible  ⬤
+Under way ⬤
+Not started ⬤
+2026
+PT Halmahera Persada Lygend
+Halmahera
+Indonesia
+Nickel
+1,200
+Firm ✓
+Signed  ⬤
+Accessible  ⬤
+Complete ⬤
+Complete ⬤
+2022-25
+PT Chenxi, Fajar
+IMIP
+Indonesia
+Nickel
+1,000
+Firm ✓
+Signed  ⬤
+Accessible  ⬤
+Under way ⬤
+Not started ⬤
+4Q25
+OCP Jorf
+Jorf Lasfar
+Morocco
+P acid (not for 
+fertilizer) 
+187
+Firm ✓
+Signed  ⬤
+Accessible  ⬤
+Under way ⬤
+Not started ⬤
+Mid-2026
+PhosAgro
+Balakovo 3
+Russia
+DAP, NPK
+117
+Firm ✓
+Signed  ⬤
+Complete  ⬤
+Under way ⬤
+Under way ⬤
+2024-25
+Ma’aden Phos 3
+Ras al-Khair
+Saudi Arabia
+P acid- DAP, 
+MAP, NPK, NPS
+1,363
+Firm ✓
+Signed  ⬤
+Accessible  ⬤
+Under way ⬤
+Not started ⬤
+Phase 1 2027
+Phase 2 2029
+Eti Maden
+Emet Kutahya
+Turkey
+Boric acid
+125
+Firm ✓
+Signed  ⬤
+Accessible  ⬤
+Complete ⬤
+Under way ⬤
+1Q25
+Lithium Americas
+Thacker Pass
+US
+Lithium
+250
+Firm ✓
+Signed  ⬤
+Accessible  ⬤
+Under way ⬤
+Not started ⬤
+2028
+Total demand forecast – FIRM
+10,321
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+© 2025 Argus Media group. All rights reserved.
+Fertilizers
+Global sulphur burner-based demand project tracker — probable
+Unigel Brazil burner upgraded to probable forecast, adding 167,000 t/yr sulphur demand with ramp up from 2026
+16
+Project specifications
+Forecast
+Project milestones
+Start date
+Project location
+Progress indicators
+Name
+Site
+Country
+Industry
+Sulphur 
+demand
+(’000 t/yr)
+Rating
+EPC
+Financing
+Construction
+Commissioning
+Argus forecast
+Unigel
+Camacari
+Brazil
+Fertilizer
+167
+Probable ✓
+Signed  ⬤
+Accessible ⬤ 
+Under way ⬤
+Not started ⬤
+1Q26
+Lomon - Phase 2
+Hubei
+China
+LFP
+267
+Probable ✓
+Signed  ⬤
+Accessible ⬤ 
+Under way ⬤
+Not started ⬤
+2028
+New Xiangyun Phase II
+Hubei
+China
+P acid
+267
+Probable ✓
+Signed  ⬤
+Accessible ⬤ 
+Under way ⬤
+Not started ⬤
+2027
+GSFC
+Vadodara
+India
+Pacid
+67
+Probable ✓
+Under way ⬤
+Accessible ⬤ 
+Under way ⬤
+Not started ⬤
+1H25
+Kolaka Nickel Indonesia 
+(KNI) 
+Pomalaa
+Indonesia
+Nickel
+833
+Probable ✓
+Signed  ⬤
+Accessible ⬤ 
+Under way ⬤
+Not started ⬤
+4Q26
+PT QMB New Energy Phase 
+III
+Morowali
+Indonesia
+Nickel
+333
+Probable ✓
+Signed  ⬤
+Accessible ⬤ 
+Under way ⬤
+Under way ⬤
+2H25
+Huali Nickel Indonesia 
+(HNI)
+Sorowako
+Indonesia
+Nickel
+400
+Probable ✓
+Signed  ⬤
+Accessible ⬤ 
+Under way ⬤
+Not started ⬤
+2H27
+Eurochem
+Janatas
+Kazakhstan
+P acid
+267
+Probable ✓
+Signed  ⬤
+Accessible ⬤ 
+Under way ⬤
+Not started ⬤
+2027
+Stepnogorsk Sulphuric 
+Acid Plant LLP
+Stepnogorsk 
+Kazakhstan
+S acid
+120
+Probable ✓
+Signed  ⬤
+Accessible ⬤ 
+Under way ⬤
+Not started ⬤
+2026
+OCP
+Jorf Phosphate Hub
+Morocco
+P acid
+1,260
+Probable ✓
+Signed  ⬤
+Accessible ⬤ 
+Under way ⬤
+Not started ⬤
+2026-28
+OCP
+Jorf - S2
+Morocco
+P acid 
+550
+Probable ✓
+Signed  ⬤
+Accessible ⬤ 
+Under way ⬤
+Not started ⬤
+2026
+GCT
+Mdhila
+Tunisia
+P acid- DAP, 
+MAP, NPK, NPS
+233
+Probable ✓
+Signed  ⬤
+Accessible ⬤ 
+Complete ⬤
+Under way ⬤
+2026
+Ferkensco Group
+Samarqandkimyo
+Uzbekistan
+261
+Probable ✓
+Signed  ⬤
+Accessible ⬤ 
+Under way ⬤
+Not started ⬤
+2H25
+Total demand forecast – PROBABLE
+5,025
+Source: Argus Media- Consulting Services
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+© 2025 Argus Media group. All rights reserved.
+Fertilizers
+Global sulphur burner-based demand project tracker — possible (1)
+Two China projects downgraded to possible on slow progress; new burner project added in India in Dhule
+17
+Project specifications
+Forecast
+Project milestones
+Start date
+Project location
+Progress indicators
+Name
+Site
+Country
+Industry
+Sulphur demand
+(’000 t/yr)
+Rating
+EPC
+Financing
+Construction
+Commissioning
+Argus forecast
+ACFC
+Souk Ahras
+Algeria
+P acid- DAP, 
+MAP, NPK
+924
+Possible 
+Under way ⬤
+Under way ⬤
+Not started ⬤
+Not started ⬤
+2028
+Arafura
+Nolans
+Australia
+P acid
+134
+Possible 
+Under way ⬤
+Accessible  ⬤
+Not started ⬤
+Not started ⬤
+2028
+Galvani
+Luis Eduardo Megalhaes
+Brazil
+P acid- SSP/TSP
+57
+Possible 
+Under way ⬤
+Under way ⬤
+Not started ⬤
+Not started ⬤
+2026
+Brazilian Nickel
+Piaui
+Brazil
+Nickel
+333
+Possible 
+Not in place ⬤
+Under way ⬤
+Not started ⬤
+Not started ⬤
+2029
+Hubei Hedges
+Yiching
+China
+Fertilizer
+267
+Possible 
+Signed  ⬤
+Accessible  ⬤
+Under way ⬤
+Not started ⬤
+2027+
+Lubei Chemical 
+Shandong
+China
+TiO2
+200
+Possible 
+Not in place ⬤
+Under way ⬤
+Not started ⬤
+Not started ⬤
+2027+
+New Yangfeng Phase  1
+Hubei
+China
+P acid (not for 
+fertilizer) 
+267
+Possible
+Under way ⬤
+Under way ⬤
+Not started ⬤
+Not started ⬤
+2027
+Yunnan Yusheng Chemical Yunnan
+China
+LFP
+167
+Possible 
+Signed  ⬤
+Under way ⬤
+Not started ⬤
+Not started ⬤
+2027
+Chemaf
+Mutoshi
+DRC
+Copper
+91
+Possible 
+Signed  ⬤
+Accessible  ⬤
+Under way ⬤
+Not started ⬤
+2027+
+AT-PHOS
+Abu Tartur
+Egypt
+P acid 
+840
+Possible 
+Signed  ⬤
+Under way ⬤
+Not started ⬤
+Not started ⬤
+2028
+CFC Ferts & Chemical JV
+Qena Governorate
+Egypt
+P acid (not for 
+fertilizer) 
+747
+Possible 
+Signed  ⬤
+Accessible  ⬤
+Under way ⬤
+Not started ⬤
+2026
+NCIC
+Ain Sokhna
+Egypt
+P acid- DAP, 
+TSP, SSP
+336
+Possible 
+Under way ⬤
+Under way ⬤
+Not started ⬤
+Not started ⬤
+2H27
+Chuanjinnuo
+Ain Sokhna
+Egypt
+P acid* - MAP
+290
+Possible 
+Under way ⬤
+Under way ⬤
+Not started ⬤
+Not started ⬤
+2029
+BASF
+Ludwigshafen
+Germany
+Semi conductors
+TBC
+Possible 
+Under way ⬤
+Accessible  ⬤
+Not started ⬤
+Not started ⬤
+2027+
+Source: Argus Media- Consulting Services
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+© 2025 Argus Media group. All rights reserved.
+Fertilizers
+Global sulphur burner-based demand project tracker — possible (2)
+Two China projects downgraded to possible on slow progress; new burner project added in India in Dhule
+18
+Project specifications
+Forecast
+Project milestones
+Start date
+Project location
+Progress indicators
+Name
+Site
+Country
+Industry
+Sulphur demand
+(’000 t/yr)
+Rating
+EPC
+Financing
+Construction
+Commissioning
+Argus forecast
+CIL
+Kakinada
+India
+P acid
+219
+Possible 
+Signed  ⬤
+Accessible  ⬤
+Under way ⬤
+Not started ⬤
+4Q26
+Greenstar
+Tuticorin
+India
+P acid
+296
+Possible 
+Under way ⬤
+Under way ⬤
+Not started ⬤
+Not started ⬤
+2026+
+GSFC
+Sikka
+India
+P acid
+185
+Possible 
+Under way ⬤
+Under way ⬤
+Not started ⬤
+Not started ⬤
+1Q27
+Bodal Chemicals
+Sakhya
+India
+S acid
+113
+Possible 
+Unconfirmed ⬤
+Accessible  ⬤
+Under way ⬤
+Not started ⬤
+2028+
+HZF
+Rajasthan
+India
+P acid – DAP, 
+NPK
+168
+Possible 
+Under way ⬤
+Under way ⬤
+Not started ⬤
+Not started ⬤
+2Q26
+Madhya Bharat Agro
+Dhule
+India
+P acid- DAP/NPK
+66
+Possible 
+Under way ⬤
+Accessible  ⬤
+Not started ⬤
+Not started ⬤
+4Q26
+Madhya Bharat Agro
+Sagar
+India
+Fertilizers
+55
+Possible 
+Under way ⬤
+Under way ⬤
+Not started ⬤
+Not started ⬤
+2027
+PT Guangqing/Tsingshan
+Weda Bay
+Indonesia
+Nickel
+667
+Possible 
+Under way ⬤
+Under way ⬤
+Not started ⬤
+Not started ⬤
+2027
+PT Haiwan/Tsingshan
+Teluk, IMIP
+Indonesia
+Nickel
+667
+Possible 
+Under way ⬤
+Under way ⬤
+Not started ⬤
+Not started ⬤
+2027
+JPMC
+Aqaba
+Jordan
+P acid
+131
+Possible 
+Under way ⬤
+Not in place ⬤
+Not started ⬤
+Not started ⬤
+1Q27
+Indo-Jordanian Chemicals 
+Company
+Eshidiya
+Jordan
+P acid
+233
+Possible 
+Under way ⬤
+Accessible  ⬤
+Not started ⬤
+Not started ⬤
+2027+
+JPMC/Transpet JV
+Eshidiya
+Jordan
+P acid
+233
+Possible 
+Under way ⬤
+Under way ⬤
+Not started ⬤
+Not started ⬤
+2026
+Samruk Kaznya Ondeu LLP Turkestan
+Kazakhstan
+Industrial
+267
+Possible 
+Signed  ⬤
+Under way ⬤
+Not started ⬤
+Not started ⬤
+2027
+Kazatomprom
+Suzak District acid 
+plant- Taiqonry Qyshqyl 
+Zauyty Turkistan
+Kazakhstan 
+Uranium
+267
+Possible 
+Under way ⬤
+Under way ⬤
+Not started ⬤
+Not started ⬤
+2027
+OCP
+Safi M’zinda
+Morocco
+P acid- DAP, 
+MAP, TSP
+1,400
+Possible 
+Under way ⬤
+Accessible  ⬤
+Not started ⬤
+Not started ⬤
+2027
+OCP Jorf
+Jorf Lasfar
+Morocco
+P acid
+187
+Possible 
+Signed  ⬤
+Accessible  ⬤
+Not started ⬤
+Not started ⬤
+1Q27
+Total demand forecast – POSSIBLE
+9,805
+Source: Argus Media- Consulting Services
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+© 2025 Argus Media group. All rights reserved.
+Fertilizers
+Global sulphur burner-based demand project tracker — speculative (1)
+Speculative projects total 5mn t of potential demand with battery materials dominating 
+19
+Project specifications
+Forecast
+Project milestones
+Start date
+Project location
+Progress indicators
+Name
+Site
+Country
+Industry
+Sulphur demand
+(’000 t/yr)
+Rating
+EPC
+Financing
+Construction
+Commissioning
+Argus 
+forecast
+Asmidal
+Tebessa
+Algeria
+P acid- TSP
+400
+Speculative
+Not in place ⬤
+Under way ⬤
+Not started ⬤
+Not started ⬤
+2026
+McEwen Mining
+Los Azules
+Argentina
+Copper
+67
+Speculative
+Under way ⬤
+Under way ⬤
+Not started ⬤
+Not started ⬤
+2029
+Ardea Resources
+Kalgoorlie, Goongarrie 
+Hub
+Australia
+Nickel
+TBC
+Speculative
+Signed  ⬤
+Under way ⬤
+Not started ⬤
+Not started ⬤
+2028
+Australian Mines
+Sconi
+Australia
+Nickel
+TBC
+Speculative
+Not started ⬤
+FID 2Q26 ⬤
+Not started ⬤
+Not started ⬤
+2029
+Sunrise Energy Metals
+Clean Teq
+Australia
+Nickel
+TBC
+Speculative
+On hold ⬤
+Not in place ⬤
+Not started ⬤
+Not started ⬤
+2030
+Verdant Minerals
+Ammaroo
+Australia
+P acid- DAP, MAP
+500
+Speculative
+On hold ⬤
+Not in place ⬤
+Not started ⬤
+Not started ⬤
+2029
+Lotus Resources
+Letlhakane
+Botswana
+Uranium
+117
+Speculative
+Under way ⬤
+Not started ⬤
+Not started ⬤
+Not started ⬤
+2027+
+CMOC
+Catalao
+Brazil
+P acid- MAP, TSP
+133
+Speculative
+Signed  ⬤
+Accessible  ⬤
+On hold ⬤
+Not started ⬤
+2027+
+Arianne
+Belledune
+Canada
+P acid
+187
+Speculative
+Not in place ⬤
+Not in place ⬤
+Not started ⬤
+Not started ⬤
+2027
+First phosphate
+Quebec
+Canada
+P acid
+187
+Speculative
+Signed  ⬤
+Under way ⬤
+Not started ⬤
+Not started ⬤
+2028
+Fox River Resources
+Martison
+Canada
+P acid- MAP, TSP
+467
+Speculative
+Not in place ⬤
+Under way ⬤
+Not started ⬤
+Not started ⬤
+2026
+Guizhou Hengchang – 
+Phase 2
+Weng’an
+China
+P acid
+200
+Speculative
+On hold ⬤
+Under way ⬤
+Not started ⬤
+Not started ⬤
+2028
+Haldeman
+Sagasca
+Chile
+Copper
+37
+Speculative
+Not in place ⬤
+Not started ⬤
+Not started ⬤
+Not started ⬤
+2027+
+Rajureshwa Industries
+Jalna
+India
+SSP
+167
+Speculative
+On hold ⬤
+Not in place ⬤
+Not started ⬤
+Not started ⬤
+2026
+Electric Metals
+TBC
+Indonesia
+Nickel
+TBC
+Speculative
+Not in place ⬤
+Not in place ⬤
+Not started ⬤
+Not started ⬤
+2030+
+Pupuk Iskandar Muda (PT 
+Pim)
+Lhokseumawe
+Indonesia
+P acid 
+200
+Speculative
+Under way ⬤
+On hold ⬤
+Not started ⬤
+Not started ⬤
+2027
+Lotus Resources
+Kayelekera
+Malawi
+Uranium
+26
+Speculative
+Not in place ⬤
+Not in place ⬤
+Not started ⬤
+Not started ⬤
+2027+
+Source: Argus Media- Consulting Services
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+© 2025 Argus Media group. All rights reserved.
+Fertilizers
+Global sulphur burner-based demand project tracker — speculative (2)
+Speculative projects total 5mn t of potential demand with battery materials dominating 
+20
+Project specifications
+Forecast
+Project milestones
+Start date
+Project location
+Progress indicators
+Name
+Site
+Country
+Industry
+Sulphur demand
+(’000 t/yr)
+Rating
+EPC
+Financing
+Construction
+Commissioning
+Argus 
+forecast
+Koryx Copper (previously Deep 
+South)
+Haib
+Namibia
+Copper
+TBC
+Speculative
+Not in place ⬤
+Under way ⬤
+Not started ⬤
+Not started ⬤
+2030
+China Chemical/Nyanza Light 
+Metals
+TBC
+South Africa
+TiO2
+100
+Speculative
+Not confirmed ⬤
+Not confirmed ⬤
+Not started ⬤
+Not started ⬤
+2028+
+Meta Nikel
+Gordes
+Turkey
+Nickel
+233
+Speculative
+Signed  ⬤
+Accessible  ⬤
+Not confirmed ⬤
+Not started ⬤
+2027+
+Chemtrade KPCT Advanced 
+Chemicals JV
+Casa Grande
+US
+Semi conductors
+33
+Speculative
+On hold ⬤
+On hold ⬤
+On hold ⬤
+On hold ⬤
+2027+
+PVS Chemicals
+Chicago
+US
+Semi conductors
+TBC
+Speculative
+Under way ⬤
+Not confirmed ⬤
+Not started ⬤
+Not started ⬤
+2027+
+Freeport McMoran
+Arizona
+US
+Copper
+250
+Speculative
+Not in place ⬤
+Not started ⬤
+Not started ⬤
+Not started ⬤
+2027+
+Ioneer
+Rhyolite Ridge
+US
+Lithium
+500
+Speculative
+Under way ⬤
+On hold ⬤
+Not started ⬤
+Not started ⬤
+2029+
+Lithium Americas Phase 2
+Thacker Pass, NV
+US
+Lithium
+250
+Speculative
+Not in place ⬤
+Not started ⬤
+Not started ⬤
+Not started ⬤
+2032
+Lithium Americas Phase 3
+Thacker Pass, NV
+US
+Lithium
+250
+Speculative
+Not in place ⬤
+Not started ⬤
+Not started ⬤
+Not started ⬤
+2036
+Lithium Americas Phase 4
+Thacker Pass, NV
+US
+Lithium
+250
+Speculative
+Not in place ⬤
+Not started ⬤
+Not started ⬤
+Not started ⬤
+2040
+Lithium Americas Phase 5
+Thacker Pass, NV
+US
+Lithium
+333
+Speculative
+Not in place ⬤
+Not started ⬤
+Not started ⬤
+Not started ⬤
+2040
+Hudbay Minerals Inc
+Copper World
+US
+Copper
+TBC
+Speculative
+Not in place ⬤
+Not started ⬤
+Not started ⬤
+Not started ⬤
+TBC
+Gunnison Copper
+Gunnison
+US
+Copper
+150
+Speculative
+Not in place ⬤
+Not started ⬤
+Not started ⬤
+Not started ⬤
+2030+
+Total demand forecast – SPECULATIVE
+5,037
+Source: Argus Media- Consulting Services
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+© 2025 Argus Media group. All rights reserved.
+Fertilizers
+Africa sulphur demand by country
+Morocco sulphur demand outlook
+Africa demand
+Regional consumption to rise by more than 800,000t in the medium term, with 40pc from the phosphoric acid sector
+21
+Malawi: Lotus Resources’ Kayelekera uranium project in the 
+Karonga district in northern Malawi remains in our possible 
+forecast as the on-site sulphur burner has yet to start. 
+Commissioning of the leach area was under way in mid-July with 
+first uranium production still expected during the third quarter, 
+with merchant sulphuric acid to be consumed in the interim 
+period until the burner restarts. For now we expect a post-2027 
+start up of the burner which will add 26,000 t/yr demand.
+Tunisia: GCT’s Mdhila project has been downgraded from firm 
+to probable. While commissioning started at the end of 2024 and 
+a first quarter 2025 start up had been expected, the company 
+confirmed commercial start up would be delayed to 2026. 
+Sulphur demand at the site will be 233,000 t/yr at capacity for 
+the production of fertilizers. 
+Namibia: Koryx Copper’s Haib project in southern Namibia and 
+associated sulphur burner remains in our speculative forecast. 
+The preliminary economic assessment (PEA) is on track to be 
+published during the third quarter of the year which is expected 
+to reflect the feasibility of the project as a conventional open pit 
+mine. The first phase of the project will produce copper 
+concentrate via crushing, milling and floatation, with the 
+potential for production of copper cathodes via heap leaching. 
+The company plans to produce an enhanced technical study in 
+the first half of 2026. Leach tests of samples started in June 2025, 
+to show whether a heap leach process is viable. A tailings 
+dewatering trade-off study was completed concluding that 
+product should be trucked to Lüderitz port for shipping to 
+international smelters. 
+Morocco: One OCP project is in our firm forecast, with estimated 
+start up in mid-2026. The burner at the Jorf Lasfar site will need 
+187,000 t/yr of sulphur. We have two Moroccan projects in our 
+probable forecast, so these are also included in our base forecast, 
+adding a potential 1.8mn t/yr of demand at capacity. There is no 
+change to timelines or milestones this quarter. We are also 
+tracking two projects in our possible forecast - OCP’s Safi 
+M’zinda project and another unit at Jorf Lasfar, until there is 
+further progress these remain outside of our forecast, with a 
+2027 start up currently expected.
+Egypt: There are four burner projects in our possible forecast. 
+China’s Chuanjinnuo plans to build a plant that includes 
+phosphoric acid production. Construction is targeted to start in 
+Ain Sokhna in the second half of 2025, with a three-year 
+construction period. Sulphur demand would be around 290,000 
+t/yr at capacity, based on the expectation for sulphuric acid. With 
+a long lead time of early 2029 we will await further progress on 
+construction before including in our base forecast. 
+DRC: The Chemaf Mutoshi copper-cobalt project in Kolwezi, 
+DRC, is over 80pc complete and aims to produce 50,000 t/yr of 
+copper via open-pit mining using SX-EW technology. In March, 
+Congolese authorities blocked the project's planned sale to 
+China's Norin Mining as necessary approvals for the transaction 
+were not received. Gécamines, a state-owned mining company 
+in the DRC, opposed the sale and submitted its own takeover bid. 
+Chemaf is now seeking alternative financing after the deal was 
+scrapped. If Gécamines rescinds its current permit on the mine, 
+buyer interest may be impacted. This could introduce further 
+operational uncertainty for the Mutoshi mining complex which 
+could delay start-up. The related sulphur burner, with the 
+potential for 91,000 t/yr demand remains in our possible tracker 
+because of this uncertainty, with start up expected beyond the 
+2027 timeframe.
+Source: Argus Media – Consulting Services
+3,762
+8,411
+2,688
+823
+495
+2005
+406
+2010
+236
+2015
+2020
+2025
+2030
+2035
+0
+2
+4
+6
+8
+10
+12
+14
+mn t/yr
+2010
+2015
+2020
+2025
+2030
++7pc
+Others
+Madagascar
+Senegal
+Tunisia
+Egypt
+South Africa
+DRC
+Morocco
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+© 2025 Argus Media group. All rights reserved.
+Fertilizers
+Firm: Lithium Americas has begun major construction at 
+Phase 1 of its Thacker Pass project in Nevada, with 
+earthworks almost complete in early May. Permanent 
+concrete placement in the processing plant area has also 
+started. First steel installation is planned to begin in 
+September 2025. The company continues to target a late 
+2027 start-up but we assume there will be slippage to 2028. 
+The first phase of the project is financed with an acid plant 
+planned that would require 250,000 t/yr sulphur at capacity. 
+On sulphur logistics, supply will be brought in via rail to 
+Winnemucca. Sulphur will be then trucked to the on-site 
+acid plant. The project plans indicate molten sulphur will be 
+procured, though there has been no announcement on who 
+will supply this. Industry sources indicate a tender had been 
+floated but not awarded for sulphur supply, but this was not 
+confirmed by the company. Heat from the sulphur burner 
+will be captured as steam for conversion to electricity, which 
+will provide around 40pc of the power for the processing 
+facility. The remaining power is planned to be hydroelectric 
+from the Bonneville Power Administration.
+Speculative: Ioneer announced in June the formal start to 
+the process to find a new strategic partner for its Rhyolite 
+Ridge lithium project following the exit of Sibanye Stillwater 
+earlier this year. The process is expected to take at least four 
+months. Given the question marks over financing the 
+project and expected delays, we have downgraded the 
+project from possible to speculative this quarter.
+In June, Ioneer announced a 308pc upgrade to its ore reserve 
+estimate and updated project economics. The ore reserve 
+increased by 186.6mn t, and around 48pc of the mineral 
+resource has been converted into reserve. The project plans 
+to produce lithium carbonate, lithium hydroxide and boric 
+acid. Total capital expenditure estimated to complete the 
+project has been updated to $1,667.9mn, including a 10pc 
+contingency. New testwork showed a reduction in leach 
+time from three days to two, increasing potential lithium 
+and boron production per unit of acid by 7-14pc. The project 
+includes an acid plant that would need 500,000 t/yr sulphur 
+at capacity. The logistics of bringing sulphur to the site are 
+still unclear. 
+We have added sulphur burner projects in Canada to the 
+speculative tracker this quarter. These are linked to 
+phosphoric acid production, but given the early stage of 
+development are not included in our base forecast. Any 
+Canadian burner projects which progress would be expected 
+to source domestic sulphur supply. First Phosphate in 
+Quebec and Arianne in Belledune combined would consume 
+close to 400,000 t/yr sulphur at capacity. 
+Hudbay Minerals still expects to reach an FID in 2026 for its 
+Copper World copper project in Arizona. The project 
+includes a sulphur burner in the fourth year of operation but 
+remains in our speculative tracker this quarter.
+North America demand 
+Lithium Americas’ Thacker Pass major construction under way; Ioneer’s search for a new strategic partner commences
+22
+North American sulphur burner projects
+Rating
+Company/project
+Sulphur demand 
+(’000 t/yr)
+Planned start-up
+Firm
+Lithium Americas,  Thacker Pass
+250
+2028
+Speculative
+Ioneer, Rhyolite Ridge
+500
+2029+
+Speculative
+Arianne, Belledune
+187
+2027
+Speculative
+First phosphate, Quebec
+187
+2028
+Speculative
+Fox River Resources, Martison
+467
+2026
+Speculative
+Chemtrade KPCT Advanced Chemicals JV, 
+Casa Grande
+33
+2027+
+Speculative
+PVS Chemicals, Chicago
+TBC
+2027+
+Speculative
+Freeport McMoran, Arizona
+250
+2027+
+Speculative
+Lithium Americas Phase 2, Thacker Pass
+250
+2032
+Speculative
+Lithium Americas Phase 3, Thacker Pass
+250
+2036
+Speculative
+Lithium Americas Phase 4, Thacker Pass 
+250
+2040
+Speculative
+Lithium Americas Phase 5, Thacker Pass
+333
+2040
+Speculative
+Hudbay Minerals Inc, Copper World
+TBC
+TBC
+Speculative
+Gunnison Copper, Gunnison
+150
+2030+
+TOTAL FIRM + SPECULATIVE
+3,107
+Source: Argus Media – Consulting Services
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+© 2025 Argus Media group. All rights reserved.
+Fertilizers
+Indonesia demand
+PT Chenxi Fajar project added to firm forecast, adding close to 600,000 t/yr of demand; PT Blue Sparking to start up in 2026
+Weakening nickel prices, high operating costs and a supply squeeze of 
+nickel ore are forcing Indonesian refineries to cut production and lay off 
+workers. Nickel pig iron (NPI) smelters are the most affected, with many 
+rotary kiln-electric furnace (RKEF) sites in a loss-making position and 
+some facing outright closures. The country's overextension of supply and 
+sluggish global demand for nickel has sent benchmark nickel to their 
+lowest levels since 2020. Nickel HPAL operations ramping up seem less 
+susceptible meanwhile because of the mixed-hydroxide precipitate market 
+performance and by-products generating additional income.
+Firm: We have added two projects to our firm forecast this quarter. One has 
+been amended – previously noted under Tsingshan, located at IWIP. This is the 
+PT Blue Sparking, Harum Energy, Tsingshan project with planned capacity to 
+produce 60,000 t/yr nickel in mixed-hydroxide-precipitate (MHP). We have 
+calculated potential sulphur demand based on the assumption of 1.1pc nickel 
+ore grade and 330kg sulphuric acid per tonne of nickel. This brings potential 
+sulphur demand at the site to 542,000 t/yr at full load via a sulphur burner with 
+the capacity for 667,000 t/yr demand at capacity. Construction progress was 
+made through the first quarter with key equipment already on site and the 
+project was at 70pc completion. Start up is currently on track to start up 
+operations in December but we assume slippage to the first quarter of 2026. 
+The second project is the Tsinghshan, PT Chenxi, Fajar project, with the 
+capacity for 60,000 t/yr nickel in MHP. Associated sulphur burning capacity is 
+being added surplus to the project’s initial estimated requirement of  597,000 
+t/yr.
+The second train at Merdeka Battery Material’s (MBM) PT ESG project is still 
+expected during the second half of this year. The MBM and GEM PT Meiming 
+HPAL project continued commissioning in April 2025. 
+Probable: The Huali Nickel Indonesia (HNI) remains in our probable 
+forecast this quarter. Project construction is under way and was at 4.7pc 
+completion as of the first quarter of this year, scheduled to start up in the 
+second quarter of 2027.  We assume there will be slippage to the latter part 
+of 2027. The project is expected to need 350,000 t/yr sulphur for 60,000 
+t/yr nickel in MHP production capacity. It will be in the Indonesia Huali 
+Industry Park (IHIP), located in Luwu Timur, South Sulawesi. HNI is a joint 
+venture between PT Vale and Huayou Cobalt. The planned burner would 
+have 400,000 t/yr sulphur demand at capacity rates.
+PT Vale’s Kolaka Nickel Indonesia (KNI) HPAL project in southwest 
+Sulawesi is under construction and was 13.9pc complete as of the first 
+quarter of 2025. The project is planned with 120,000 t/yr MHP with a 
+targeted start up in the fourth quarter of 2026, according to an operator 
+update. Total capex at the project is $2.7bn. The associated Pomalaa nickel 
+mine is now expected in the third quarter of 2026, pushed one quarter since 
+our last update.
+The PT Sulawesi Nickel Cobalt (SLNC) project in IMIP reached 14.35pc 
+construction progress in the first quarter of the year, with commissioning 
+targeted for the second half of 2026. Sulphur demand is estimated at 
+722,000 t/yr at capacity.
+Possible: We have added the PT Guangqing Tsingshan project at Weda Bay 
+to our possible tracker this quarter. It will have the capacity to produce 
+80,000 t/yr of nickel in MHP, estimated at around 700,000 t/yr sulphur 
+demand at full load. A sulphur burner is planned to meet acid demand. Start 
+up in 2027 is expected, we continue to monitor the project for progress 
+before including it in our base forecast.
+Tsingshan’s PT-Haiwan Teluk plant at IMIP is planned with 60,000 t/yr 
+nickel in MHP production capacity. While an end of 2026 or 2027 timeline 
+is targeted we do not include the project in our base forecast because of 
+project milestones. A sulphur burner is planned with 667,000 t/yr sulphur 
+demand at capacity.
+The PT Guangqing Tsingshan project at Weda Bay has planned nickel in 
+MHP capacity of 60,000 t/yr, with an associated sulphur burner planned 
+with 667,000 t/yr at capacity also. A 2027 timeline is also targeted.
+Speculative: We have added PT Vale’s Tanamalia HPAL project to our 
+speculative tracker this quarter. Details are sparse but PT Vale is currently 
+in the partner selection process and the project is in the early stage of 
+development so remains outside of our base forecast. This is the fourth 
+project planned by the company in addition to HNI, KNI and SOA HPAL.
+23
+Indonesia sulphur demand by sector, 2010-30
+0
+2
+4
+6
+8
+10
+mn t/yr
+2010
+2015
+2020
+2025
+2030
++1,180pc
+Other
+AS
+Phosacid
+Nickel
+Production
+Source: Argus Media – Consulting Services
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+© 2025 Argus Media group. All rights reserved.
+Fertilizers
+Indonesia nickel HPAL project tracker
+Projects added to tracker across firm, possible and speculative as nickel operations continue to push ahead
+24
+Indonesia nickel HPAL projects summary
+Status/rating
+Company/project
+Nickel capacity 
+(’000 t/yr)
+Nickel ore grade
+(pc)
+Sulphur demand 
+(’000 t/yr)
+Start-up
+Operational
+Lygend/HPAL 1a
+37
+1.3
+283
+2H21
+Operational
+Lygend/HPAL 1b
+18
+1.3
+138
+2022
+Operational
+Lygend/ONC
+65
+1.3
+497
+2Q24
+Operational
+Huafei NC
+120
+1.1
+1,085
+2H23
+Operational
+PT Huayue Nickel-Cobalt
+60
+1.7
+351
+2022
+Operational
+QMB 1
+30
+1.1
+271
+2022
+Operational
+QMB 2
+63
+1.1
+226
+2024
+Operational
+PT Meiming New Energy Material
+25
+1.7
+146
+4Q24
+Firm 
+QMB 3
+38
+1.1
+344
+1Q25
+Firm 
+PT ESG New Energy Material
+30
+1.7
+176
+4Q24
+Firm 
+Excelsior Nickel Cobalt (ENC)/IMIP
+72
+1.0
+651
+4Q25
+Firm 
+Tsingshan/Harum/Blue Sparking Energy/IWIP
+60
+1.1
+542
+2026
+Firm 
+PT Chenxi/Fajar/IMIP
+60
+1.0
+597
+Late-2025
+Probable 
+Kolaka Nickel Indonesia (KNI)/Pomalaa
+120
+1.7
+702
+2H26
+Probable 
+Huali Nickel Indonesia (HNI)/Sorowako
+60
+1.7
+351
+2H27
+Probable 
+PT Sulawesi Nickel Cobalt (SLNC)/IMIP
+90
+1.2
+722
+2H26
+TOTAL FIRM + PROBABLE
+948
+6,059
+Possible
+PT Guangqing/IWIP
+60
+TBC
+667
+2027
+Possible
+PT Haiwan/Teluk/IMIP
+60
+TBC
+667
+2027
+Speculative
+CATL HPAL Brunp/IKIP
+60
+1.7
+351
+2027
+Speculative
+Huayou/Huashan
+120
+1.7
+702
+2025
+Speculative
+PT Anugrah Neo Energy Materials (ANEM)
+TBC
+TBC
+TBC
+TBC
+Speculative
+Ceria Nugraha Indotama
+TBC
+TBC
+TBC
+TBC
+Speculative
+PT Vale/Tanamalia
+TBC
+TBC
+TBC
+TBC
+Speculative
+PT Vale SOA HPAL
+60
+TBC
+351
+TBC
+TOTAL POSSIBLE + SPECULATIVE
+240
+2,738
+Source: Argus Media – Consulting Services
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+© 2025 Argus Media group. All rights reserved.
+Fertilizers
+India sulphur burner projects 
+India production and consumption
+India sulphur demand by sector
+India sulphur demand
+Madhya Bharat Agro burner project added to possible tracker; PPL acid plant expansion next plant to ramp up in 2026
+25
+0.0
+0.5
+1.0
+1.5
+2.0
+2.5
+3.0
+3.5
+4.0
+4.5
+mn t
+2015
+2018
+2021
+2024
+2027
+2030
+Consumption
+Production
+0.0
+0.5
+1.0
+1.5
+2.0
+2.5
+3.0
+3.5
+4.0
+4.5
+mn t
+2015
+2020
+2025
+2030
+AS
+Titanium dioxide
+SSP
+Industrial
+Non-acid
+Phosphoric acid
+Other
+Firm: PPL’s sulphuric acid plant expansion at 
+its Paradeep site continues to progress. We 
+have upgraded the expansion to firm, from 
+probable and pushed the expected start up to 
+the first quarter of 2026, from the end of 2025 
+based on an operator update. The plant will 
+add 187,000 t/yr sulphur demand at capacity 
+based on expected sulphuric acid capabilities.
+Probable: There is one burner in our probable 
+tracker adding demand. GSFC’s Vadodara 
+plant for phosphoric acid production was 
+expected in the first half of 2025 but there 
+have been no updates this quarter on 
+progress.
+Possible: We have added a new sulphur 
+burner project to our possible forecast this 
+quarter. Madhya Bharat Agro has announced 
+a new sulphuric acid plant in May 2025 with 
+165,000 t/yr acid capacity, equivalent to 
+55,000 t/yr sulphur demand. A project start 
+up is not yet clear. Financing for the project is 
+under way, and is proposed to be covered by 
+term loans and internal funds.
+Madhya Bharat Agro’s Dhule burner remains 
+in our possible tracker but we have adjusted 
+expected sulphur demand to 66,000 t/yr at 
+capacity. Start up is expected at the end of 
+2026 but we will continue to monitor the 
+project for updates.
+CIL’s Kakinada burner has been downgraded 
+from probable to possible this quarter based 
+on a review of project milestones. At capacity 
+the plant will need 219,000 t/yr of sulphur 
+demand, previously expected to ramp up 
+towards the end of 2026. 
+Greenstar’s Tuticorin burner expansion 
+project remains in our possible forecast but 
+we have updated expected capacity to 2,500 
+t/day acid which has increased sulphur 
+demand to 296,000 t/yr. A start up date 
+beyond 2026 is expected. 
+HZF’s Rajasthan burner project is expected 
+towards the middle of 2026 but remains 
+outside of our base forecast.
+GSFC’s Sikka burner is still expected in the 
+first quarter of 2027 but with no update on 
+construction it remains outside of our base 
+case this quarter. Sulphur demand is 185,000 
+t/yr at capacity, for the production of 
+phosphoric acid.
+Speculative: We are tracking one burner that 
+has significant delays. Rajureshwa Industries 
+in Jalna has a project which would add 
+167,000 t/yr sulphur demand at capacity but 
+with the EPC understood to be on hold.
+1.
+Madhya Bharat Agro Sagar
+2.
+Rama Phosphates
+3.
+Greenstar Tuticorin
+4.
+GSFC Sikka
+5.
+HZF Rajasthan
+6.
+Bodal Chemicals Sankhya
+7.
+Madhya Bharat Agro Dhule
+8.
+PPL Paradeep
+9.
+CIL Kakinada
+10.
+GSFC Vadodara
+11.
+Rajureshwar Industries Jalna
+1.
+2.
+3.
+4.
+6.
+7.
+8.
+9.
+10.
+11.
+Firm/Probable
+Possible
+Speculative
+Sulphur burner ratings
+5.
+Source: Argus Media – Consulting Services
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+© 2025 Argus Media group. All rights reserved.
+Fertilizers
+China sulphur burner projects by location
+China demand – sulphur burner projects by province
+Project additions led by Hubei in forecast, with demand potential at 3.3mn t across all ratings in the province
+Source: Argus Media – Consulting Services
+Anhui Jinxuan
+Sulphur burner rating
+Firm/Probable
+Possible
+Speculative
+Guizhou Hengchang – Phase 1
+Guizhou Hengchang – Phase 2
+Yunnan Yusheng Chemical
+Shandong Luxi
+Lubei Chemical 
+Sichuan Lomon
+Haifeng Hetai
+Guangxi Zhiyuan
+Guangxi Hengyi
+Dongying Chemical
+Fujian Tianfu Xiahua
+Hubei Yihua
+Lomon - Phase 1
+Yihua Chuxing
+Hubei Liuguo
+Ezhong
+Wintrue Phase 3
+Hubei Sanning
+New Xiangyun Phase I
+Lomon - Phase 2
+New Xiangyun Phase II
+Hubei Hedges
+New Yangfeng Phase  1
+Fujian
+Guangxi
+Yunnan
+Hubei
+Shandong
+Anhui
+Sichuan
+Guizhou
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+© 2025 Argus Media group. All rights reserved.
+Fertilizers
+Middle East demand change, 000t
+Australia demand
+Brazil sulphur demand by sector
+Other demand updates
+Unigel Brazil burner upgraded to base forecast; Ma’aden Phos 3 reaches 35pc completion in May, on track for 2027 start up 
+27
+Monthly Chinese production
+Brazil: Unigel’s sulphur burner project at Camacari has been 
+upgraded from possible to probable. Unigel is expected to enter 
+the market in the latter part of 2025 and we assume ramp up 
+during the first quarter of 2026. Sulphur demand at capacity is 
+estimated at 167,000 t/yr.
+Brazilian Nickel (BRN) has signed a non-binding supply 
+agreement with France-based battery materials processor 
+Electro Mobility Materials Europe SAS (EMME) for electric 
+vehicle production in Europe, supporting its Piauí nickel 
+project. Under the agreement, BRN will sell up to 10,000 t/yr 
+nickel and 385 t/yr cobalt in the form of mixed hydroxide 
+product for at least 10 years from the start of production at its 
+project, targeted for start up in 2029. The agreement is 
+contingent on BRN gaining project financing and a 
+commitment from EMME to supply up to 10,000 t/yr nickel 
+contained and 1,000 t/yr of cobalt contained to German EV 
+battery OEMs or their qualified suppliers. The project and its 
+associated sulphur burner remains outside of our firm forecast 
+but we continue to monitor for updates. Once online, sulphur 
+import demand to the country would rise, with demand around 
+300,000 t/yr at capacity.
+Australia: Ardea Resources continues to progress its definitive 
+feasibility study for the Kalgoorlie Nickel Project. In the second 
+quarter progress was made on the process plant and safety 
+review completed for the hydrogen sulphide (H₂S) and acid 
+plants. Aquifer modelling was expected to complete in July. The 
+Economic Impact Assessment was also planned for completion 
+by July 2025, with the application expected to be submitted 
+after this. Meanwhile major project status renewal at the 
+Commonwealth level is awaited. Given the early stage of 
+development the project remains in our speculative forecast.
+Uranium: The European Commission has introduced 
+restrictions to phase out Russian-origin imports of uranium, 
+enriched uranium and other nuclear materials as part of its 
+roadmap towards ending Russian energy imports, targeting a 
+gradual phase-out. Russian uranium comprised 14pc of EU 
+imports last year, but this increased to 23pc for uranium 
+conversion services and nearly 24pc of EU enriched uranium. 
+Since June, the commission has prevented European nuclear 
+body Euratom Supply Agency from co-signing contracts with 
+member states for uranium, enriched uranium and other 
+nuclear materials. Members states can continue existing 
+contracts but new contracts will no longer be approved. The 
+commission will also introduce measures designed to make 
+importing enriched uranium "economically less viable" and 
+encourage internal supply chains and imports from non-
+Russian sources.  French firm Framatome has agreed to supply 
+nuclear fuel to Slovakia, Hungary and the Czech Republic, 
+which has also signed an agreement with Kazakh state-owned 
+Kazatomprom.
+Saudi Arabia: Ma’aden continues to progress its Phosphate 3 
+expansion project at Ras-al-Khair, reaching 35pc completion 
+in May. Key contracts were awarded in January and 
+construction is targeted for completion by the end of 2026. 
+Production start up is targeted for 2027 and we expect Phase 2 
+will ramp up two years later. Sulphur burner capacity at the two 
+phases will require 1.4mn t/yr sulphur at full load.
+Source: Argus Media – Consulting Services
+0.0
+0.5
+1.0
+1.5
+2.0
+2.5
+3.0
+mn t
+2005
+2010
+2015
+2020
+2025
+2030
+2035
+Production
+Other
+Industrial
+SSP
+Phos acid
+90
+153
+2024
+Jordan
+1,041
+-135
+Others 2035
+5,971
+7,121
+Turkey
+Saudi 
+Arabia
+0.0
+0.2
+0.4
+0.6
+0.8
+1.0
+1.2
+mn t
+2015
+2020
+2025
+2030
+Non acid
+Nickel
+Phosphoric acid
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+© 2025 Argus Media group. All rights reserved.
+Fertilizers
+Sulphur demand forecast, 2024-39
+Global sulphur demand outlook robust with more than 13mn t growth expected in the long term to 2039
+28
+Global sulphur demand forecast
+Global demand growth, year-on-year
+0
+10
+20
+30
+40
+50
+60
+70
+80
+90
+mn t
+2014
+2019
+2024
+2029
+2034
+2039
++1.3pc
++3.2pc
++1.2pc
++0.3pc
+Other
+SE Asia
+Latam
+Middle East
+Africa
+Northeast Asia
+Eur, Rus, C Asia
+North America
+-3
+-2
+-1
+0
+1
+2
+3
+4
+mn t
+2019
+2020
+2021
+2022
+2023
+2024
+2025
+2026
+2027
+2028
+2029
+Net
+Other
+SE Asia
+Latam
+Middle East
+Africa
+Northeast Asia
+North America
+Europe, Russia, 
+C Asia
+Demand forecast, mn t/yr
+2024
+2025
+2026
+2029
+Δ’24-29
+CAGR
+2039
+Δ’24-39
+CAGR
+Global
+70.9
+73.3
+76.2
+81.5
+10.6
+2.8pc
+84.5
+13.6
+1.2pc
+Northeast Asia
+21.8
+22.3
+22.9
+23.4
+1.7
+1.5pc
+24.1
+2.4
+0.7pc
+— China
+20.9
+21.4
+21.9
+22.5
+1.6
+1.5pc
+23.2
+2.3
+0.7pc
+North America
+8.1
+8.1
+8.4
+9.3
+1.2
+2.8pc
+9.6
+1.5
+1.2pc
+— US
+5.7
+5.7
+5.9
+6.7
+1.0
+3.2pc
+7.0
+1.3
+1.3pc
+— Mexico
+1.6
+1.7
+1.8
+1.9
+0.2
+2.5pc
+1.9
+0.3
+1.0pc
+Africa
+12.1
+12.2
+12.6
+12.9
+0.8
+1.3pc
+14.2
+2.0
+1.0pc
+— Morocco
+8.1
+7.9
+8.0
+7.9
+-0.1
+-0.4pc
+8.8
+0.7
+0.6pc
+— Tunisia
+0.4
+0.5
+0.6
+0.7
+0.3
+10.7pc
+0.8
+0.4
+4.8pc
+Middle East
+6.0
+6.1
+6.0
+6.8
+0.8
+2.6pc
+7.2
+1.2
+1.2pc
+— Saudi Arabia
+3.2
+3.2
+3.3
+4.0
+0.8
+4.4pc
+4.2
+1.0
+1.9pc
+Russia and central Asia
+5.3
+5.3
+5.3
+5.5
+0.1
+0.6pc
+5.7
+0.4
+0.4pc
+— Russia
+4.5
+4.4
+4.2
+4.2
+-0.3
+-1.4pc
+4.3
+-0.3
+-0.4pc
+Western Europe
+2.9
+3.0
+3.2
+3.4
+0.6
+3.8pc
+3.5
+0.6
+1.3pc
+— Germany
+0.6
+0.6
+0.6
+0.7
+0.1
+2.8pc
+0.7
+0.1
+1.1pc
+Latam
+3.4
+3.5
+3.6
+3.6
+0.3
+1.5pc
+3.6
+0.2
+0.4pc
+— Brazil
+2.3
+2.4
+2.5
+2.5
+0.3
+2.1pc
+2.5
+0.3
+0.7pc
+South Asia
+3.6
+3.7
+3.9
+3.9
+0.2
+1.1pc
+3.9
+0.2
+0.4pc
+— India
+3.5
+3.6
+3.7
+3.7
+0.2
+1.2pc
+3.7
+0.2
+0.4pc
+Central and
+eastern Europe
+1.7
+1.8
+1.8
+1.9
+0.2
+2.5pc
+1.9
+0.2
+0.9pc
+— Lithuania
+0.3
+0.4
+0.4
+0.5
+0.20
+10.5pc
+0.5
+0.20
+3.4pc
+Southeast Asia
+4.8
+5.9
+7.1
+9.2
+4.4
+14.0pc
+9.3
+4.5
+4.5pc
+— Indonesia
+3.9
+5.0
+6.1
+8.2
+4.3
+16.1pc
+8.2
+4.4
+5.2pc
+Australasia
+1.3
+1.4
+1.5
+1.6
+0.3
+4.7pc
+1.6
+0.3
+1.6pc
+— Australia
+0.7
+0.7
+0.8
+0.8
+0.1
+2.1pc
+0.8
+0.1
+0.7pc
+Source: Argus Media – Consulting Services
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+© 2025 Argus Media group. All rights reserved.
+Fertilizers
+0
+Executive Summary
+1
+Demand
+2
+Sulphur cost curve
+3
+Trade
+4
+Balance and Prices
+5
+Supply
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+© 2025 Argus Media group. All rights reserved.
+Fertilizers
+Global sulphur capacity changes by region
+Major sulphur capacity changes by region, 2024-29
+≈500,000 t/yr
+Oil source addition
+Gas source addition
+Capacity reduction
+Our sulphur capacity forecast is based on our selection of firm and 
+probable projects, all of which have made progress in financing, 
+groundwork and construction. Projects which do not meet the 
+criteria are excluded from our base forecast and reviewed for 
+progress every quarter.
+•
+Firm: Project financing is either complete or in progress, and 
+the engineering, procurement and construction contractor has 
+started work.
+•
+Probable: Mostly financed and groundwork under way. But 
+there will be areas of concern, pushing completion timelines.
+•
+Possible/speculative: Possible projects are either at the 
+feasibility stage or have progressed to construction but face 
+significant delays because of political or physical barriers. We 
+believe these projects have strong potential to proceed or 
+recommence. Speculative projects are still at the scoping stage 
+or in early feasibility and are not included in the forecast.
+Global sulphur capacity forecast
+Sulphur capacity will rise by 12.9mn t by 2029 to total 131mn t across all sources
+30
+-2
+0
+2
+4
+mn t
+2019
+2021
+2023
+2025
+2027
+2029
+Other
+Europe
+North America
+S and SE Asia
+Russia & central Asia
+Northeast Asia
+Middle East
+Africa
+Source: Argus Media – Consulting Services
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+© 2025 Argus Media group. All rights reserved.
+Fertilizers
+Global capacity project tracker – firm (1)
+Two refinery projects in China added to firm tracker adding over 100,000 t/yr sulphur capacity
+31
+Project specifications
+Forecast
+Project milestones
+Start date
+Project location
+Progress indicators
+Name
+Site
+Country
+Sulphur 
+capacity
+(’000 t/yr)
+Rating
+EPC
+Financing
+Groundwork
+Construction
+Commissioning
+Original 
+target
+Argus forecast
+YPF
+Mendoza
+Argentina
+20 
+Firm ✓
+Signed  ⬤
+Accessible  ⬤
+Complete  ⬤
+Under way ⬤
+Not started ⬤
+2025
+2025
+Bapco
+Sitra
+Bahrain
+290 
+Firm ✓
+Signed  ⬤
+Under way ⬤
+Complete  ⬤
+Complete  ⬤
+Under way ⬤
+2023
+4Q25
+CSV Albright Sour Gas
+Alberta
+Canada
+135 
+Firm ✓
+Signed  ⬤
+Accessible  ⬤
+Complete  ⬤
+Under way ⬤
+Not started ⬤
+3Q24
+3Q25
+China North Industries 
+Group
+Liaoning
+China
+600 
+Firm ✓
+Signed  ⬤
+Accessible  ⬤
+Complete  ⬤
+Under way ⬤
+Not started ⬤
+2025
+2026
+Chinacoal Yulin
+Yulin
+China
+60 
+Firm ✓
+Signed  ⬤
+Accessible  ⬤
+Complete  ⬤
+Under way ⬤
+Not started ⬤
+2026
+2026
+CNOOC Daxie 
+Petrochemical
+Zhejiang
+China
+30 
+Firm ✓
+Signed  ⬤
+Accessible  ⬤
+Complete  ⬤
+Complete  ⬤
+Not started ⬤
+2025
+3Q25
+Petrochina
+Dazhou
+China
+300 
+Firm ✓
+Signed  ⬤
+Accessible  ⬤
+Complete  ⬤
+Complete  ⬤
+Complete  ⬤
+2025
+2025
+Petrochina
+Dalian
+China
+600 
+Firm ✓
+Signed  ⬤
+Accessible  ⬤
+Complete  ⬤
+Under way ⬤
+Not started ⬤
+2027
+2027
+Shenhua Group
+Baotou
+China
+20 
+Firm ✓
+Signed  ⬤
+Accessible  ⬤
+Complete  ⬤
+Under way ⬤
+Not started ⬤
+2024
+2025
+Sinopec
+Gulei
+China
+500 
+Firm ✓
+Signed  ⬤
+Accessible  ⬤
+Complete  ⬤
+Under way ⬤
+Not started ⬤
+2026
+2027
+Sinopec
+Changling
+China
+60 
+Firm ✓
+Signed  ⬤
+Accessible  ⬤
+Complete  ⬤
+Under way ⬤
+Not started ⬤
+2025
+4Q25
+Sinopec Zhenhai Phase II
+Ningbo
+China
+450 
+Firm ✓
+Signed  ⬤
+Accessible  ⬤
+Complete  ⬤
+Complete  ⬤
+Complete  ⬤
+2025
+1Q25
+Sinopec
+Zibo
+China
+80 
+Firm ✓
+Signed  ⬤
+Accessible  ⬤
+Complete  ⬤
+Under way ⬤
+Not started ⬤
+2027
+2027
+Asorc
+Assiut
+Egypt
+62 
+Firm ✓
+Signed  ⬤
+Under way ⬤
+Complete  ⬤
+Under way ⬤
+Not started ⬤
+2022
+4Q25
+Source: Argus Media – Consulting Services
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+© 2025 Argus Media group. All rights reserved.
+Fertilizers
+Global capacity project tracker – firm (2)
+Two refinery projects in China added to firm tracker adding over 100,000 t/yr sulphur capacity
+32
+Project specifications
+Forecast
+Project milestones
+Start date
+Project location
+Progress indicators
+Name
+Site
+Country
+Sulphur 
+capacity
+(’000 t/yr)
+Rating
+EPC
+Financing
+Groundwork
+Construction
+Commissioning
+Original 
+target
+Argus forecast
+Hindustan Petroleum
+Barmer
+India
+157 
+Firm ✓
+Signed  ⬤
+Accessible  ⬤
+Complete  ⬤
+Under way ⬤
+Not started ⬤
+4Q21
+1Q26
+Indian Oil
+Panipat phase 1
+India
+548 
+Firm ✓
+Signed  ⬤
+Accessible  ⬤
+Complete  ⬤
+Under way ⬤
+Not started ⬤
+2024
+3Q26
+Petronas/OGP1
+Rosmari
+Malaysia
+365 
+Firm ✓
+Signed  ⬤
+Accessible  ⬤
+Under way ⬤
+Under way ⬤
+Not started ⬤
+2026
+2027
+Pemex Olmeca
+Tabasco
+Mexico
+300 
+Firm ✓
+Signed  ⬤
+Accessible  ⬤
+Complete  ⬤
+Complete  ⬤
+Under way ⬤
+4Q23
+2026
+Qatar Energy
+North Field 
+expansion
+Qatar
+3,106 
+Firm ✓
+Signed  ⬤
+Accessible  ⬤
+Under way ⬤
+Under way ⬤
+Not started ⬤
+2025
+2026-27
+Saudi Aramco
+Tanajib
+Saudi Arabia
+1,000 
+Firm ✓
+Signed  ⬤
+Accessible  ⬤
+Under way ⬤
+Under way ⬤
+Not started ⬤
+2025
+2026-27
+Saudi Aramco
+Jafurah 1
+Saudi Arabia
+230 
+Firm ✓
+Signed  ⬤
+Under way ⬤
+Under way ⬤
+Under way ⬤
+Not started ⬤
+2025
+2026
+ExxonMobil
+Jurong Island
+Singapore
+100 
+Firm ✓
+Signed  ⬤
+Accessible  ⬤
+Complete  ⬤
+Under way ⬤
+Not started ⬤
+2023
+2025
+Sanoat Energetika Guruhi 
+(SEG)
+Fergana
+Uzbekistan
+380 
+Firm ✓
+Signed  ⬤
+Under way ⬤
+Complete  ⬤
+Under way ⬤
+Not started ⬤
+2023
+2H25
+Total capacity forecast – FIRM
+9,392
+Source: Argus Media – Consulting Services
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+© 2025 Argus Media group. All rights reserved.
+Fertilizers
+Capacity project tracker — probable
+Iraq South Refineries Maysan added to probable tracker, adding 66,000 t/yr of capacity in 2026
+33
+Project specifications
+Forecast
+Project milestones
+Start date
+Project location
+Progress indicators
+Name
+Site
+Country
+Sulphur 
+capacity
+(’000 t/yr)
+Rating
+EPC
+Financing
+Groundwork
+Construction
+Commissioning
+Original 
+target
+Argus forecast
+Fuhai Petrochemical
+Dongying
+China
+400 
+Probable ✓
+Signed  ⬤
+Accessible  ⬤
+Complete  ⬤
+Under way ⬤
+Not started ⬤
+2026
+2027
+Indian Oil
+Koyali/Gujarat
+India
+138 
+Probable ✓
+Signed  ⬤
+Under way ⬤
+Complete  ⬤
+Under way ⬤
+Not started ⬤
+2025
+2026
+Oil India
+Numaligarh
+India
+166 
+Probable ✓
+Signed  ⬤
+Accessible  ⬤
+Complete  ⬤
+Under way ⬤
+Not started ⬤
+2025
+1Q26
+Indian Oil
+Barauni
+India
+58 
+Probable ✓
+Signed  ⬤
+Accessible  ⬤
+Under way ⬤
+Under way ⬤
+Not started ⬤
+2Q23
+2027
+South Refineries
+Basrah
+Iraq
+548 
+Probable ✓
+Signed  ⬤
+Accessible  ⬤
+Under way ⬤
+Under way ⬤
+Not started ⬤
+2Q19
+2026
+South Refineries
+Maysan
+Iraq
+66 
+Probable ✓
+Signed  ⬤
+Under way ⬤
+Under way ⬤
+Under way ⬤
+Not started ⬤
+2023
+2026
+UCC Holding
+GPP1
+Kazakhstan
+360 
+Probable ✓
+Signed  ⬤
+Accessible  ⬤
+Under way ⬤
+Under way ⬤
+Not started ⬤
+2026
+2027
+Adnoc
+Shah expansion
+UAE
+1,423 
+Probable ✓
+Signed  ⬤
+Accessible  ⬤
+Under way ⬤
+Under way ⬤
+Not started ⬤
+2024+
+2028
+Adnoc/Ghasha Concession
+Ruwais
+UAE
+3,650
+Probable ✓
+Signed  ⬤
+Accessible  ⬤
+Under way ⬤
+Under way ⬤
+Not started ⬤
+2025
+2028
+Total capacity forecast – PROBABLE
+6,809
+Source: Argus Media – Consulting Services
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+© 2025 Argus Media group. All rights reserved.
+Fertilizers
+Capacity project tracker — possible
+Refineries in India and Thailand downgraded to possible following delays; timeline pushed to 2028 for ThaiOil Chonburi project
+34
+Project specifications
+Forecast
+Project milestones
+Start date
+Project location
+Progress indicators
+Name
+Site
+Country
+Sulphur 
+capacity
+(’000 t/yr)
+Rating
+EPC
+Financing
+Groundwork
+Construction
+Commissioning
+Original 
+target
+Argus forecast
+Indian Oil
+Panipat Phase 2
+India
+321 
+Possible 
+Signed  ⬤
+Under way ⬤
+Under way ⬤
+Not started ⬤
+Not started ⬤
+2024
+2028
+Chennai Petroleum
+Nagapattinam
+India
+235 
+Possible 
+ 
+Signed  ⬤
+Under way ⬤
+Under way ⬤
+Not started ⬤
+Not started ⬤
+2024
+2028
+Samara
+Syzran
+Russia
+116 
+Possible 
+Signed  ⬤
+Under way ⬤
+Complete  ⬤
+Under way ⬤
+Not started ⬤
+2023
+2030
+Gazprom Neftekhim
+Salavat
+Russia
+60 
+Possible 
+Signed  ⬤
+Under way ⬤
+Complete  ⬤
+Under way ⬤
+Not started ⬤
+2023
+2026+
+Saudi Aramco
+Fadhili Gas Plant 
+expansion
+Saudi Arabia
+839 
+Possible 
+Signed  ⬤
+Accessible  ⬤
+Not started ⬤
+Not started ⬤
+Not started ⬤
+Nov-27
+2028+
+Saudi Aramco
+Riyadh
+Saudi Arabia
+TBC
+Possible 
+Signed  ⬤
+Accessible  ⬤
+Not started ⬤
+Not started ⬤
+Not started ⬤
+TBC
+2028
+Saudi Aramco
+Jafurah 2
+Saudi Arabia
+TBC
+Possible 
+Signed  ⬤
+Accessible  ⬤
+Not started ⬤
+Not started ⬤
+Not started ⬤
+TBC
+2028
+ThaiOil
+Chonburi
+Thailand
+88 
+Possible 
+Under way ⬤
+Under way ⬤
+Complete  ⬤
+Under way ⬤
+On hold ⬤
+1Q24
+2028
+Surhan Gas
+Surkhandarya
+Uzbekistan
+TBC
+Possible 
+Signed  ⬤
+Accessible  ⬤
+Under way ⬤
+Not started ⬤
+Not started ⬤
+2027
+--
+PetroVietnam
+Dung Quat
+Vietnam
+TBC
+Possible 
+No EPC ⬤
+Under way ⬤
+Under way ⬤
+Not started ⬤
+Not started ⬤
+2025+
+2028
+Total capacity forecast – POSSIBLE
+1,659
+Source: Argus Media – Consulting Services
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+© 2025 Argus Media group. All rights reserved.
+Fertilizers
+Capacity project tracker — speculative (1)
+Oman project added to tracker; China Zhongke refinery downgraded on limited progress
+35
+Project specifications
+Forecast
+Project milestones
+Start date
+Project location
+Progress indicators
+Name
+Site
+Country
+Sulphur capacity
+(’000 t/yr)
+Rating
+EPC
+Financing
+Groundwork
+Construction
+Commissioning
+Original target
+Argus forecast
+Port Hamilton (PHRT)
+St Croix
+BVI (US)
+216 
+Speculative 
+Under way ⬤
+Under way ⬤
+Complete  ⬤
+Complete  ⬤
+Not started ⬤
+2022
+2027
+Hengyi Petrochemical
+Pulau Muara
+Brunei
+90 
+Speculative 
+Signed  ⬤
+Under way ⬤
+Not started ⬤
+Not started ⬤
+Not started ⬤
+2023
+2029
+Sonara
+Limbe
+Cameroon
+6 
+Speculative 
+Signed  ⬤
+Under way ⬤
+Not started ⬤
+Not started ⬤
+Not started ⬤
+3Q20
+2028+
+CSV Midstream
+Gold Creek
+Canada
+135 
+Speculative 
+No EPC ⬤
+Under way ⬤
+Not started ⬤
+Not started ⬤
+Not started ⬤
+2027
+2027+
+Sinopec, Zhongke 
+Guangdong
+Zhanjiang
+China
+480 
+Speculative 
+No EPC ⬤
+Not started ⬤
+Not started ⬤
+Not started ⬤
+Not started ⬤
+2026
+2028
+Xuyang Holding
+Tangshang
+China
+TBC
+Speculative 
+No EPC ⬤
+Not started ⬤
+Not started ⬤
+Not started ⬤
+Not started ⬤
+TBC
+N/A
+Conglomerate
+Ratnagiri
+India
+65 
+Speculative 
+No EPC ⬤
+Under way ⬤
+Not started ⬤
+Not started ⬤
+Not started ⬤
+2025+
+2029
+Nayara Energy
+Vadinar
+India
+30 
+Speculative 
+Under way ⬤
+Under way ⬤
+Not started ⬤
+Not started ⬤
+Not started ⬤
+2022+
+2027+
+Indian Oil
+Mathura
+India
+TBC
+Speculative 
+Under way ⬤
+Under way ⬤
+Not started ⬤
+Not started ⬤
+Not started ⬤
+--
+2027+
+Pertamina/Rosneft
+Tuban
+Indonesia
+TBC
+Speculative 
+Signed  ⬤
+Under way ⬤
+On hold ⬤
+Not started ⬤
+Not started ⬤
+2021
+2028+
+Midland Refining
+Daura
+Iraq
+TBC
+Speculative 
+No EPC ⬤
+Not started ⬤
+Not started ⬤
+Not started ⬤
+Not started ⬤
+N/A
+N/A
+North Refineries
+Kirkuk
+Iraq
+TBC
+Speculative 
+Signed  ⬤
+Under way ⬤
+Under way ⬤
+Not started ⬤
+Not started ⬤
+2028
+2028
+North Refineries
+Baiji
+Iraq
+TBC
+Speculative 
+No EPC ⬤
+Under way ⬤
+Not started ⬤
+Not started ⬤
+Not started ⬤
+N/A
+N/A
+Iraq National Oil
+Nasiriya
+Iraq
+409 
+Speculative 
+No EPC ⬤
+Under way ⬤
+Not started ⬤
+Not started ⬤
+Not started ⬤
+2024
+2028+
+Source: Argus Media – Consulting Services
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+© 2025 Argus Media group. All rights reserved.
+Fertilizers
+Capacity project tracker — speculative (2)
+Oman project added to tracker; China Zhongke refinery downgraded on limited progress
+36
+Project specifications
+Forecast
+Project milestones
+Start date
+Project location
+Progress indicators
+Name
+Site
+Country
+Sulphur capacity
+(’000 t/yr)
+Rating
+EPC
+Financing
+Groundwork
+Construction
+Commissioning
+Original target
+Argus forecast
+PetroKazakhstan
+Chimkent
+Kazakhstan
+TBC
+Speculative 
+No EPC ⬤
+Not started ⬤
+Not started ⬤
+Not started ⬤
+Not started ⬤
+2030
+2030+
+KazMunayGas
+Pavlodar
+Kazakhstan
+TBC
+Speculative 
+No EPC ⬤
+Not started ⬤
+Not started ⬤
+Not started ⬤
+Not started ⬤
+2028
+2028+
+KazMunayGas
+Atyrau
+Kazakhstan
+TBC
+Speculative 
+No EPC ⬤
+Not started ⬤
+Not started ⬤
+Not started ⬤
+Not started ⬤
+2028
+2028+
+UCC Holding
+GPP2
+Kazkahstan
+730 
+Speculative 
+Signed  ⬤
+Not started ⬤
+Not started ⬤
+Not started ⬤
+Not started ⬤
+2029
+2030+
+Petroleum Development 
+Oman (PDO)
+Budour and 
+Tayseer
+Oman
+TBC
+Speculative 
+No EPC ⬤
+Not started ⬤
+Not started ⬤
+Not started ⬤
+Not started ⬤
+N/A
+N/A
+Pak-Arab Refinery 
+(PARCO)
+Khalifa
+Pakistan
+TBC
+Speculative 
+No EPC ⬤
+Not started ⬤
+Not started ⬤
+Not started ⬤
+Not started ⬤
+N/A
+N/A
+Pakistan Refinery 
+Limited
+Karachi
+Pakistan
+TBC
+Speculative 
+Signed  ⬤
+Under way ⬤
+Not started ⬤
+Not started ⬤
+Not started ⬤
+2028
+2028
+Qatar Energy
+North Field phase 
+2 expansion
+Qatar
+1,825 
+Speculative 
+Signed  ⬤
+Under way ⬤
+Under way ⬤
+Not started ⬤
+Not started ⬤
+2028-29
+2029+
+Bap Gas Cap (BCG)
+Adnoc
+UAE
+TBC
+Speculative 
+No EPC ⬤
+Not started ⬤
+Not started ⬤
+Not started ⬤
+Not started ⬤
+2029+
+2029+
+Uganda Oil Refinery
+Hoima
+Uganda
+TBC
+Speculative 
+Signed  ⬤
+Under way ⬤
+Not started ⬤
+Not started ⬤
+Not started ⬤
+2022
+2028+
+PetroVietnam
+Nhon Hoi
+Vietnam
+TBC
+Speculative 
+No EPC ⬤
+Under way ⬤
+Not started ⬤
+Not started ⬤
+Not started ⬤
+2029
+2029
+Total capacity forecast – SPECULATIVE
+3,986
+Source: Argus Media – Consulting Services
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+© 2025 Argus Media group. All rights reserved.
+Fertilizers
+Planned vs unplanned maintenance
+Estimated sulphur capacity loss by country, 2025-26
+Refinery maintenance and outage tracker, 2025-26
+Major sulphur capacity loss led by US refineries, with planned maintenance in China and the Middle East
+0
+100
+200
+300
+400
+’000 t
+Jan
+Feb
+Mar
+Apr
+May
+Jun
+Jul
+Aug
+Sep
+Oct
+Nov
+Dec
+Jan
+Feb
+Source: Argus Media – Consulting Services
+US
+China
+Kuwait
+Japan
+India
+Russia
+South Korea
+Others
+37
+Planned refinery maintenance and unplanned events*
+Company
+Country
+Capacity 
+(’000 t/yr) Shutdown date
+Duration
+(days)
+Net loss
+(’000 t/yr)
+Reason for Shutdown
+Status
+Sinopec
+China
+280
+June-July
+60
+51
+Planned maintenance at Nanjing city refinery
+Ongoing
+Motor Oil Hellas
+Greece
+54
+15 September 2024-15 
+September 2025
+365
+60
+Maintenance due to fire at Corinth refinery
+Ongoing
+MOL
+Hungary
+82
+1 June onwards for 60 days 
+60
+15
+Planned maintenance at Szazhalombatta refinery
+Ongoing
+Showa Yokkaichi Sekiyu
+Japan
+234
+19 May-19 August
+92
+65
+Planned maintenance at Yokkaichi refinery
+Ongoing
+Surgutneftegaz
+Russia
+138
+27 July onwards
+60
+25
+Planned maintenance at Kirishi refinery
+Ongoing
+Chinese petroleum
+Taiwan
+91
+End June-mid August
+46
+13
+Planned maintenance at Talin
+Ongoing
+ExxonMobil
+US
+181
+12 June onwards
+49
+27
+Operational issue Joliet refinery
+Ongoing
+ExxonMobil
+US
+91
+April 2025 onwards
+122
+34
+Planned shutdown at Montana refinery in Billings
+Ongoing
+PBF Energy
+US
+106
+14 July-5 August
+22
+7
+Planned turnaround at Torrance refinery
+Ongoing
+OMV
+Austria 
+66
+September 2025 onwards
+28
+6
+Planned maintenance at the Schwechat site
+Upcoming
+Imperial Oil
+Canada
+18
+July 2025 onwards
+18
+1
+Planned turnaround at Strathcona refinery in Edmonton, 
+Alberta
+Upcoming
+Imperial Oil
+Canada
+37
+July 2025 onwards
+18
+2
+Planned maintenance at Nanticoke refinery in Nanticoke, 
+Ontario
+Upcoming
+Shell
+Canada
+850
+September onwards
+50
+129
+Planned turnaround at Scotford refinery
+Upcoming
+Sinopec
+China
+150
+1 September-1 November
+61
+28
+Planned maintenance at Zenhai refinery
+Upcoming
+Sinopec
+China
+130
+1 October-1 December
+61
+24
+Planned maintenance at Shanghai refinery
+Upcoming
+Sinopec
+China
+160
+1 October 2025-1 January 2026 92
+45
+Planned maintenance at Guangzhou refinery
+Upcoming
+ExxonMobil
+France 
+102
+January 2026 onwards
+28
+9
+Partial maintenance at Port Jerome refinery
+Upcoming
+Hellenic Petroleum
+Greece
+88
+31 December 2025-14 
+February 2026
+45
+12
+Gradual planned maintenance at Aspropyrgos refinery
+Upcoming
+IOC
+India 
+179
+15 July-24 August
+40
+22
+Planned maintenance at Panipat refinery in Haryana state 
+Upcoming
+Bharat Petroleum
+India 
+252
+Mid-August onwards for 15 
+days 
+15
+11
+Planned maintenance at Bina refinery
+Upcoming
+Eneos
+Japan
+197
+Late September-early 
+December
+72
+43
+Partial maintenance at Mizushima refinery
+Upcoming
+Eneos
+Japan
+37
+Mid-August-early December
+117
+13
+Planned maintenance at Kawasaki refinery
+Upcoming
+KNPC
+Kuwait
+146
+3 December-27 December
+24
+11
+Planned maintenance at  Mina Abdullah
+Upcoming
+Galp
+Portugal
+65
+October 2025 onwards
+28
+6
+Planned maintenance at  Sines refinery
+Upcoming
+OMV Petrom
+Romania
+56
+20 December 2025-18 
+February 2026
+60
+10
+Planned maintenance at the Petrobrazi refinery
+Upcoming
+S oil
+South Korea
+580
+15 October-29 November
+45
+79
+Planned maintenance at Onsan city refinery
+Upcoming
+Formosa
+Taiwan
+400
+1 September-21 October
+50
+61
+Planned maintenance at Mailiao city refinery
+Upcoming
+PBF Energy
+US
+248
+30 June-9 August
+40
+30
+Planned turnaround at the Chalmette Louisiana refinery
+Upcoming
+Total 
+5,018
+839
+*Post-June maintenance losses likely to rise due to outages not yet announced — we have used an average over the period to calculate the losses per month
+0
+100
+200
+300
+400
+’000 t
+Jan
+Feb
+Mar
+Apr
+May
+Jun
+Jul
+Aug
+Sep
+Oct
+Nov
+Dec
+Jan
+Feb
+Planned maintenance
+Unplanned maintenance
+2025
+2026
+2025
+2026
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+© 2025 Argus Media group. All rights reserved.
+Fertilizers
+Middle East sulphur production by type, 2015-39
+Capacity changes by country, 2024-29, ’ooot
+Middle East sulphur supply
+Firm projects in Qatar, Saudi Arabia and Iraq to start up in 2026-27 timeframe, supporting the outlook for sulphur capacity
+38
+Firm: Construction and procurement activities have continued at Saudi 
+Aramco’s Tanajib gas project, which is still targeted for start-up this 
+year, adding raw gas processing capacity from the Marjan and Zuluf 
+fields. We continue to expect slippage for sulphur capacity, starting up 
+in 2026.
+Phase 1 of Saudi Aramco’s Jafurah gas plant is also planned for start-up 
+this year but we expect sulphur capacity to ramp up from 2026. Both 
+projects do not have granulation capacity planned, with sulphur being 
+poured to block.
+Qatar Energy’s North Field expansion project remains on track for a 
+mid-2026 start-up, based on progress so far. Sulphur capacity is 3.1mn 
+t/yr, significantly raising export availability from the country once 
+ramped up.
+Probable: We have upgraded the Maysan refinery expansion project in 
+Iraq to our probable tracker this quarter from speculative, with project 
+milestones progressing recently and an estimated project completion in 
+2026. The expansion will increase capacity from 40,000 b/d to 
+110,000 b/d and is expected to produce 66,000 t/yr of sulphur. 
+Construction at the project is currently under way. While start-up is 
+officially targeted for late 2025, we have assumed slippage to the end of 
+2026 and remain cautious on the timeline. 
+There is a second Iraq refinery in our probable forecast – the South 
+Refineries’ Basrah plant. The project will have 548,000 t/yr sulphur 
+capacity and is currently expected on line in 2026.
+Adnoc’s Ghasha concession in the UAE remains in our probable forecast 
+this quarter. Austria’s OMV has agreed to sell its 5pc stake in the project 
+to Russian independent Lukoil. Ghasha is scheduled to start production 
+this year but we continue to expect a later ramp-up of sulphur capacity 
+from 2028. The project comprises eight offshore sour gas fields. Adnoc 
+has a 70pc stake. The other shareholders are Italy’s Eni, Thailand’s 
+state-controlled PTTEP and Lukoil, all of which have 10pc stakes. 
+Sulphur capacity is 3.7mn t/yr.
+Adnoc’s Shah gas expansion project is expected to add 1.4mn t/yr 
+sulphur capacity, with a 2028 timeframe still expected for start-up. 
+There have been no key milestone changes this quarter. 
+Possible: Saudi Aramco’s Jafurah phase 2 remains in our possible 
+forecast. The project is also planned with blocking capacity, with no 
+sulphur granulation. 
+Saudi Aramco has awarded a contract to KBR-AMDCE to upgrade the 
+sulphur recovery units at Saudi Arabia’s Haradh and Hawiyah gas 
+plants. The project plans to improve sulphur recovery efficiency from 
+about 95pc to 99.9pc and reduce sulphur dioxide emissions. Further 
+details on how this will affect sulphur output have yet to be confirmed.
+Speculative: We have added a new project to our speculative tracker this 
+quarter in Oman. Petroleum Development Oman is reported to have 
+launched a bid process for a new sour gas processing project linked to its 
+Budour and Tayseer fields. Given the early stage of development, details 
+are sparse, but we will continue to monitor for progress.
+Saudi Aramco announced 34 initial agreements with US companies in 
+May, with a potential value worth around $90bn. This included an initial 
+agreement with ExxonMobil related to evaluating an upgrade to the 
+SAMREF refinery and expanding the facility.
+There are reports that stainless steel producer Tsingshan is exploring 
+investment in Iraq, including proposals that include gas and sulphur.  
+0
+14
+16
+18
+20
+22
+24
+26
+28
+30
+34
+32
+mn t
+2015
+2019
+2023
+2027
+2031
+2035
+2039
++45pc
+Gas-based
+Oil-based
+1,230
+1,423
+936
+2024
+172
+Kuwait
+300
+Oman
+Saudi 
+Arabia
+UAE
+3,106
+Qatar
+Others
+2029
+31,830
+38,997
+Source: Argus Media – Consulting Services
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+© 2025 Argus Media group. All rights reserved.
+Fertilizers
+US sulphur production by PADD, January-April 2024-25
+Source: Argus Media - Consulting Services, USGS  
+US and Mexico sulphur supply
+California eyes strategy as upcoming refinery closures will remove 17pc of its capacity; Mexico Olmeca refinery tests continue
+39
+US producer stocks and production by month
+US and Mexico sulphur production, 2010-30
+Mexican state-owned Pemex’s 340,000 b/d Olmeca 
+refinery processed 115,000 b/d of heavy crude in 
+May. Market sources believe the refinery’s crude 
+distillation unit is still only going through limited 
+test runs. The refinery began construction during 
+the former administration of President Andres 
+Manuel Lopez Obrador and has faced challenges in 
+its start-up process. Its initial construction costs 
+more than doubled to $21bn as of 31 December. 
+Pemex is now providing technical and operational 
+support to the refinery for stabilisation activities 
+and performance testing, aiming to make Olmeca 
+fully operational. We remain cautious on the 
+potential ramp-up of sulphur capacity because of 
+the protracted testing phase and expect to see 
+sulphur volumes from 2026. Sulphur capacity at the 
+plant is 300,000 t/yr, but we assume a gradual 
+ramp-up to this level. Once Olmeca runs at full 
+capacity, Pemex may need to import crude to feed 
+its seven refineries, as domestic production 
+continues to decline.
+US president Donald Trump plans to impose 30pc 
+tariffs on goods imported from Mexico, starting on 
+1 August. This could disrupt crude, refined product 
+and other commodity flows. Trump also vowed to 
+raise the tariffs even higher if Mexico were to 
+retaliate with their own measures. Trump’s 
+previous executive orders regarding tariffs on 
+Mexico carved out exemptions for goods compliant 
+with the US-Mexico-Canada free trade agreement. 
+The exemption will remain in place, with a caveat 
+that Trump has yet to determine the final form of 
+application. Negotiations are under way, with the 
+potential for tariffs to be staved off.
+In the US, California is backtracking on some 
+regulations in the face of two major refineries 
+closing within the year ahead. State officials have 
+softened their tone since Valero in April informed 
+the California Energy Commission (CEC) that it 
+would shut or repurpose its 145,000 b/d Benicia 
+refinery. The shutdown, and the planned closure of 
+Phillips 66’s Los Angeles refinery by the end of this 
+year, will cause the state to lose 17pc of its refining 
+capacity and a loss of 178,000 t/yr sulphur capacity. 
+This puts California in the position of finding ways 
+to stop more refiners from leaving as the state 
+manages its strategy to phase out petroleum-based 
+fuels by 2045. The CEC has shelved the 
+implementation of some regulations long opposed 
+by refiners and is even recommending ways to 
+stabilise the state’s crude production.
+State regulators have recommended pausing the 
+implementation of a refining margin cap with 
+penalties for operators in the state. And state 
+regulators are looking at ways to stabilise 
+California crude production to help supply in-state 
+refiners. Crude output in the state dropped to 
+285,000 b/d in 2024 from above 1mn b/d in the 
+mid-1980s. 
+0
+100
+200
+300
+400
+500
+600
+700
+800
+0
+20
+40
+60
+80
+100
+120
+140
+’000t
+‘000t
+Apr-
+23
+Oct-
+23
+Apr-
+24
+Oct-
+24
+Apr-
+25
+Total stocks (LHS)
+Total production (RHS)
+0
+2
+4
+6
+8
+10
+mn t
+2012
+2015
+2018
+2021
+2024
+2027
+2030
+Gas-based
+Oil-based
+0.0
+0.5
+1.0
+mn t
+2024
+2025
++2pc
+Gas-based
+Oil-based
+PADD 4+5
+0.0
+0.5
+1.0
+mn t
+2024
+2025
++8pc
+PADD 2
+0
+1
+2
+mn t
+2024
+2025
++2pc
+PADD 3
+0
+50
+100
+000 t
+2024
+2025
++10pc
+PADD 1
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+© 2025 Argus Media group. All rights reserved.
+Fertilizers
+Canada sulphur production and stocks
+Alberta sulphur production, annualised
+Canada sulphur supply
+Sulphur production eases year on year but oilsands-based supply continues to tick up on TMX pipeline utilisation
+40
+Alberta sulphur production from gas processing
+Monthly Alberta sulphur production, 2023-25
+Sulphur production in Alberta in January–May 
+eased by 2pc on the same period a year earlier, 
+totalling 1.7mn t, according to data from the 
+Alberta Energy Regulator. A drop in gas-based 
+and refinery-based supply led to the drop, while 
+oilsands-based recovery increased by 3pc year 
+on year — a trend attributed to the Trans 
+Mountain Expansion (TMX) pipeline, which 
+came on line last year.
+Exports of waterborne crude from the Trans 
+Mountain system is expected to rise in October 
+because of an open pipeline arbitrage as 
+Canadian production rises. Volumes of October-
+loading cargoes on offer at Vancouver, British 
+Columbia, are rising compared with recent 
+months, which includes heavy sour Cold Lake, 
+High TAN and synthetic cargoes. Canadian 
+bitumen supply should increase heading into 
+the fourth quarter, with oilsands producers 
+having finished planned turnarounds in the 
+second quarter. This supports the view for 
+increased utilisation rates at upgraders in 
+Alberta, leading to an uptick in sulphur 
+production from oilsands. We meanwhile 
+continue to expect a decline in gas-based 
+sulphur output.
+There have been no new developments 
+regarding new remelter project investment in 
+the region, but we still expect at least one 
+project to emerge because of the expected rise 
+in demand in the western US.
+In firm projects, there is still just one sour gas 
+processing plant in our tracker — the CSV 
+Midstream Solution Albright project. We 
+continue to expect a third quarter start-up but 
+this could be pushed further. Sulphur capacity is 
+135,000 t/yr. 
+The company has a second project — the Gold 
+Creek gas project in Alberta. With no changes to 
+milestones, it remains in our speculative 
+forecast and has a similar sulphur capacity 
+planned. 
+Alberta’s and Ontario’s premiers have signed 
+two initial agreements to drive interprovincial 
+trade and infrastructure development, including 
+pipelines and rail lines. The intent is to connect 
+Alberta’s oil and gas on to foreign partners, 
+using steel from Ontario, with potential new 
+refinery projects in southern Ontario. A new 
+deep sea port at James Bay on the south side of 
+Hudson Bay in Ontario would also enable 
+further export opportunities for land-locked 
+Alberta, which is trying to get more pipelines 
+built before growing oilsands production fills 
+existing capacity. For the time being we remain 
+cautious on potential projects adding new 
+refining capacity.
+0.0
+0.5
+1.0
+1.5
+2.0
+2.5
+3.0
+3.5
+4.0
+4.5
+5.0
+5.5
+0
+2
+4
+6
+8
+10
+12
+14
+mn t/yr
+mn t/yr
+2016 2018 2020 2022 2024 2026 2028 2030
+Stocks (RHS)
+Production (LHS)
+0
+80
+90
+100
+110
+120
+130
+140
+150
+’000t
+May-
+22
+May-
+24
+May-
+25
+May-
+23
+Sulphur production
+Quarterly average
+150
+200
+250
+300
+350
+400
+450
+’000t
+Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec
+2023
+2024
+2025
+0.0
+2.5
+3.0
+3.5
+4.0
+4.5
+mn t
+May-
+19
+May-
+20
+May-
+21
+May-
+22
+May-
+23
+May-
+24
+May-
+25
+Refinery
+Gas
+Oilsands
+Source: Argus Media - Consulting Services, Alberta Energy Regulator  
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+© 2025 Argus Media group. All rights reserved.
+Fertilizers
+Tengizchevroil sulphur sales
+Russia production by type
+Russia and central Asia sulphur supply
+Kazakhstan GPP1 project still on track for 2027 start-up; Kashagan stock depletion to affect availability in second half of year
+41
+Russia sulphur rail shipments by producer
+Russia and central Asia capacity by country
+Uzbekistan: Saneg’s Fergana refinery project is 
+progressing, with the first stage of the 
+reconstruction of a key facility for processing 
+hydrocarbons completing in June. The expansion 
+project will add 380,000 t/yr sulphur capacity, due 
+to ramp up by the end of 2025.
+Kazakhstan: Two companies that are part of the 
+joint venture Kashagan project are understood to 
+have been successful in pushing for a review of the 
+$5bn fine imposed for violations at the project. 
+This includes fines imposed because of alleged 
+violations regarding excess sulphur blocking. 
+Exports from Kazakhstan are scheduled to decline 
+this year following the depletion of stocks.
+There have been limited updates about UCC 
+Holding’s two gas projects that have planned 
+sulphur capacity this quarter. We continue to 
+assess GPP1 as probable, starting up in 2027 and 
+adding 360,000 t/yr of sulphur capacity. 
+GPP2  remains in our speculative forecast this 
+quarter, given the long lead time and lack of 
+milestone progress. Sulphur capacity is planned at 
+2,000 t/d. 
+Tengizchevroil sulphur sales totalled over 547,000t 
+in the first quarter of the year, 27pc below the same 
+period a year earlier. 
+Kazakhstan's crude production rose by 40,000 b/d 
+on the month to a record high of 1.8mn b/d in June. 
+This took Kazakhstan 300,000 b/d above its Opec+ 
+production quota. Output growth at the Chevron-
+led 9bn bl Tengiz field since mid-January has 
+pushed Kazakh crude production to record highs. 
+In March, the ministry asked international oil 
+companies operating its largest fields — Tengiz 
+and 13bn bl Kashagan — to reduce output, but this 
+has not happened. 
+Russia: Unplanned repairs continued in July at 
+Gazprom’s Astrakhan gas processing plant 
+following a drone attack earlier in the year. Repairs 
+are still expected to continue, potentially until 
+September. 
+Gazprom’s domestic sulphur railings to port 
+dropped by 10pc in January-May on a year earlier 
+to 229,000t. On Russian production, we currently 
+estimate an increase in the forecast, back to over 
+6mn t/yr from 2026, but risks continue to leave 
+this subject to revision as the conflict in Ukraine 
+continues amid the addition of further sanctions 
+imposed by the EU.
+Logistics have remained a constraint in moving 
+Russian supply and this is not expected to improve 
+in the short term. All vessels arriving at Russian 
+ports from abroad are required to obtain 
+permission from the port captain and Russia's 
+federal security service (FSB), after President 
+Vladimir Putin signed a decree introducing this 
+procedure on 21 July. 
+0.0
+0.5
+1.0
+1.5
+2.0
+2.5
+3.0
+3.5
+4.0
+mn t
+2012
+2014
+2016
+2018
+2020
+2022
+2024
+3.5
+3.9 3.8
+2.7
+2.3 2.5 2.5 2.6 2.5 2.6 2.4
+2.7 2.7
+0.5
+Q4
+Q3
+Q2
+Q1
+0.0
+4.5
+5.0
+5.5
+6.0
+6.5
+7.0
+mn t
+2011
+2014
+2017
+2020
+2023
+2026
+2029
+Other
+Oil-based
+Gas-based
+0
+10
+15
+20
+mn t/yr
+2025
+2030
+2020
+2015
+2010
+Azerbaijan
+Uzbekistan
+Turkmenistan
+Kazakhstan
+Russia
+Production
+Drop in sales linked 
+to depletion of 
+block sulphur
+Source: Argus Media - Consulting Services, Argus Sulphur  
+0
+100
+200
+300
+400
+500
+600
+700
+’000 t
+May-
+23
+Nov-
+23
+May-
+24
+Nov-
+24
+May-
+25
+Gazprom
+TCO
+Kashagan
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+© 2025 Argus Media group. All rights reserved.
+Fertilizers
+India sulphur capacity forecast, 2005-35
+India sulphur supply
+Hindustan Petroleum Barmer refinery on target to commission by year-end; Nagapattinam refinery downgraded on delays
+42
+India firm/probable projects and sulphur capacity
+India’s bullish demand outlook means its refiners are still investing in 
+capacity expansions. Securing a stake in the sector remains an appealing 
+prospect for foreign oil producers such as Saudi Arabia, despite setbacks. 
+Delhi announced plans for collaboration between Saudi Aramco and its 
+Indian counterparts in April on two new refining and petrochemicals 
+projects in India, but they remain speculative. Aramco’s plans for a 1.2mn 
+b/d refinery in Ratnagiri in collaboration with Indian state-owned refiner 
+IOC and Abu Dhabi’s state-run Adnoc have mostly been ruled out. So 
+Indian refining capacity expansion plans remain domestic affairs, for 
+now.
+Firm: Hindustan Petroleum’s 180,000 b/d Barmer refinery is still 
+expected to see commissioning by the end of 2025, with crude expected 
+to be taken in by October. We assume start-up in the first quarter of 
+2026. Sulphur capacity is 157,000 t/yr.
+Indian Oil’s Panipat refinery is still expected in 2026, adding 548,000 
+t/yr sulphur capacity. 
+Probable: IOC is working to expand the distillation capacity of its 
+120,000 b/d Barauni refinery to 180,000 b/d, as well as expanding the 
+plant’s secondary and petrochemicals units. But initial plans for the 
+expansion to be complete by March 2026 seem optimistic, with a delay 
+looking likely. And IOC has announced a 21pc increase in the project's 
+cost, to 167bn rupees ($1.9bn). We continue to expect a 2027 start-up, 
+assuming slippage. The project adds 58,000 t/yr sulphur to the balance. 
+IOC’s 275,000 b/d Koyali refinery in Gujarat ran on lower capacity until 
+June-July for planned turnaround and integration with capacity 
+upgrades. Works to expand the refinery to 361,000 b/d are under way 
+and it is expected to be commissioned by mid-2026. The project 
+remains in our probable forecast this quarter and is scheduled to add 
+138,000 t/yr of sulphur capacity.
+There is no change to the expected timeline for Oil India’s Numaligarh 
+refinery expansion project in the first quarter of 2026. Sulphur capacity 
+is 166,000 t/yr.
+Possible: We have downgraded Chennai Petroleum’s Nagapattinam 
+refinery from probable to possible this quarter, with government 
+approval being sought on new cost estimates and the long lead time for 
+start-up. Sulphur capacity is estimated at 235,000 t/yr.
+Hindustan Petroleum is planning another expansion of its 
+Visakhapatnam refinery to raise its capacity to 401,000 b/d in the next 
+five years from 301,000 b/d. The refinery underwent an expansion in 
+2023, affecting sulphur capacity, and the new plans include another 
+sulphur recovery unit that will further raise sulphur output. Crude 
+processing at the refinery went up by 21pc on the year at 307,000 b/d in 
+the April 2024-March 2025 fiscal year. Given the early stage of 
+development, but being an expansion rather than a new site, we have 
+added the project to our possible tracker.
+Speculative: There are three refineries in our speculative forecast with 
+long lead times.
+The Vadinar project remains outside of our base forecast, with ongoing 
+uncertainty surrounding the venture. Rosneft holds a 49pc stake and is 
+understood to have entered preliminary discussions with Reliance 
+Industries regarding a potential sale of its interest. Other stakeholders, 
+including UCP Investment Group and Trafigura, are also reportedly 
+exploring exit options. A change in ownership would affect future 
+expansion plans. Recent EU sanctions against Russia could complicate 
+matters further for this project.
+0
+1
+2
+3
+4
+5
+6
+mn t/yr
+2005
+2010
+2015
+2020
+2025
+2030
+2035
+Capacity
+Production
+Barmer
+157,000 t/yr
+Panipat phase 1
+548,000 t/yr
+Koyali
+138,000 t/yr
+Numaligarh
+166,000 t/yr
+Barauni
+58,000 t/yr
+New project/expansion
+Firm
+Probable
+Source: Argus Media - Consulting Services  
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+© 2025 Argus Media group. All rights reserved.
+Fertilizers
+China sulphur supply
+Sulphur production increases to 900,000t-1mn t on a monthly basis so far in 2025, but outlook for growth is limited
+43
+China sulphur production by type
+SHORT TERM
+Chinese oil demand continues to exceed forecasts, likely putting refinery run rates 
+under pressure through the remainder of the year. China’s finished products 
+supply fell fractionally in May but was still 280,000 b/d higher in January-May, 
+compared with a year earlier. State-controlled entities will open expansions this 
+year, but domestic products supply is already running ahead of demand. China’s 
+operable crude distillation unit (CDU) capacity will be 300,000 b/d higher in the 
+July-December period, compared with 2024. Adjustments are needed to 
+accommodate the new units. It is unclear whether this will be lower utilisation 
+rates or run cuts at smaller, independent refiners. Recent geopolitical events 
+continue to affect the refining sector. China’s crude imports fell by close to 
+620,000 b/d in May, from April, and Iranian crude imports dropped by 740,000 
+b/d because of slower purchasing in response to US sanctions.
+Sulphur production has reached 1mn t twice so far this year in a month, a 
+historical record. January-May production totalled 4.8mn t, up by 5pc on a year 
+earlier and the third consecutive year that supply has exceeded 4mn t at this point 
+in the year. We remain cautious about the short-term view, but year-on-year 
+growth is currently expected because of new refining capacity being brought on 
+line, but there will be a limit to how much growth potential there is for supply, 
+given the squeeze on crude oil demand.
+FORECAST
+While there is over 3mn t of new oil-refining capacity being added in our base 
+forecast we have assumed there will be limited growth potential for sulphur 
+supply from this source. The Argus crude team continues to expect a peak in oil 
+demand in China. We would expect to see further refinery closures announced for 
+older, less efficient plants, or reduced run rates that will temper the potential for 
+new output from the refining sector. We detail the projects in our forecast on a 
+separate slide.
+Production is forecast to reach a peak of around 12mn t in 2028-29 before edging 
+down thereafter. Gas-based supply is expected to account for the increase in the 
+medium term before stabilising at 3.5mn t/yr from 2028.
+China monthly sulphur production
+China monthly refinery runs, 2023-26
+0
+2
+4
+6
+8
+10
+12
+14
+mn t/yr
+2017
+2022
+2027
+2032
+Other
+Gas
+Oil
+860
+880
+900
+920
+940
+960
+980
+1,000
+1,020
+0
+’000 t
+May-
+23
+Aug-
+23
+Nov-
+23
+Feb-
+24
+May-
+24
+Aug-
+24
+Nov-
+24
+Feb-
+25
+May-
+25
+9
+10
+11
+12
+13
+14
+15
+16
+’000 b/d
+Sep-
+23
+Mar-
+24
+Sep-
+24
+Mar-
+25
+Sep-
+25
+Mar-
+26
+Argus forecast
+China supply                                                       mn t/yr
+2024
+2025
+2026
+2029
+± 2024-
+29
+Oil-based 
+production
+7.7
+7.6
+7.7
+7.7
+-
+Gas-based 
+production
+2.9
+3.1
+3.2
+3.5
+0.6
+Other production
+0.5
+0.7
+0.7
+0.7
+0.2
+Total production
+11.1
+11.4
+11.6
+12.0
+0.9
+Total capacity
+15.0
+15.9
+16.4
+18.3
+3.2
+Operating rates
+74pc
+72pc
+71pc
+66pc
+Source: Argus Media - Consulting Services, Argus China Petroleum  
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+© 2025 Argus Media group. All rights reserved.
+Fertilizers
+We have upgraded the Sinopec Qilu Petrochemical project this quarter to firm, with 
+construction under way. The project is a 10mn t/yr oil refinery and 1mn t/yr ethylene plant in 
+Shandong province and includes 80,000 t/yr sulphur recovery capacity. The company 
+demolished its old plant in April and the new project is being rebuilt on the original site. Project 
+completion is expected in 2027.
+Huajin Aramco Petrochemical (HAPCO) is a joint venture (JV) between state-controlled Huajin 
+Petrochemical and Saudi Aramco. Construction of the JV greenfield integrated refining and 
+petrochemicals complex with a planned investment budget of around 83.7bn yuan ($11.6bn) 
+began in March 2023 in Panjin, Liaoning province. It includes 600,000 t/yr sulphur production 
+capacity and a first-half 2026 start-up is targeted. More than 70pc of construction has been 
+completed as of July. Chinese state-run Norinco and Aramco hold a 51pc and 30pc stake in the 
+company, respectively, while Panjin Xincheng Industrial owns the remaining 19pc. Aramco is 
+expected to supply up to 210,000 b/d of Saudi crude to the refinery. Zhenhua Oil, Norinco's 
+trading arm, is expected to supply the rest. The newly built, very large crude carrier terminal at 
+Panjin Port, which will serve the new project, has been completed and passed inspections at the 
+end of June.
+Sinopec Hunan Petrochemical is upgrading its 8mn t/yr oil refinery to 10mn t/yr in Yueyang 
+City, Hunan province. The project includes 60,000 t/yr of sulphur capacity and is expected to 
+come on line by the end of 2025.
+State-run CNOOC Daxie Petrochemical’s 6mn t/yr oil refinery expansion project is close to 
+completion and was expected to start up in July. It includes 30,000 t/yr of sulphur capacity and is 
+located in Zheijang. 
+Yulong Petrochemical’s refinery in Yantai was continuing to ramp up through the second 
+quarter, processing 310,000 b/d in May. Sulphur capacity is 550,000 t/yr. A second phase is 
+being developed for a refinery and chemical integration project that includes 20mn t/yr of oil 
+and integrated chemicals, and 550,000 t/yr sulphur capacity. 
+Construction is under way at Fuhai Chemical’s 15m t/yr oil refinery in Shandong. It includes 
+400,000 t/yr of sulphur capacity and is expected to come on line in 2027.
+China sulphur capacity by project location — firm forecast
+China project updates
+Two projects added to base forecast this quarter; HAPCO JV expected on line in first half 2026 adding 600,000 t/yr capacity
+44
+Province
+1.
+Hunan
+2.
+Zhejiang
+3.
+Guangdong
+4.
+Inner Mongolia
+5.
+Shaanxi
+6.
+Shandong
+7.
+Liaoning
+8.
+Fujian
+9.
+Sichuan
+7.
+4.
+9.
+Gas-based project
+Oil-based project
+Huajin Aramco
+Shenhua 
+Baotou
+Chinacoal Yulin
+Sinopec 
+Zhenhai
+phase 2
+Sinopec Hunan 
+Petrochemical
+ExxonMobil 
+Huizhou
+Coal-to-olefins project
+5.
+3.
+8.
+2.
+6.
+1.
+CNOOC Daxie 
+Petrochemical
+Gulei Petrochemical
+Yulong 
+Petrochemical
+PetroChina Dalian
+PetroChina 
+Dukouhe
+Inner Mongolia 
+Baofeng
+Fuhai Chemical
+Source: Argus Media – Consulting Services
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+© 2025 Argus Media group. All rights reserved.
+Fertilizers
+Malaysia: The Rosmari gas project is in our firm forecast. This is part of 
+the Sarawak integrated sour gas evacuation system (SISGES) project 
+which will feed two onshore gas plants (OGP) in phases. OGP1 will receive 
+gas from Rosmari and Marjoram fields which are operated by Sarawak 
+Shell Berhad at 80pc and Petronas holding the remaining 20pc. Ground 
+was broken in 2023 and construction is under way. The project is in the 
+Petchem Industrial Park in Tanjung Kidurong and we expect a 2027 start 
+up, adding 365,000 t/yr sulphur capacity.
+Thailand: We have downgraded ThailOil’s Chonburi refinery project from 
+our base forecast to possible because of delays. The project was previously 
+expected later in 2025 but ramp up is now expected in 2028. The delays 
+are related to subcontractors halting work or reducing the workforce 
+because of the lead contractor failing to make payments. The company is 
+reviewing options for completing the project and the additional 
+investment required.
+Indonesia: The Tuban Grass Root Refinery (GRR) in East Java, a joint 
+venture between Pertamina and Russia’s Rosneft, has planned processing 
+capacity of 300,000 b/d. Although front-end engineering design (FEED) 
+has been completed, the project has yet to reach a final investment 
+decision (FID), with site and infrastructure works on hold. The Indonesian 
+government is re-evaluating project viability amid rising investment 
+costs. At the current pace, commissioning by end-2027 appears 
+improbable and the project remains in our speculative forecast this 
+quarter.
+Egypt: The Egyptian government has approved five concession areas for 
+oil exploration. The agreement appears to be early stage, and separate 
+from the upstream oil and gas licensing round consisting of 13 blocks 
+launched in March. State-owned EGPC and ENGH will seek international 
+investors for the five new exploration concessions, and will drill 24 wells 
+in preparation for that process.
+Egypt has been intensifying efforts to maximise crude and natural gas 
+production through development and new exploration activities in a bid to 
+attract foreign investments. The cabinet recently approved two 
+exploration and production agreements granting rights to Russia's Lukoil 
+in South Wadi Al-Sahl region of the Eastern Desert, and UK-listed 
+Capricorn Energy has received approval to consolidate its eight upstream 
+concessions in Egypt, with the guarantee of a higher price for any 
+additional gas output. But the deadline for bids in Egypt's current 
+licensing round has been extended, suggesting lower-than-hoped-for 
+interest.
+Italy: Eni is planning to spin off a group of domestic downstream assets, 
+including its traditional oil refineries, into a new company as part of its 
+"satellite" strategy to attract capital and investment. Following a meeting 
+with Eni representatives on 17 June, trade union Filctem-Cgil said the 
+company has begun the legal process to establish the new entity, which is 
+called Eni Industrial Evolution (EIE) as of 1 July. Eni also announced a 
+€50mn investment at its Sannazzaro refinery to upgrade the capacity of 
+its fluid catalytic cracking unit.
+Iraq: After eight years of delays Rania International Group is progressing 
+its $2bn Kirkuk refinery project, with site preparation and groundwork 
+under way. The project will have 70,000 b/d with targeted completion by 
+2028. Given the early stage of development the project remains in our 
+speculative forecast this quarter.
+Libya: ExxonMobil is set to sign an initial exploration agreement with 
+Libya's state-owned NOC to enable exploratory gas studies in offshore gas 
+areas. Libya upstream is seeing increased interest from international oil 
+companies. British majors BP and Shell signed initial agreements earlier 
+this month that could pave the way for significant upstream deals.
+Nigeria: Dangote is considering expanding nameplate capacity at its 
+refinery near Lagos to 700,000 b/d from 650,000 b/d through de-
+bottlenecking. The Dangote refinery started operations in 2024. Gasoline 
+sales from the refinery began in September. The site has crossed 120pc of 
+the nameplate capacity of the mild hydrocracker, and 125pc of capacity at 
+the RFCC gasoline desulphurisation unit. 
+Southeast Asia production by country
+Other supply updates
+ThaiOil project downgraded amid delays to completion; Malaysia gas-based project to add 365,000 t/yr sulphur capacity
+45
+Source: Argus Media – Consulting Services
+0.0
+1.0
+2.0
+0.5
+1.5
+2.5
+mn t/yr
+2010
+2015
+2020
+2025
+2030
++70pc
+Others
+Indonesia
+Malaysia
+Thailand
+Singapore
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+© 2025 Argus Media group. All rights reserved.
+Fertilizers
+0
+Executive Summary
+1
+Demand
+2
+Sulphur cost curve
+3
+Trade
+4
+Balance and Prices
+5
+Supply
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+© 2025 Argus Media group. All rights reserved.
+Fertilizers
+Argus sulphur cost curve, 2025 basis
+Canadian and central Asian producers continue to face the highest cost of moving sulphur from plant to port
+47
+140
+130
+120
+110
+15
+20
+21
+10
+36
+180
+18
+170
+160
+30
+33
+150
+40
+12
+30
+9
+90
+6
+3
+27
+0
+0
+24
+50
+60
+70
+80
+100
+Qatar
+Saudi Arabia - Jubail
+Saudi Arabia - east coast
+Canada – Fort McMurray
+Turkmenistan - Russia
+India
+$/t
+Kazakhstan - China
+UAE - Shah
+Turkey
+Russia – Black Sea (road-barge)
+Europe (western)
+France
+UAE - Habshan
+Russia – Black Sea (rail-barge)
+Kazakhstan - Russia (Ust-Luga)
+Libya
+Canada - Fort McMurray - Tampa
+US - PADD 5
+Iraq
+Malaysia
+Saudi Arabia - West Coast
+Kuwait
+Kazakhstan - Russia (Black Sea)
+Rail cost
+Rail loading charge
+Road cost
+Road loading charge
+Barge cost
+Barge loading charge
+Pipe cost
+Port charge
+Forming price
+Source: Argus Media – Consulting Services
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+© 2025 Argus Media group. All rights reserved.
+Fertilizers
+0
+Executive Summary
+1
+Demand
+2
+Sulphur cost curve
+3
+Trade
+4
+Balance and Prices
+5
+Supply
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+© 2025 Argus Media group. All rights reserved.
+Fertilizers
+Market drivers
+Sulphur importers                                                     mn t/yr
+Major sulphur importers, 2024-29 changes
+Market drivers
+Sulphur exporters                                                   mn t/yr
+Major sulphur exporters, 2024-29 changes
+0
+10
+20
+30
+40
+50
+2019
+2021
+2023
+2025
+2027
+2029
+0
+10
+20
+30
+40
+50
+2019
+2021
+2023
+2025
+2027
+2029
+2024
+2029
+Others
+SE Asia
+S Asia
+West Eur
+NE Asia
+R & C Asia
+North Am
+Mid East
+2024
+2029
+▴
+Indonesia import outlook revised up, 
+with 4.3mn t/yr growth expected.
+▴Chinese imports to grow as domestic 
+production growth slows.
+▾India trade balance to shift, with imports 
+set to drop by over 1mn t/yr.
+Sulphur trade summary
+Southeast Asian imports to rise to over 8mn t/yr from 2028; Middle East exports to rise by over 6mn t/yr 
+Others
+Mid East
+North Am
+SE Asia
+Latam
+NE Asia
+Africa
+▴
+Middle East leads growth, adding more 
+than 6mn t/yr trade to the balance.
+▾North American supply erosion to impact 
+availability for export.
+▴Southeast Asian exports to rise amid 
+increase in new capacity.
+49
+2mn t
+2mn t
+Indonesian demand driving 
+upward trend in trade to 
+over 8mn t/yr by 2028
+Domestic supply decline 
+alongside demand balance 
+supporting imports
+Sulphur imports to rise by 3pc to 
+12.6mn t/yr by 2029
+Import forecast will remain above 
+10mn t/yr in the medium term
+Capacity outlook in base case 
+supports view for strong 
+growth in availability
+Downward trend from oil in the US and 
+gas in Canada alongside demand uplift
+Kazakh exports to drop 
+as stocks deplete; 
+Russian trade outlook 
+remains uncertain with 
+ongoing conflict
+Source: Argus Media – Consulting Services 
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+© 2025 Argus Media group. All rights reserved.
+Fertilizers
+Source: Argus Media – Consulting Services, Argus Sulphur
+China import analysis
+Import forecast to tip 10mn t in 2025 with market balance likely to push imports to more than 11mn t/yr from 2031
+50
+China imports by market, annualised, 2020-25
+China monthly imports vs prices, 2022-25
+CURRENT
+Chinese imports totalled 4.4mn t in January-May 2025, up 
+by 4pc on a year earlier, with stocks at around 2.4mn t at the 
+end of July, according to Argus data. Shipments from the 
+UAE dropped by 17pc during the period, but still represented 
+the leading source of supply. The elevated pricing has 
+tempered import growth in the period, as well as earlier 
+stock drawdown and ample domestic availability.
+SHORT TERM
+We have revised the import forecast up for the medium 
+term, based on updates for project timelines and the market 
+balance. Domestic capacity is set to rise by around 800,000t 
+in 2025 and a further 570,000t in 2026, but we remain 
+cautious on operating rates at refineries. Meanwhile 
+demand will tip 21mn t this year, led by the titanium dioxide 
+and industrial sectors. Consumption from the phosphoric 
+acid sector is still expected at a marginal increase year-on-
+year.
+Imports are forecast at 10.2mn t for 2025, slightly above the 
+9.9mn t imported in 2024. Year-to-date domestic sulphur 
+production has remained strong, with output reaching 1mn t 
+in two months for the first time, which is limiting further 
+upside to imports. For 2026, a similar level is forecast. 
+FORECAST
+From 2031 imports will rise to over 11mn t/yr, with the 
+potential to reach over 12mn t/yr as domestic supply is 
+squeezed with the ongoing transition to electric vehicles 
+(EVs). The rate at which domestic supply shifts is a key 
+factor impacting the forecast, alongside demand potential 
+as new burners are added for the production of lithium-
+iron-phosphate batteries.
+China production vs imports, 2019-31
+China sulphur stocks at major ports vs prices
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+mn t
+Nov-
+20
+May-
+21
+Nov-
+21
+May-
+22
+Nov-
+22
+May-
+23
+Nov-
+23
+May-
+24
+Nov-
+24
+May-
+25
+Other
+India
+Japan
+Iran
+Saudi Arabia
+South Korea
+UAE
+0
+2
+4
+6
+8
+10
+12
+14
+0
+3
+6
+9
+12
+15
+mn t
+mn t
+2019
+2022
+2025
+2028
+2031
+Imports (RHS)
+Production (LHS)
+0
+20
+40
+60
+80
+100
+120
+140
+160
+180
+200
+220
+0
+100
+200
+300
+400
+500
+600
+700
+800
+900
+1,000
+1,100
+’000t
+$/t
+Jul-
+22
+Jan-
+23
+Jul-
+23
+Jan-
+24
+Jul-
+24
+Jan-
+25
+Jul-
+25
+China cfr (RHS)
+Monthly imports (LHS)
+0
+50
+100
+150
+200
+250
+300
+350
+400
+450
+500
+550
+1.0
+1.2
+1.4
+1.6
+1.8
+2.0
+2.2
+2.4
+2.6
+2.8
+3.0
+3.2
+$/ t
+mn t
+2020
+2021
+2022
+2023
+2024
+2025
+Sulphur stocks
+China granular cfr
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+© 2025 Argus Media group. All rights reserved.
+Fertilizers
+Indonesia import analysis
+Import forecast revised up again with sulphur import demand to hit 7mn t in 2027 as projects continue to push ahead
+51
+Imports by origin, annualised
+Monthly sulphur and sulphuric acid imports
+CURRENT
+Indonesian imports in January-May 2025 increased by 97pc 
+on 2024, totalling 2.2mn t as nickel-based demand continues 
+to buoy trade. Imports in May were at a record level of over 
+600,000t in one month. Saudi Arabia led supply with close to 
+700,000t shipped year to date, followed by the UAE at 
+470,000t. Overall Middle East market share continues to 
+dominate (80pc).
+SHORT TERM
+We have revised imports up this quarter, based on nickel 
+demand. There are new sulphur burners due on line in the 
+second half of the year which will impact sulphur imports. We 
+forecast 4.6mn t of imports in 2025, around 200,000t above 
+our previous forecast, rising to 5.8mn t in 2026 if project 
+ramp ups are not delayed.
+FORECAST
+Projects impacting the balance and imports in our base 
+forecast include the Tsingshan Excelsior Nickel Cobalt 
+project, with a fourth-quarter 2025 start-up expected. 
+Through the medium-term imports are set to rise to more 
+than 7mn t/yr from 2027, pulled forward by three years from 
+our previous forecast. Risks remain in the balance because of 
+an ongoing low nickel and stainless steel price environment, 
+with the new nickel royalty scheme in the country. With 
+sulphur prices easing recently, this is providing some relief to 
+producer margins.
+The Middle East remains the key to import demand growth in 
+the long term, and the expected increase will likely be met by 
+a range of suppliers from the region. Merchant sulphuric acid 
+will be of increasing importance, as copper smelters and 
+pyrites-based capacity ramps up in the coming months.
+Indonesia sulphur import forecast
+SE Asia sulphur and sulphuric acid spot prices
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+mn t
+2010
+2015
+2020
+2025
+2030
+0
+500
+1,000
+1,500
+2,000
+2,500
+3,000
+3,500
+4,000
+4,500
+5,000
+’0oot
+May-
+20
+Nov-
+20
+May-
+21
+Nov-
+21
+May-
+22
+Nov-
+22
+May-
+23
+Nov-
+23
+May-
+24
+Nov-
+24
+May-
+25
+Other
+UAE
+Qatar
+Singapore
+India
+Saudi Arabia
+Canada
+0
+100
+200
+300
+400
+500
+600
+700
+’000t
+May-
+25
+Nov-
+24
+May-
+24
+Nov-
+23
+May-
+23
+Nov-
+22
+Sulphur
+Sulphuric acid
+-100
+0
+100
+200
+300
+400
+500
+600
+$/t
+Jul-
+25
+Jul-
+24
+Jul-
+23
+Jul-
+22
+Jul-
+21
+Jul-
+20
+Sulphur - Indonesia cfr
+Sulphuric acid - SE Asia cfr
+Source: Argus Media – Consulting Services, Argus Sulphur, Argus Sulphuric Acid 
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+© 2025 Argus Media group. All rights reserved.
+Fertilizers
+Africa import forecast
+CURRENT
+Sulphur imports in January–April dropped by 14pc from a 
+year earlier to 2.3mn t, owing to high stock levels built up 
+from late-2024 shipments to support new sulphur-
+burning capacity during ramp-up. Kazakhstan supply 
+totalled 1.1mn t, leading imports. The UAE shipped 
+800,000t and Saudi Arabia supplied 292,000t of sulphur, 
+accounting for 13pc of total imports.
+Argus line-up data showed a decrease in arrivals at Jorf 
+Lasfar and Safi ports in January-July at 3.5mn t, dropping 
+from 4.5mn t a year earlier.
+SHORT TERM
+The forecast for OCP’s imports are based on a view of 
+phosphoric acid production, coupled with estimated stocks 
+and stock draw down. These factors reflect the potential 
+for a year-on-year decrease in sulphur imports in 2025 but 
+remain healthy at an estimated 7.6mn t, a drop of around 
+8pc on a year earlier. There was a ramp-up of imports in 
+the second half of 2024, but we are cautious about this 
+trend being repeated. OCP was active in procuring 
+sulphuric acid earlier in the year, but these shipments have 
+also slowed down. 
+FORECAST
+The import mix is likely to change through the medium 
+term, given the depletion of sulphur from the block at the 
+Kashagan project in Kazakhstan. Middle East suppliers are 
+expected to gain market share in trade flows, while 
+sulphuric acid will remain a core part of raw material 
+procurement.
+Imports are forecast to rise to reach 8mn t/yr again from 
+2031 and tick up to 8.7mn t/yr by 2039.
+Morocco imports by origin, annualised
+Morocco sulphur import forecast
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+mn t
+2014 2019 2024 2029 2034 2039
++15pc
+Morocco import analysis
+Short-term view for imports at 7.6mn t, but rising phosphoric acid production will push this to back above 8mn t/yr from 2031
+52
+Argus line-up data, January-July 2020-25
+0
+5
+10
+15
+mn t
+2015
+2018
+2021 2024 2027 2030 2033 2036 2039
+Africa
+Morocco
+Previous Morocco forecast
+Source: Argus Media - Consulting Services
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+mn t
+Apr-
+20
+Oct-
+20
+Apr-
+21
+Oct-
+21
+Apr-
+22
+Oct-
+22
+Apr-
+23
+Oct-
+23
+Apr-
+24
+Oct-
+24
+Apr-
+25
+RoW
+US
+Qatar
+Kuwait
+Saudi Arabia
+UAE
+Kazakhstan
+0.0
+0.5
+1.0
+1.5
+2.0
+2.5
+3.0
+3.5
+4.0
+4.5
+5.0
+mn t
+2020
+2021
+2022
+2023
+2024
+2025
+4.0
+3.9
+3.4
+3.1
+4.5
+3.5
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+© 2025 Argus Media group. All rights reserved.
+Fertilizers
+Latin America trade analysis
+Middle East leads trade to Brazil, with US sourcing diminishing; long-term imports to Latin American to stay over 3mn t/yr 
+53
+Brazil imports annualised, 2020-25
+Chile imports annualised, 2020-25
+BRAZIL
+Imports totalled 1.2mn t in the first half of 2025, up by 3pc 
+on the same period a year earlier. Saudi Arabia remains the 
+top supplier, having overtaken the US this year. There has 
+been a boost in supplies from Kazakhstan so far this year, up 
+by 87pc to 185,000t. The possibility of a 50pc reciprocal 
+import tariff on US goods to Brazil from 6 August adds 
+uncertainty to short-term trade.
+Imports are forecast broadly stable in 2025 on last year at 
+2.3mn t. We expect an uptick in the medium term to 2.5mn 
+t/yr from 2028, remaining stable at this level. Unigel’s 
+sulphur burner is now included in our base forecast, 
+scheduled to start up in the short term, supporting the 
+forward view for demand. 
+CHILE
+Chile imports in January-May totalled 107,000t, down by 3pc 
+on a year earlier. Canada supplied the majority of this 
+volume, all for Noracid’s sulphur burner. Acid from the plant 
+is for consumers in the domestic market producing copper.
+The import forecast for 2025 is stable on the previous 
+quarter at 245,000t. We expect a decline in the longer term 
+because of the drop in copper-based operations. Imports will 
+decline in parallel. 
+ARGENTINA
+Imports decreased by 4pc in January-June to 49,000t. 
+Kazakhstan supplied most of this volume. Total imports are 
+estimated at 100,000t for the year and are expected to drop 
+to around 83,000 t/yr, based on the view for demand, and 
+remain stable at this level.
+LATAM import forecast by country
+LATAM trade balance, 2019-29
+0.0
+0.5
+1.0
+1.5
+2.0
+2.5
+3.0
+mn t
+Jun-
+25
+Dec-
+24
+Jun-
+24
+Dec-
+23
+Jun-
+23
+Dec-
+22
+Jun-
+22
+Dec-
+21
+Jun-
+21
+Dec-
+20
+Jun-
+20
+Others
+Kazakhstan
+Russia
+Kuwait
+Saudi Arabia
+UAE
+US
+-0.5
+0.0
+0.5
+1.0
+1.5
+2.0
+2.5
+3.0
+3.5
+4.0
+mn  t
+2019
+2021
+2023
+2025
+2027
+2029
+Imports
+Exports
+Net
+0.0
+2.0
+2.5
+3.0
+3.5
+4.0
+mn t
+2010
+2015
+2020
+2025
+2030
+Others
+Argentina
+Chile
+Cuba
+Brazil
+0.0
+0.1
+0.2
+0.3
+0.4
+mn t
+May-
+25
+May-
+24
+May-
+22
+May-
+23
+May-
+21
+May-
+20
+Source: Argus Media – Consulting Services
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+© 2025 Argus Media group. All rights reserved.
+Fertilizers
+Source: Argus Media – Consulting Services 
+India trade analysis
+Indian imports to see uptick in 2025, with new refining capacity ramping up next year, affecting the forecast
+54
+India imports vs production
+Arrivals at major Indian ports
+1H 2024-25
+CURRENT
+Indian sulphur imports in January-April totalled 740,000t, 
+up by 76pc from a year earlier on strong demand. The UAE 
+remained a leading supplier, at 216,000t, with increases 
+from other Middle Eastern suppliers, including Qatar and 
+Kuwait. 
+On the export front, 423,000t were shipped in the first four 
+months of the year, up by 41pc compared with the same 
+period a year earlier. This was expected, given the rise in 
+domestic production, alongside strong imports to meet 
+demand in the fertilizer sector. China continues to be the 
+main market, taking the majority of Indian trade.
+SHORT TERM
+Full-year imports are forecast to come in at 1.6mn t, around 
+19pc below 2024 levels, assuming domestic supply 
+continues to rise, alongside a slight uptick in consumption.
+Exports in 2025 are forecast to rise by 464,000t in 2025 to 
+1.3mn t, broadly stable on our previous estimate. Capacity is 
+forecast stable until 2026 with the start-up of two additions 
+— Hindustan Petroleum’s Barmer project and phase 1 of 
+Indian Oil’s Panipat project.
+FORECAST
+India is forecast to become a net exporter from 2027, based 
+on the balance, as new refining capacity ramps up through 
+the medium term. Exports volumes will remain around 
+1.1mn t/yr and we assume China will be the leading market.
+Meanwhile, imports will drop to around 700,000-900,000 
+t/yr, slightly above our previous forecast, linked to the 
+market balance and the view for phosphoric acid 
+production. 
+India trade balance, 2019-29
+Annualised Indian imports by origin
+0.0
+1.0
+0.5
+mn t
+2024
+2025
++47%
+-1.5
+-1.0
+-0.5
+0.0
+0.5
+1.0
+1.5
+2.0
+2.5
+mn t/yr
+2019
+2021
+2023
+2025
+2027
+2029
+Exports
+Imports
+Balance
+0.0
+0.5
+1.0
+1.5
+2.0
+2.5
+mn t
+Apr-
+25
+Oct-
+24
+Apr-
+24
+Oct-
+23
+Apr-
+23
+Oct-
+22
+Apr-
+22
+Oct-
+21
+Apr-
+21
+Oct-
+20
+Apr-
+20
+Others
+Japan
+Kuwait
+Saudi
+UAE
+Qatar
+0
+1
+2
+3
+4
+5
+mn t
+2019
+2021
+2023
+2025
+2027
+2029
+Imports
+Production
+0.0
+0.3
+0.6
+mn t
+2024
+2025
++36%
+0.0
+0.3
+0.6
+mn t
+2024
+2025
++45%
+0.0
+0.3
+0.6
+mn t
+2024
+2025
++171%
+Total
+Paradip
+Vizag
+Other
+Cochin
+Paradip
+Vizag
+Haldia
+Chennai
+Tuticorin
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+© 2025 Argus Media group. All rights reserved.
+Fertilizers
+Source: Argus Media – Consulting Services
+Middle East trade analysis
+Exports to rise to over 26mn t/yr from 2029, with availability ramping up alongside new sour gas and LNG capacity
+55
+Middle East import forecast by country
+Middle East share of Indonesia sulphur imports
+CURRENT
+Argus line-up data show shipments from Ruwais, UAE totalled 
+3.2mn t in January-June 2025, reflecting a 19pc decrease on a 
+year earlier. Shipments from Kuwait totalled 1.2mn t 
+meanwhile, marking an increase of 82pc on 2024 with the 
+ongoing ramp up of refining-based output in the country. 
+Close to a third of all shipments were to Indonesia.
+SHORT TERM
+Middle East exports in 2025 are forecast at 21.4mn t, 5pc 
+above 2024. Key maintenances have passed, and the conflict 
+flare-up in Iran and Israel is not expected to impact volumes 
+for the year. Kuwait supply has been increasing, reflected in 
+the shipment boost in the first half of the year. Full year 
+shipments are expected to reach 2mn t for the first time. 
+Import demand is led by phosphoric acid production in Jordan 
+and Israel. We expect broadly stable imports, based on 
+expectations for consumption, with imports set to total 
+2.1mn t this year.
+FORECAST
+Geopolitics are a risk to the forecast, adding increasing 
+concern and volatility to the market, especially as the Middle 
+East is the leading source of global exports. We are currently 
+expecting to see increases through the forecast because of 
+LNG and sour gas projects in our base forecast. Any delays to 
+the ramp up schedules would alter exports. The forecast is 
+broadly stable on the last quarter, rising by around 6mn t to 
+over 26mn t/yr from 2029.
+Imports are forecast to remain stable at around 2.2mn t/yr 
+through the long term but there are phosphoric acid projects 
+outside of our base case that could push this further if 
+progress is made.
+Middle East export forecast by country
+Middle East trade balance, 2019-29
+-30
+-25
+-20
+-15
+-10
+-5
+0
+5
+mn  t
+2019
+2021
+2023
+2025
+2027
+2029
+Imports
+Exports
+Net
+0
+5
+10
+15
+20
+25
+30
+mn t
+2012
+2015
+2018
+2021
+2024
+2027
+2030
+Others
+Oman
+Iraq
+Iran
+Kuwait
+Qatar
+Saudi Arabia
+UAE
+0.0
+0.5
+1.0
+1.5
+2.0
+2.5
+mn t
+2012
+2015
+2018
+2021
+2024
+2027
+2030
+Lebanon
+Turkey
+Israel
+Jordan
+20%
+40%
+60%
+80%
+100%
+mn t
+May-
+25
+Nov-
+24
+May-
+24
+Nov-
+23
+May-
+23
+Nov-
+22
+May-
+22
+Nov-
+21
+May-
+21
+Nov-
+20
+Middle East shipments
+Other
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+© 2025 Argus Media group. All rights reserved.
+Fertilizers
+US trade analysis
+Three refinery closures in 2025-26 to squeeze balance and support import demand, and keep a lid on exports
+56
+US sulphur shipments by PADD, 
+January-April 2024-25
+US refinery utilisation rates, 2021-26
+CURRENT
+Domestic sulphur shipments in January-April were up by 4pc 
+on the same period last year. PADD 3 reflected the largest 
+increase, while PADD 4 and 5 shipments were broadly stable 
+in the period. 
+Railed Canadian molten sulphur decreased, down by 22pc, 
+with Canadian producers capitalising on firm global pricing to 
+move tonnes offshore. US imports from non-Canadian 
+sources increased on the year by 163,000t to 167,000t. 
+Exports dropped slightly, by 1pc to 610,000t.
+SHORT TERM
+Our import forecast is stable from the previous quarter at 
+1.4mn t for 2025, a 12pc increase on 2024. Output for the year 
+is expected to drop to 7.3mn t, with two refinery closures 
+adding to the downtrend in supply. 
+Exports are forecast at 1.9mn t for 2025, stable on our last 
+forecast and representing a slight drop on the 2.1mn t 
+exported in 2024, because of the need for supply to remain in 
+the domestic market.  
+FORECAST
+We only include one metals project in our base forecast, 
+affecting the balance, but there is potential for this to shift as 
+project milestones progress at copper and lithium projects. 
+Sulphur imports are expected to rise up to 1.9mn t/yr by the 
+end of our forecast period. With the potential for further 
+refinery closures and mining projects to progress, this would 
+lead to a more bullish outlook for imports.
+We assume exports will drop because of the downward trend 
+in production, alongside an uptick in domestic consumption. 
+US trade forecast, 2018-30
+Monthly US trade and balance, 2022-25
+0.0
+0.5
+1.0
+1.5
+mn t
+2024
+2025
+PADD 1
+PADD 2
+PADD 3
+PADD 4 & 5
+85
+91
+89
+90
+87
+93
+92
+90
+91
+50
+60
+70
+80
+90
+100
+pc
+2021 2022 2023 2024 1Q25 2Q25 3Q25 4Q25 2026
+-3.0
+-2.0
+-1.0
+0.0
+1.0
+2.0
+3.0
+mn t
+2018
+2019
+2020
+2021
+2022
+2023
+2024
+2025
+2026
+2027
+2028
+2029
+2030
+Exports
+Imports
+Balance
+-300
+-200
+-100
+0
+100
+200
+’000 t/month
+Oct-
+22
+Apr-
+23
+Oct-
+23
+Apr-
+24
+Oct-
+24
+Apr-
+25
+Exports
+Imports
+Balance
+Source: Argus Media – Consulting Services, USGS 
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+© 2025 Argus Media group. All rights reserved.
+Fertilizers
+Canada export analysis
+Canadian exports to be maintained alongside stock drawdown, with remelter capacity investment likely
+57
+Vancouver monthly exports, annualised
+Canada sulphur stocks
+CURRENT
+Exports from Vancouver totalled 1.3mn t in January-May, 
+down by 3pc on the same period in 2024. Volumes to key 
+markets Australia and China dropped year on year, down by 
+18pc and 7pc, respectively. Shipments to Indonesia continued 
+to see a boost, on the back of strong demand from nickel 
+producers, totalling 192,000t. China continues to dominate 
+market share, representing 43pc of total exports. 
+Exports by rail to the US decreased by 22pc in January-April, 
+according to data from the US Geological Survey, totalling 
+347,000t. 
+SHORT TERM
+Uncertainty prevails around the effect of US tariffs on 
+Canadian products, but the upcoming 1 August round excludes 
+products covered under the US-Mexico-Canada Free Trade 
+Agreement. Railed volumes have already dipped year on year, 
+with this trend likely to continue, so long as international 
+market demand remains. Global sulphur prices are correcting, 
+but netbacks remain attractive to Canadian producers. 
+Canadian exports in 2025 are forecast stable this quarter at 
+4.6mn t. 
+FORECAST
+We expect total Canadian exports to be maintained around 
+3.6mn-3.9mn t/yr in the long term — assuming stock 
+drawdown continues from key block capacity at Syncrude’s 
+Mildred Lake facility in Alberta. Additional remelt capacity is 
+likely to emerge to support this, given the expected rise in 
+demand in western US. Railed tonnes to the US will remain a 
+key outlet for Canadian tonnes.
+Canada exports and production, 2018-30
+Monthly sulphur by rail to the US, 2023-25
+0.0
+0.5
+1.0
+1.5
+2.0
+2.5
+3.0
+3.5
+mn t
+May-
+25
+Nov-
+24
+May-
+24
+Nov-
+23
+May-
+23
+Others
+Cuba
+New Zealand
+New Caledonia
+Chile
+Mexico
+China
+Australia
+0
+1
+2
+3
+4
+5
+0
+1
+2
+3
+4
+5
+mn t
+mn t
+2018
+2022
+2025
+2028
+2030
+Exports (RHS)
+Production (LHS)
+0
+2
+4
+6
+8
+10
+12
+14
+mn t
+2013
+2017
+2021
+2025
+2029
+2033
+-24pc
+0
+20
+40
+60
+80
+100
+120
+140
+’000t
+Apr-
+25
+Oct-
+24
+Apr-
+24
+Oct-
+23
+Apr-
+23
+Source: Argus Media – Consulting Services , USGS
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+© 2025 Argus Media group. All rights reserved.
+Fertilizers
+Source: Argus Media - Consulting Services
+Russia and Kazakhstan export analysis
+Sanctions and geopolitics remain a risk to the outlook for Russian exports; Kazakhstan exports ease as Kashagan block depletes
+58
+Monthly exports from Ust Luga port
+Russia exports to 2035, ’000t
+CURRENT
+Kazakhstan exports fell by 10pc year on year in January-May 
+to 1.8mn t. Shipments to Morocco, the leading market, 
+dropped by 36pc in the period to 996,000t. Trade to the 
+Brazilian market ballooned meanwhile, up by 320pc to 
+149,000t.
+Argus data show sulphur shipments from the port of Ust-
+Luga, the main port for exports, reached 2.6mn t in the first 
+half of the year, down by 12pc on the same period in 2024.
+SHORT TERM
+Crushed lump exports from the Kashagan block are still 
+expected to be depleted by August, a key assumption in the 
+expectation for reduced exports from Kazakhstan in 2025. 
+Exports are forecast at 3.4mn t, a drop of 29pc on 2024.
+Russian supply continues to move to the market and we 
+expect total exports to reach 1.4mn t this year, slightly below 
+the previous quarter’s forecast. Risks remain to this because 
+of sanctions and the ongoing conflict. Based on the balance 
+for supply and demand since 2022, stocks are assumed to 
+have built up to over 5mn t in the country. 
+FORECAST
+New gas-based capacity in Kazakhstan from 2026 will 
+support the view for exports, forecast to fluctuate at around 
+3.3mn-3.4mn t/yr. 
+We remain cautious on how quickly Russian exports can rise 
+in the long term but continue to expect a gradual build-up. 
+The conflict with Ukraine and sanctions add significant 
+uncertainty, with the forecast subject to revision. Exports 
+remain below 2mn t/yr to 2034, with stock drawdown 
+assumed in the latter part of the forecast. 
+Russia and Kazakhstan trade balance
+Kazakhstan exports annualised
+-7.0
+-6.0
+-5.0
+-4.0
+-3.0
+-2.0
+-1.0
+0.0
+1.0
+mn t/yr
+2020
+2021
+2022
+2023
+2024
+2025
+2026
+2027
+2028
+2029
+2030
+2031
+2032
+Exports
+Imports
+Balance
+0
+100
+200
+300
+400
+500
+600
+700
+800
+’000 t
+Jan-
+21
+Jan-
+22
+Jan-
+23
+Jan-
+24
+Jan-
+25
+0.0
+0.5
+1.0
+1.5
+2.0
+2.5
+3.0
+3.5
+4.0
+4.5
+5.0
+mn t
+May-
+20
+Nov-
+20
+May-
+21
+Nov-
+21
+May-
+22
+Nov-
+22
+May-
+23
+Nov-
+23
+May-
+24
+Nov-
+24
+May-
+25
+Others
+Brazil
+Tunisia
+Egypt
+Senegal
+Israel
+Morocco
+3,831
+1,800
+351
+2005
+1,333
+2010
+-1,571
+2015
+-308
+2020
+-1,837
+2025
+2030
+2035
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+© 2025 Argus Media group. All rights reserved.
+Fertilizers
+0
+Executive Summary
+1
+Demand
+2
+Sulphur cost curve
+3
+Trade
+4
+Balance and Prices
+5
+Supply
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+© 2025 Argus Media group. All rights reserved.
+Fertilizers
+SULPHUR: Short-term prices to continue to correct at a gradual pace
+Ramp-up in demand to emerge from Indonesia and China, but comfortable stocks in key markets to keep price outlook stable
+60
+Short-term sulphur trade balance
+Sulphur short-term outlook
+DAP
+GEOPOLITICS
+MOROCCO
+INDONESIA
+CHINA
+INDIA
+US
+MIDDLE 
+EAST
+2025 sulphur price drivers
+The tight market and firm outlook on prices remains a 
+supportive factor for sulphur and will prevent a rapid 
+softening in the short term, adding to the more stable view.
+Conflicts, tariffs and policy changes remain a wildcard 
+factor, adding risk to the short-term, with the potential to 
+keep prices from softening too significantly.
+OCP sulphur imports have slowed year on year, with the 
+view for phosphoric acid production and ample sulphur 
+stocks, a decrease is expected in trade to Morocco.
+Indonesian import demand revised up for 2025, supporting 
+the trade and pricing view, but a low nickel price 
+environment and margin squeeze remain a risk factor.
+China stocks remain comfortable and domestic output is 
+rising, but import demand will remain strong through the 
+remainder of year amid consumption growth.
+While demand will rise in the short term, the balance 
+indicates an uptick in exports from the country and the 
+need for reduced imports as domestic supply ticks up.
+A heavier crude slate has lifted supply temporarily but three 
+refinery closures in 2025-26 will further squeeze output. 
+Lacklustre demand from end users will temper the effect.
+Middle East export output will rise by more than 1mn t in 
+2025, supporting exports into the global market, keeping a 
+lid on a potential price run in the latter part of the year.
+-44
+-35
+34
+106
+41
+-240
+-300
+-200
+-100
+0
+100
+200
+’000t
+Aug-25
+Sep-25
+Oct-25
+4Q25
+1Q26
+2Q26
+Indicator
+Value
+±
+Signal
+Refining capacity
+53.7mn t
++1.2mn t
+Bearish
+Gas capacity
+60.3mn t
++232,000t
+Neutral
+Demand
+73.3mn t
++2.4mn t
+Bullish
+Kazakh & Russ exports
+4.9mn t
+-1.2mn t
+Bullish
+Mideast exports
+21.4mn t
++1.1mn t
+Bearish
+Morocco imports
+7.6mn t
+-674,000t
+Bearish
+Indonesia imports 
+4.6mn t
++1mn t
+Bullish
+change vs 2024
+100
+150
+200
+250
+300
+350
+400
+500
+450
+50
+$/t
+Jun-
+20
+Dec-
+20
+Jun-
+21
+Dec-
+21
+Jun-
+22
+Dec-
+22
+Jun-
+23
+Dec-
+23
+Jun-
+24
+Dec-
+24
+Jun-
+25
+Dec-
+25
+Jun-
+26
+Middle East fob
+Quarterly average
+Source: Argus Media – Consulting Services, Argus Monthly Sulphur Outlook
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+© 2025 Argus Media group. All rights reserved.
+Fertilizers
+PHOSPHATES: DAP price firming to persist across the offseason as India seeks stocks
+MAP will find some support until the start of the September application season in Brazil has passed
+61
+Short-term S/D balance
+Phosphates’ short-term outlook
+CHINA
+MOROCCO
+ETHIOPIA
+BRAZIL
+INDIA
+EUROPE
+US
+SAUDI
+ARABIA
+2025 phosphates price drivers
+Chinese suppliers are sold out for the next two months, but 
+some have held volumes back to service the forthcoming 
+Bangladesh private-sector tender. 
+The recently-signed supply deal between OCP and 
+Bangladesh will further draw on export availability from 
+the producer for the rest of 2025.
+We estimate that Ethiopia's EABC has now locked in its 
+P2O5 needs for the 2025 application season. Bulk demand 
+will return in the fourth quarter.
+The window to buy MAP ahead of the September 
+application season is closing, but there is room for farmer 
+buying to meet supplier offer levels.
+Khari offtake is drawing to a close, but India needs to keep 
+buying no matter what if it is to ensure stocks are rebuilt 
+ahead of the rabi season to avoid a P2O5 shortage. 
+Buying interest is low, but supply east of Suez tight, so 
+buyers with demand are being forced to pay in order to 
+attract volumes from suppliers with some in hand. 
+Phosphate affordability concerns will push consumers to 
+prioritise nitrogen, so we anticipate a cut in demand for 
+autumn application compared with last year. 
+A five-year supply deal to a collection of Indian importers 
+has been locked in with Saudi phosphate suppliers. But 
+pricing will be based on formula.
+-17
+-18
+-6
+34
+15
+-11
+-39
+-41
+-85
+21
+201
+143
+-100
+-50
+0
+50
+100
+150
+200
+250
+’000t
+Aug-25
+Jul-25
+Oct-25
+4Q25
+1Q26
+2Q26
+DAP balance
+MAP balance
+Indicator
+Value
+±
+Signal
+P2O5 consumption
+29.9mn t
+-0.5mn t
+NETURAL
+Capacity
+121.3mn t
++2.7mn t
+CONCERN
+India DAP imports
+5.1mn t
++0.4mn t
+SUPPORT
+Brazil MAP imports
+4.7mn t
++0.5mn t
+SUPPORT
+Ammo price: fob ME
+$323/t
+-$39/t
+CONCERN
+Sulphur price: fob ME
+$238/t
++$135/t
+SUPPORT
+Rock: fob Morocco
+$171/t
++$18/t
+SUPPORT
+change vs 2024
+DAP: fob Morocco
+Quarterly avg.
+Forecast: Upper/lower bound
+500
+600
+700
+800
+900
+1,000
+1,100
+300
+400
+1,200
+Jan-
+19
+Jul-
+19
+Jan-
+20
+Jul-
+20
+Jan-
+21
+Jul-
+21
+Jan-
+22
+Jun-
+22
+Jan-
+23
+Jul-
+23
+Jan-
+24
+Jul-
+24
+Jan-
+25
+Jul-
+25
+Jan-
+26
+$/t
+Source: Argus Media – Consulting Services, Argus Monthly Phosphates Outlook 
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+© 2025 Argus Media group. All rights reserved.
+Fertilizers
+Sulphur prices: DAP prices the key driver of value over forecast period
+DAP Morocco fob prices are strongly correlated to change in north Africa cfr sulphur value
+62
+Sulphur’s value share of DAP at fob Morocco
+      pc
+Standardised sulphur, acid and DAP prices
+DAP-based sulphur pricing model, $/t
+We estimate that about 80pc of global seaborne 
+sulphur is traded to phosphate producers. This 
+makes sulphur in the seaborne market an adjunct 
+to the phosphates market, operating as an 
+intermediate material rather than as a product in 
+its own right. It is this relationship that makes us 
+look to the DAP market as the key driver of value 
+in the seaborne sulphur market in the forecast.
+On this basis, we have conducted analysis 
+assessing standardised pricing data for sulphur, 
+sulphuric acid and DAP in north Africa. We have 
+chosen Morocco as the basis of this analysis, as 
+this location is the only one with regular 
+reporting of all three values at the same port. The 
+main drawback with this selection is that the 
+pricing history is limited to the years following 
+2012, but it clearly shows that the value of sulphur 
+closely tracks changes to the price of the main 
+export product, DAP. This analysis suggests a 
+high degree of statistical correlation.
+The relationship between sulphur and sulphuric 
+acid is less obvious. And while it might be possible 
+to say that when sulphur prices increase, 
+sulphuric acid prices also increase, there is little 
+direct correlation.
+If we were to model the sulphur price based 
+purely on changes to the DAP price, we would 
+return a relatively accurate approximation of the 
+historical sulphur price. This model is a starting 
+point for our forecasts of developments in cyclical 
+sulphur prices.
+There are clearly periods in which the sulphur 
+price underperforms or overperforms in relation 
+to the DAP price. These are periods in which the 
+sulphur market is in structural oversupply or 
+deficit relative to conditions in the DAP market. 
+We are using our forecast of the sulphur market’s 
+medium-term cyclical supply and demand 
+balance to adjust the price to above or below the 
+target price suggested by our DAP forecast.
+When we think about the long-term equilibrium 
+value of sulphur, we cannot simply treat it as a 
+standard long-run marginal cost exercise. As an 
+involuntary by-product, sulphur does not have an 
+‘incentive price’ set by investment in new 
+capacity. We can also see from observation of 
+historical data that over the course of the cycle, 
+sulphur’s value does not simply trend at a 
+minimum disposal cost. This is a price level set by 
+the freight and logistics costs of shipping sulphur 
+to market from marginal suppliers in Canada and 
+central Asia.
+Instead, we have used a cyclically adjusted value 
+share to set the long-run equilibrium, set at 11pc 
+of the value of 1t of DAP. This was previously 12pc 
+but has been adjusted down based on how prices 
+have changed in recent years.
+-2
+-1
+0
+1
+2
+3
+4
+5
+0
+50
+100
+150
+200
+250
+300
+350
+400
+450
+500
+Sulphur: Historical
+Sulphur: Fitted
+2
+4
+6
+8
+10
+12
+14
+16
+18
+20
+14
+11
+8
+Sulphuric acid
+Sulphur
+DAP
+Source: Argus Media – Consulting Services
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+© 2025 Argus Media group. All rights reserved.
+Fertilizers
+Medium-term price forecast
+Prices revised up in 2026-29 as DAP price provides support, despite trend towards surplus; Tampa cfr sulphur forecast added
+The rise in global sulphur pricing stalled at the end of the second quarter, with a correction 
+ensuing thereafter. The Iran/Israel conflict put a pause on the price retreat, although the market 
+returned to a gradual downtrend when escalation of the conflict was avoided. Geopolitical 
+factors remain a wildcard in the market, which could derail the short-term trend. Key buyers 
+are expected to see increases in import demand in 2025, with China and Indonesia the key 
+markets supporting trade in the latter part of the year. With the turn to a correction, we have 
+revised down 2025 pricing in several markets. The average Middle East fob price is now forecast 
+at $238/t fob, down by $6/t from the previous forecast and up by $135/t from the 2024 average.
+Our price forecast model begins with the DAP price as a baseline (see previous slide for details). 
+We account for structural changes in the sulphur market in the medium-term price cycle by 
+assessing the global market balance. This reflects our view of annual capacity, closures and 
+demand changes, rather than production fluctuations.
+The tight sulphur balance supports the view for firming in 2025. A  surplus is still expected in 
+2026-27. But a firm DAP price is expected to provide support for sulphur benchmarks, which 
+has led to an upward revision in our prices for this period. We assume sulphur will return to 
+overperformance against the DAP price in 2029 as the surplus dissipates. From 2030 and 
+through the long term, we assume equilibrium with the DAP price.
+Middle East sulphur prices are still forecast to remain at or above $140/t fob from 2032 and 
+above $160/t fob from 2034. The Vancouver fob price continues to trend just below this. The 
+north Africa cfr price is forecast to remain above $150/t in the long term. We have broadened 
+the gap between Black Sea and Baltic fob prices, compared with the Middle East, because of 
+the ongoing conflict. India and Brazil cfr prices are based on the Middle East fob price and 
+freight. The US Gulf fob forecast, meanwhile, is forecast to trend with key global benchmarks. 
+We have added a Tampa cfr molten sulphur price forecast this quarter, for the short term we 
+take an analyst view based on market developments and for the medium and long-term 
+trend we assume a relationship with the Vancouver fob range, based on a review of the 
+differential over the last two years between Tampa and key export pricing in the North 
+American market.
+Medium-term sulphur balance*
+Medium-term north Africa cfr price forecast
+-8
+-4
+0
+4
+8
+mn t/yr
+2019
+2020
+2021
+2022
+2023
+2024
+2025
+2026
+2027
+2028
+2029
+Net change
+Demand
+Closures
+Capacity additions
+Source: Argus Media – Consulting Services
+Surplus                   Deficit
+63
+*This includes structural changes to sulphur supply — new capacity, expansions and closures. Excludes year-on-year production fluctuations
+0
+100
+200
+300
+2015
+2016
+2017
+2018
+2019
+2020
+2021
+2022
+2023
+2024
+2025
+2026
+2027
+2028
+2029
+$/t nominal
+Previous forecast
+New forecast
+Sulphur price drivers to 2029
+Indicator
+Value
+±
+Signal
+Refining capacity
+58.2mn t
++5.7mn t
+Bearish
+Gas capacity
+66.9mn t
++6.8mn t
+Bearish
+Demand
+81.5mn t
++10.6mn t
+Bullish
+Kazakh & Russ exports
+4.9mn t
+-1.2mn t
+Neutral
+Mideast exports
+26.0mn t
++6.0mn t
+Bearish
+Morocco imports
+7.9mn t
+-0.4mn t
+Neutral
+DAP (Morocco fob)
+$530/t
+-$55/t
+Bearish
+change vs 2024
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+© 2025 Argus Media group. All rights reserved.
+Fertilizers
+Sulphur price forecast: Export benchmarks
+Prices revised down in short term, but medium-term view revised up on support from key markets
+64
+Sulphur price forecast, nominal, 2015-49                                                                                        
+$/t
+Sulphur prices                                                                                              $/t, nominal
+Middle East
+Vancouver
+USG
+Baltic Sea
+Black Sea
+fob
+fob
+fob
+fob
+fob
+2020
+60
+59
+58
+52
+47
+2021
+191
+180
+187
+183
+171
+2022
+277
+263
+260
+202
+195
+2023
+100
+94
+94
+59
+54
+2024
+103
+93
+93
+57
+56
+2025
+238
+231
+230
+192
+192
+2026
+218
+214
+212
+198
+190
+2027
+165
+162
+160
+145
+137
+2028
+133
+129
+127
+112
+105
+2029
+129
+126
+123
+108
+100
+2030
+123
+119
+117
+101
+93
+2031
+137
+133
+131
+115
+107
+2032
+144
+141
+138
+122
+114
+2033
+156
+153
+150
+133
+125
+2034
+163
+159
+156
+139
+131
+2035
+169
+165
+163
+145
+137
+2036
+172
+168
+166
+148
+139
+2037
+176
+172
+169
+151
+142
+2038
+179
+175
+172
+154
+145
+2039
+183
+179
+176
+157
+148
+2040
+186
+182
+179
+160
+150
+2041
+190
+186
+183
+163
+153
+2042
+194
+189
+186
+166
+156
+2043
+197
+193
+190
+170
+159
+2044
+201
+197
+194
+173
+163
+2045
+205
+201
+198
+176
+166
+2046
+209
+204
+201
+180
+169
+2047
+213
+208
+205
+183
+172
+2048
+217
+213
+209
+187
+176
+2049
+222
+217
+213
+190
+179
+45
+60
+75
+90
+105
+120
+135
+150
+165
+180
+195
+210
+225
+240
+255
+270
+285
+2016
+2017
+2018
+2019
+2020
+2021
+2022
+2023
+2024
+2025
+2026
+2027
+2028
+2029
+2030
+2031
+2032
+2015
+2034
+2035
+2036
+2037
+2038
+2039
+2040
+2041
+2042
+2043
+2044
+2045
+2046
+2047
+2048
+2049
+2033
+Middle East fob
+Vancouver fob
+USG fob
+Baltic Sea fob
+Black Sea fob
+Source: Argus Media – Consulting Services
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+© 2025 Argus Media group. All rights reserved.
+Fertilizers
+Sulphur price forecast: Import benchmarks
+Tampa cfr molten price forecast added to analytics portfolio
+65
+Sulphur price forecast, nominal, 2015-49                                                                                        
+$/t
+Sulphur prices                                                                                             $/t, nominal*
+China
+North Africa
+Brazil
+Benelux
+India
+Tampa
+cfr
+cfr
+cfr
+cfr
+cfr
+cfr
+2020
+61
+68
+76
+100
+80
+54
+2021
+182
+211
+223
+185
+228
+167
+2022
+223
+277
+307
+292
+306
+301
+2023
+84
+105
+119
+119
+121
+98
+2024
+96
+103
+124
+142
+126
+86
+2025
+187
+243
+258
+242
+256
+233
+2026
+205
+230
+245
+249
+242
+199
+2027
+152
+178
+194
+197
+189
+147
+2028
+120
+146
+163
+165
+158
+115
+2029
+116
+142
+162
+162
+156
+111
+2030
+109
+136
+156
+156
+151
+104
+2031
+123
+151
+171
+171
+166
+118
+2032
+130
+158
+180
+179
+174
+125
+2033
+142
+171
+192
+192
+186
+136
+2034
+148
+177
+200
+199
+193
+142
+2035
+154
+184
+207
+206
+200
+148
+2036
+157
+187
+211
+210
+204
+151
+2037
+160
+191
+215
+214
+208
+154
+2038
+163
+195
+219
+219
+212
+157
+2039
+166
+199
+223
+223
+217
+160
+2040
+170
+203
+228
+227
+221
+163
+2041
+173
+207
+232
+232
+225
+166
+2042
+176
+211
+236
+236
+229
+170
+2043
+180
+215
+241
+241
+234
+173
+2044
+183
+219
+246
+246
+238
+176
+2045
+187
+223
+250
+251
+243
+180
+2046
+191
+228
+255
+255
+248
+183
+2047
+194
+232
+260
+260
+252
+187
+2048
+198
+237
+265
+266
+257
+190
+2049
+202
+241
+270
+271
+262
+194
+60
+75
+90
+105
+120
+135
+150
+165
+180
+195
+210
+225
+240
+255
+270
+285
+300
+315
+2016
+2017
+2018
+2019
+2020
+2021
+2022
+2023
+2024
+2025
+2026
+2027
+2028
+2029
+2030
+2031
+2032
+2015
+2034
+2035
+2036
+2037
+2038
+2039
+2040
+2041
+2042
+2043
+2044
+2045
+2046
+2047
+2048
+2049
+2033
+North Africa cfr
+Brazil cfr
+China cfr
+Benelux cfr
+India cfr
+Source: Argus Media – Consulting Services
+*Tampa cfr is $/long ton
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
+
+© 2025 Argus Media group. All rights reserved.
+Fertilizers
+Registered office
+Lacon House, 84 Theobald’s Road, London, WC1X 8NL
+Tel: +44 20 7780 4200
+Email: Sales@argusmedia.com
+ISSN: 1467-3916
+Copyright notice
+Copyright © 2025 Argus Media group
+All rights reserved
+All intellectual property rights in this publication and the information 
+pub herein are the exclusive property of Argus and/or its licensors 
+(including exchanges) and may only be used under license from Argus. 
+Without limited the foregoing, by accessing this publication you agree 
+that you will not copy or reproduce or use any part of its contents 
+(including, but not limited to, single prices or any other individual items 
+of data) in any form or for any purpose whatsoever except under valid 
+licence
+from Argus. Further, your access to and use of data from exchanges 
+may be subject to additional fees and/or execution of a separate 
+agreement, whether directly with the exchanges or through Argus. 
+Trademark notice
+ARGUS, the ARGUS logo, ARGUS MEDIA, ARGUS Sulphur Analytics, 
+other ARGUS publication titles and ARGUS index names are 
+trademarks of Argus Media Limited. 
+Visit www.argusmedia.com/Ft/trademarks for 
+more information. 
+Disclaimer
+The data and other information published herein (the “Data”) are 
+provided on an “as is” basis. Argus and its licensors (including 
+exchanges) make no warranties, express or implied, as to the 
+accuracy, adequacy, timeliness, or completeness of the Data or 
+fitness for any particular purpose. Argus and its licensors (including 
+exchanges) shall 
+not be liable for any loss, claims or damage arising from any party’s 
+reliance on the Data and disclaim any and all liability related to or 
+arising out of use of the Data to the full extent permissible by law.
+All personal contact information is held and used in accordance 
+with Argus Media’s Privacy Policy 
+https://www.argusmedia.com/en/privacy-policy 
+ 
+Customer support and sales
+Technical queries
+technicalsupport@argusmedia.com 
+All other queries
+support@argusmedia.com
+London, UK Tel: +44 20 7780 4200
+Houston, US Tel: +1 713 968 0000
+Singapore Tel: +65 6496 9966
+Publisher
+Adrian Binks
+Global compliance officer
+Vladas Stankevicius
+Chief commercial manager
+Martin Gijssel 
+Managing editor
+Andrew Bonnington
+Consulting Services, SVP
+Lloyd Thomas
+Editor – Argus Sulphur 
+Analytics
+Meena Chauhan
+Argus Sulphur Analytics
+March 2024
+October 2024
+January 2025
+April 2025
+Special Focus: European supply- shortness in molten 
+sulphur supply and scenario analysis into the case for 
+building new remelters​
+Special Focus: TMX expansion pipeline- in response to 
+general view that TMX pipeline will increase sulphur 
+production in Canada ​
+Spotlight: Sulphur as a nutrient- the decline in natural 
+supply of nutrient sulphur, the growth in demand for 
+S-fertilizers, and sulphur bentonite application
+Spotlight: Sulphur bentonite growth- the growth in 
+the proportion of sulphur bentonite use over other 
+sulphur-containing fertilizers is rising
+Spotlight: Nickel pricing impact on Australian mining 
+sector- reasons for closure of Australian nickel mines, 
+nickel pricing
+Spotlight: Indonesia nickel HPAL projects summary- 
+Project updates, new projects and closures
+Spotlight: Grossenkneten gas plant in Germany- 
+sulphur output from existing German gas fields 
+continues to decline, this trend is set to continue
+Spotlight: Indonesia’s revised royalty framework for 
+nickel- policy may affect nickel costs, and dampened 
+investment could hit sulphur consumption 
+Spotlight: Iraq turning a corner as investment in 
+refining capacity ramps up- sulphur export forecast 
+from these projects if they materialise ​
+Spotlight: US president Donald Trump: Key executive 
+orders impacting sulphur
+Spotlight: European molten vessel movements- 
+restart of vessels from the US into West Europe 
+Spotlight and special focus content in previous reports 
+.
+Licensed to: Mohamed BOUNOUAR, OCP S.A.
